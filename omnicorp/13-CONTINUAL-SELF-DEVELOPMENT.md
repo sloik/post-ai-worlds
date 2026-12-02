@@ -24,6 +24,8 @@ For recurring work, time the stages that determine delivery: active work, experi
 
 When a cheap screening task stands in for a larger experiment, compare its decisions with independent acceptance at the target scale. Record rejected proposals sampled for follow-up as well as accepted ones, so the organisation can see both missed gains and screen results that fail to transfer. Fold that review cost into accepted improvements per accelerator-hour and per week. The team that proposes changes should have neither final acceptance authority nor control of the comparison baseline. [Takeoff debate follow-up](../evidence/2026-11-27-erdil-kokotajlo-takeoff.md#follow-up-on-5-february-2027)
 
+Give research agents a bounded mandate to select experiments. Evaluate useful negative results and decisions changed per accelerator-hour and reviewer-hour. Keep approval, access changes and shutdown with accountable operators. Test recovery outside the proposing agent’s control by stopping new writes, reconciling in-flight work and restoring the service or a human fallback within a declared time. [Research takeoff and effective human control](../evidence/2026-12-02-kokotajlo-control-and-takeoff.md#what-the-incident-changes-for-omnicorp)
+
 ## Preserve what makes improvement meaningful
 
 Retain parent versions, proposed changes, evaluation identities and rollback. A member should not be able to improve its apparent score by changing the test, authority rules or canonical record. Independent review should examine whether gains survive unfamiliar tasks and repeated cycles.

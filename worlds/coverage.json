@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "17dc2ce39e7bc6f0974e2c96a9b600b480dd3326357ca1bd6253f246603465b8",
+      "sha256": "c7a244d0eafc8bc71cbc74137daa5842e6764763d00b162cf30f87a2af91fe27",
       "headings": [
         {
           "level": 1,
@@ -96,12 +96,12 @@
         {
           "level": 2,
           "text": "Preserve three dates",
-          "line": 44
+          "line": 46
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 48
+          "line": 50
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -1015,7 +1015,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md": {
-      "sha256": "1b3b6dcfcbfd56051c6ce8a169c5e5f60cfe504a237cd1d44c3ae2199f64c3f4",
+      "sha256": "53da8792f5ab74eb0d9424f2dd1becfd69794168fb7ef1c820cec8785fd2cebc",
       "headings": [
         {
           "level": 1,
@@ -1035,12 +1035,12 @@
         {
           "level": 2,
           "text": "Preserve what makes improvement meaningful",
-          "line": 27
+          "line": 29
         },
         {
           "level": 2,
           "text": "Develop the physical substrate as well \u2014 direction clarified 7 November 2026",
-          "line": 39
+          "line": 41
         }
       ],
       "assurance": "editorial_inventory_only"
