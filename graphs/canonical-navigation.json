@@ -152,14 +152,14 @@
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "4fa6c57d07c1b08196ef3cc94cc5e665c7c037278c31b677b4505455a5d9f7d0"
+      "sha256": "60efd044e7edcabac27c96ded34d8555c46366fdcf32a5b1acd0b25093656236"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "65ffe547af5c7bc45982f2e6d913fd1d27dc1c8e9839406a0581a4ee18a35f41"
+      "sha256": "409e25113d672ba87d76a903ec1904288f352ccdb0d40d6a7600309029dc3bea"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -202,6 +202,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-11-28-sp100-constituents.md",
       "kind": "document",
       "sha256": "44af29ef42065a7410d4303caba00414269367e938e1ab2f7b022c9aa59468fc"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "label": "When does a frontier AI company use its compute for its own businesses?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "kind": "document",
+      "sha256": "c8dd2f85f78c7295a9596b28d5920944b164c00cc1b71c09887ee9e6b0276359"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -313,7 +320,7 @@
       "label": "Continual development as the cornerstone",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "kind": "document",
-      "sha256": "53da8792f5ab74eb0d9424f2dd1becfd69794168fb7ef1c820cec8785fd2cebc"
+      "sha256": "f267f7a9236c70fd9d7580e07f9c31fb270a63f273085b62d61e769745717914"
     },
     {
       "id": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
@@ -1282,12 +1289,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        46
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        48
+        50
       ],
       "anchors": []
     },
@@ -1297,7 +1314,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1307,7 +1324,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1317,7 +1334,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1357,7 +1374,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1397,7 +1414,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        19
       ],
       "anchors": []
     },
@@ -1407,7 +1434,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1417,7 +1444,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        48
+        50
       ],
       "anchors": []
     },
@@ -1427,7 +1454,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        48
+        50
       ],
       "anchors": []
     },
@@ -1601,6 +1628,16 @@
       "anchors": [
         "q07--ai-approval-becomes-the-default-at-large-companies"
       ]
+    },
+    {
+      "source": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "target": "evidence/FORECAST-REVIEWS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "source_lines": [
+        70
+      ],
+      "anchors": []
     },
     {
       "source": "evidence/social-measurement-protocol.md",
@@ -1926,7 +1963,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -1936,7 +1973,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        53
+        55
       ],
       "anchors": []
     },
@@ -1976,11 +2013,23 @@
     },
     {
       "source": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "target": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "source_lines": [
+        29
+      ],
+      "anchors": [
+        "what-this-implies-for-omnicorp"
+      ]
+    },
+    {
+      "source": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "target": "omnicorp/05-REAL-WORLD-PRODUCTION.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        51
+        53
       ],
       "anchors": [
         "computing-hardware-as-a-productive-capability"
@@ -1992,7 +2041,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        51
+        53
       ],
       "anchors": [
         "hardware-development-path"
@@ -2004,7 +2053,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },

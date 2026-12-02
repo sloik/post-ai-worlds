@@ -1015,7 +1015,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md": {
-      "sha256": "53da8792f5ab74eb0d9424f2dd1becfd69794168fb7ef1c820cec8785fd2cebc",
+      "sha256": "f267f7a9236c70fd9d7580e07f9c31fb270a63f273085b62d61e769745717914",
       "headings": [
         {
           "level": 1,
@@ -1035,12 +1035,12 @@
         {
           "level": 2,
           "text": "Preserve what makes improvement meaningful",
-          "line": 29
+          "line": 31
         },
         {
           "level": 2,
           "text": "Develop the physical substrate as well \u2014 direction clarified 7 November 2026",
-          "line": 41
+          "line": 43
         }
       ],
       "assurance": "editorial_inventory_only"
