@@ -26,6 +26,8 @@ When a cheap screening task stands in for a larger experiment, compare its decis
 
 Give research agents a bounded mandate to select experiments. Evaluate useful negative results and decisions changed per accelerator-hour and reviewer-hour. Keep approval, access changes and shutdown with accountable operators. Test recovery outside the proposing agent’s control by stopping new writes, reconciling in-flight work and restoring the service or a human fallback within a declared time. [Research takeoff and effective human control](../evidence/2026-12-02-kokotajlo-control-and-takeoff.md#what-the-incident-changes-for-omnicorp)
 
+An owned product can pay for better tools while giving the organisation a place to use them. Compare marginal value in the product with the value of selling model access, after accounting for verification and throughput constraints. Track compute for model research and for the downstream business explicitly. [Frontier compute allocation forecasts](../evidence/forecasts/2026-12-02-frontier-compute-allocation.md#what-this-implies-for-omnicorp)
+
 ## Preserve what makes improvement meaningful
 
 Retain parent versions, proposed changes, evaluation identities and rollback. A member should not be able to improve its apparent score by changing the test, authority rules or canonical record. Independent review should examine whether gains survive unfamiliar tasks and repeated cycles.

@@ -16,6 +16,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [Research takeoff and effective human control](2026-12-02-kokotajlo-control-and-takeoff.md) checks Kokotajlo’s December interview, adds a candidate forecast on independently observed stop-and-recovery drills, and reviews all thirteen issued probabilities.
 
+[Frontier compute used for company-owned work](forecasts/2026-12-02-frontier-compute-allocation.md) issues six 2030 and 2035 estimates, including literal 100% for a full year. Each threshold also requires at least a quarter of the same compute for real downstream work.
+
 ## Signals worth developing
 
 Track capability and concentration separately. Candidate indicators include practical model portability, switching cost, independent access to compute and energy, productive ownership, labour bargaining power, enforceable public oversight, synthetic-companion use, displacement of human interaction, AI-welfare advocacy, and cultural expression around automation. Each needs a population, measurement instrument, sampling limits and a dated baseline before prospective thresholds can be registered.

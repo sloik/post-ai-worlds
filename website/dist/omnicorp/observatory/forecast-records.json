@@ -895,5 +895,461 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-11-28-casting-scrap.md"
+  },
+  {
+    "id": "frontier-own-compute-50-2030",
+    "title": "Will a frontier AI company use at least 50% of its compute for itself by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents at least 50% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record.",
+    "window_start": "2026-12-03",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.46,
+    "status": "Open forecast",
+    "forecast_id": 14,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.4,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.4737,
+      0.45
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A frontier group documents a quarter at or above the 25% downstream floor under a comparable denominator.",
+      "lr": 1.8
+    },
+    "down_trigger": {
+      "description": "Major groups publish comparable splits with owned downstream use in single digits through end 2028.",
+      "lr": 0.65
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2030. Otherwise resolve NO after documented search through 28 February 2031, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.46,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "frontier-own-compute-75-2030",
+    "title": "Will a frontier AI company use at least 75% of its compute for itself by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents at least 75% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record.",
+    "window_start": "2026-12-03",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.31,
+    "status": "Open forecast",
+    "forecast_id": 15,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.25,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.3119,
+      0.3
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A frontier group documents a quarter at or above the 25% downstream floor under a comparable denominator.",
+      "lr": 1.8
+    },
+    "down_trigger": {
+      "description": "Major groups publish comparable splits with owned downstream use in single digits through end 2028.",
+      "lr": 0.65
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2030. Otherwise resolve NO after documented search through 28 February 2031, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.31,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "frontier-own-compute-100-2030",
+    "title": "Will a frontier AI company use exactly 100% of its compute for itself by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents exactly 100% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record. Full-scope public accounting must affirm zero external model-service work and zero unclassified residual. Rounding is insufficient.",
+    "window_start": "2026-12-03",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.06,
+    "status": "Open forecast",
+    "forecast_id": 16,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.06,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.0577,
+      0.06
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A product-first frontier group announces full-scope accounting and an end to every external model-service channel.",
+      "lr": 2.5
+    },
+    "down_trigger": {
+      "description": "Plausible product-first candidates sign material multi-year external serving commitments through the deadline, with no offsetting entrant.",
+      "lr": 0.6
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2030. Otherwise resolve NO after documented search through 28 February 2031, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.06,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "frontier-own-compute-50-2035",
+    "title": "Will a frontier AI company use at least 50% of its compute for itself by 2035?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents at least 50% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record.",
+    "window_start": "2026-12-03",
+    "deadline": "2035-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.68,
+    "status": "Open forecast",
+    "forecast_id": 17,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.6,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.6694,
+      0.7
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A frontier group documents a quarter at or above the 25% downstream floor under a comparable denominator.",
+      "lr": 1.8
+    },
+    "down_trigger": {
+      "description": "Major groups publish comparable splits with owned downstream use in single digits through end 2028.",
+      "lr": 0.65
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2035. Otherwise resolve NO after documented search through 28 February 2036, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.68,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "frontier-own-compute-75-2035",
+    "title": "Will a frontier AI company use at least 75% of its compute for itself by 2035?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents at least 75% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record.",
+    "window_start": "2026-12-03",
+    "deadline": "2035-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.53,
+    "status": "Open forecast",
+    "forecast_id": 18,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.45,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.5267,
+      0.53
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A frontier group documents a quarter at or above the 25% downstream floor under a comparable denominator.",
+      "lr": 1.8
+    },
+    "down_trigger": {
+      "description": "Major groups publish comparable splits with owned downstream use in single digits through end 2028.",
+      "lr": 0.65
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2035. Otherwise resolve NO after documented search through 28 February 2036, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.53,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "frontier-own-compute-100-2035",
+    "title": "Will a frontier AI company use exactly 100% of its compute for itself by 2035?",
+    "criteria_version": "1.0",
+    "criteria": "One controlling group publicly documents exactly 100% self-directed use of consumed compute across its own general-purpose model programme, with at least 25% of the same denominator going to its own downstream products or operations outside AI R&D and model access, over 12 consecutive complete calendar months. The group controls pretraining and ranks among the five highest-scoring eligible groups on the general Epoch Capabilities Index. Include training, experiments and inference across its model families and checkpoints, with attributable partner hosting. Use the full calculation and eligibility rules in the GitHub record. Full-scope public accounting must affirm zero external model-service work and zero unclassified residual. Rounding is insufficient.",
+    "window_start": "2026-12-03",
+    "deadline": "2035-12-31",
+    "issued_on": "2026-12-02",
+    "prob": 0.18,
+    "status": "Open forecast",
+    "forecast_id": 19,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": 0.15,
+    "prior_basis": "The lead assigned an analogue-based prior for one publicly documented case, discounting the literal zero and allowing more time for downstream scale by 2035.",
+    "prior_role": "Subjective lead prior. The issued probability also includes the separately elicited reviewer’s view.",
+    "method": "The lead applied judgmental likelihood ratios. The two estimates were pooled with equal weights in odds space, without extremizing. Analysts share a model family and public sources.",
+    "views": [
+      0.1837,
+      0.17
+    ],
+    "why_right": [
+      "A product company can finance model development from existing revenue and gain more from an owned asset or workflow than from selling another unit of model access.",
+      "Anthropic already tags compute by workload, and Meta, Alphabet and Alibaba demonstrate product-first routes to deploying general models."
+    ],
+    "why_wrong": [
+      "Enterprise serving finances training and supplies customer feedback. A profitable small external tier prevents a literal zero.",
+      "Trials, production capacity and verification can limit downstream workloads. An operator can also meet the threshold privately without publishing proof."
+    ],
+    "up_trigger": {
+      "description": "A product-first frontier group announces full-scope accounting and an end to every external model-service channel.",
+      "lr": 2.5
+    },
+    "down_trigger": {
+      "description": "Plausible product-first candidates sign material multi-year external serving commitments through the deadline, with no offsetting entrant.",
+      "lr": 0.6
+    },
+    "resolver": "Archive the published compute accounting and contemporaneous benchmark evidence. Resolve YES if one group qualifies and evidence is public by 31 December 2035. Otherwise resolve NO after documented search through 28 February 2036, including missing or incomparable evidence.",
+    "sources": [
+      {
+        "title": "Dwarkesh Patel: the internal/external gap",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      },
+      {
+        "title": "Anthropic prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "title": "OpenAI: internal research-agent compute",
+        "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+        "title": "Meta: Muse Wonder models",
+        "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+      },
+      {
+        "title": "Alphabet: Gemini in Search",
+        "url": "https://blog.google/products-and-platforms/products/search/ai-mode-ai-overviews-updates/"
+      },
+      {
+        "title": "Isomorphic Labs: owned and partnered medicine pipeline",
+        "url": "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_17-11-26.pdf"
+      },
+      {
+        "title": "Epoch Capabilities Index",
+        "url": "https://epoch.ai/eci"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-02",
+        "prob": 0.18,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
   }
 ]
