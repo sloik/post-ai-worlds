@@ -41,4 +41,6 @@ Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz wit
 
 - **Observatory additions on 2026-11-28:** the research proxies F1–F4 now appear as Q09–Q12 with unchanged criteria and histories (13%, 39%, 41%, 10%). The foundry scrap draft is registered as [Q13 at 14%](forecasts/2026-11-28-casting-scrap.md), pooling the 40% draft with a separately elicited 4%. Review all on 2027-02-05.
 
+- **Evidence reviewed 2026-12-02, all thirteen probabilities retained.** Kokotajlo puts roughly even odds on sharply reduced human leverage by November 2028 and expects frontier labs to automate their own research before broad job displacement. The dated assessment checks the old incident, newer operator disclosures and AI 2040’s conditional scenario. For 5 February 2027, review a draft 25% forecast for two independent live stop-and-recovery demonstrations by end 2028 and a candidate research-before-labour indicator. [Claim checks and proposed criteria](2026-12-02-kokotajlo-control-and-takeoff.md)
+
 Canonical public records: [frozen issued export](forecasts/2026-11-05-records.json) and [website snapshot](../website/content/observatory.json). Earlier private calculation/source ledgers remain historical and are not required to read these public records. Rebuild the canonical website after accepted snapshot changes; retain the immutable initial export.

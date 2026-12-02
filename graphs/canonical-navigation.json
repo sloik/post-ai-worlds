@@ -141,18 +141,25 @@
       "sha256": "4b04d32a72ab2ade78556d6cae0cdb0fe6136e3ca52a4f9e3b3b4a24b9c005cc"
     },
     {
+      "id": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "label": "What if frontier labs automate their own research first?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "kind": "document",
+      "sha256": "446236b0169994d062599f8042f2358632a648c622c7077aeb15e4580d1d1a1a"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "44da9d4a1773c69738491d910fccdcda7ae65dfd239ece1dfe5acb58864e68fd"
+      "sha256": "4fa6c57d07c1b08196ef3cc94cc5e665c7c037278c31b677b4505455a5d9f7d0"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "a5b5b2a981b2b9077896abce40c6a54c911886d456ff34b11b599c23698ee7fd"
+      "sha256": "65ffe547af5c7bc45982f2e6d913fd1d27dc1c8e9839406a0581a4ee18a35f41"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -306,7 +313,7 @@
       "label": "Continual development as the cornerstone",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "kind": "document",
-      "sha256": "1b3b6dcfcbfd56051c6ce8a169c5e5f60cfe504a237cd1d44c3ae2199f64c3f4"
+      "sha256": "53da8792f5ab74eb0d9424f2dd1becfd69794168fb7ef1c820cec8785fd2cebc"
     },
     {
       "id": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
@@ -383,7 +390,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "17dc2ce39e7bc6f0974e2c96a9b600b480dd3326357ca1bd6253f246603465b8"
+      "sha256": "c7a244d0eafc8bc71cbc74137daa5842e6764763d00b162cf30f87a2af91fe27"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1075,6 +1082,67 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "evidence/2026-11-24-tao-lin-labour-transition.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        10,
+        46
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "evidence/2026-11-25-ai-plurality-and-human-control.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        18
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "evidence/2026-11-25-rsi-objections.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        16
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "evidence/2026-11-27-erdil-kokotajlo-takeoff.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        46
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "target": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_lines": [
+        18
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1165,6 +1233,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        44
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1209,7 +1287,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        46
+        48
       ],
       "anchors": []
     },
@@ -1219,7 +1297,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1229,7 +1307,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1239,7 +1317,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1279,7 +1357,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1305,11 +1383,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/companions-and-civic-dependence.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -1319,7 +1407,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -1329,7 +1417,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        46
+        48
       ],
       "anchors": []
     },
@@ -1339,7 +1427,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        46
+        48
       ],
       "anchors": []
     },
@@ -1838,7 +1926,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1848,7 +1936,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        51
+        53
       ],
       "anchors": []
     },
@@ -1876,11 +1964,23 @@
     },
     {
       "source": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "target": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "source_lines": [
+        27
+      ],
+      "anchors": [
+        "what-the-incident-changes-for-omnicorp"
+      ]
+    },
+    {
+      "source": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "target": "omnicorp/05-REAL-WORLD-PRODUCTION.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": [
         "computing-hardware-as-a-productive-capability"
@@ -1892,7 +1992,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": [
         "hardware-development-path"
@@ -1904,7 +2004,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -2403,6 +2503,16 @@
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
         28
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        44
       ],
       "anchors": []
     },

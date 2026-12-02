@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-11-28",
-  "summary": "AI review already approves some low-risk changes, including at Meta, while the largest firms’ defaults and the assurance standards still name a human reviewer. AI-written low-level code reaches production as source. Track default AI approval at large companies and model-emitted binaries as separate milestones.",
+  "reviewed_on": "2026-12-02",
+  "summary": "Frontier research and workplace adoption can move at different speeds. The December review asks whether a lab research milestone will arrive before broad labour substitution, and whether operators can demonstrate that they can stop and recover a live agent workflow.",
   "events": [
     {
       "id": "chatgpt",
@@ -762,6 +762,48 @@
       "affects": [
         "human-review-default",
         "ai-emitted-binary"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "openai-frontier-pause-report",
+      "date": "2026-11-18",
+      "assessed_on": "2026-12-02",
+      "title": "OpenAI describes internal training pauses and release holds",
+      "lane": "Autonomous work",
+      "direction": "Producer report / bounded intervention",
+      "evidence": "Operator account of controls used during model development",
+      "lineage": "OpenAI, following the July evaluation incident",
+      "claim": "OpenAI reports pausing internal training and holding a model release when it needed more time to meet its safety standards.",
+      "interpretation": "Record when a real intervention occurs and what authority the operator had. Check separately whether service can be recovered within a stated window.",
+      "limit": "The account supplies no independently observed recovery demonstration in a live consequential workflow.",
+      "comparison": "This provides context for Q04. It meets neither its audit nor production-loop criteria.",
+      "source": "https://openai.com/index/managing-frontier-ai-risk/",
+      "source_title": "OpenAI — Managing frontier AI risk",
+      "affects": [
+        "production-loop"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "kokotajlo-control-and-takeoff",
+      "date": "2026-12-01",
+      "assessed_on": "2026-12-02",
+      "title": "Kokotajlo expects lab automation before broad job displacement",
+      "lane": "Autonomous work",
+      "direction": "Attributed timeline / candidate tests",
+      "evidence": "Interview checked against the transcript and primary sources",
+      "lineage": "Daniel Kokotajlo, AI Futures Project, including the November takeoff debate",
+      "claim": "Kokotajlo puts roughly even odds on reaching a point of sharply reduced human leverage by November 2028, around full AI research automation or superintelligence. He expects broad job displacement to lag lab automation.",
+      "interpretation": "Follow lab research ownership, workplace data and effective human intervention on separate timelines. Compare which research experiments actually change a decision at the same compute and review budget.",
+      "limit": "His estimate is a personal judgment with no fixed public resolver. The AI 2040 slowdown is a conditional scenario, and the July evaluation incident is historical evidence already counted.",
+      "comparison": "All thirteen published probabilities carry forward. A draft 25% question asks whether two independent operators will document stopping and recovering a live agent workflow by the end of 2028.",
+      "source": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-02-kokotajlo-control-and-takeoff.md",
+      "source_title": "Post-AI Worlds — Claim checks, interview links and proposed criteria",
+      "affects": [
+        "improvement-loop",
+        "production-loop",
+        "automated-researcher-declaration"
       ],
       "motion": "mixed"
     }
@@ -1841,6 +1883,13 @@
       "title": "Research proxies and foundry scrap join the Observatory",
       "reason": "The four research proxies issued on 13 November (F1–F4) now appear as Q09–Q12 with their original criteria, dates and probability histories: 13%, 39%, 41% and 10%. Their trigger multipliers were added for review use. The foundry scrap question drafted on 27 November is registered as Q13 at 14%, pooling the 40% draft with a separately elicited 4%. Forecast cards now link to their GitHub records and fold the case for and against by default.",
       "initial_forecasts": 1,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Research takeoff and effective human control",
+      "reason": "Kokotajlo’s interview distinguishes internal AI research automation from broad job displacement. The evidence adds no trigger for the thirteen issued questions. A 25% draft asks whether two independent operators will stop and recover live agent workflows by the end of 2028, with unaffiliated public reports by February 2029. Review the draft and the research-before-labour indicator on 5 February 2027.",
+      "initial_forecasts": 0,
       "forecast_changes": 0
     }
   ],

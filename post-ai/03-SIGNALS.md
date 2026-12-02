@@ -41,6 +41,8 @@ These are candidates. No baseline search, numerical threshold or resolved outcom
 
 **AI-designed hardware.** Track evidence across candidate selection, simulation, fabrication or prototype, physical measurement and formal acceptance. Architect Labs reports a 3.83× held-out performance-per-watt gain for Frostbite against one comparable in-order core in pre-silicon evaluation. OpenAI reports model-proposed block changes in Jalapeño silicon. These observations belong to different stages. [Source review](../evidence/2026-11-25-frostbite.md).
 
+**Research and labour can move on different clocks.** Compare public evidence of end-to-end frontier research with live adoption, paid hours and real earnings in exposed occupations. Track who can stop a consequential AI workflow and restore service within the recovery objective. These indicators measure different stages of the transition. [December takeoff and human-control review](../evidence/2026-12-02-kokotajlo-control-and-takeoff.md)
+
 ## Preserve three dates
 
 Record when the underlying event occurred, when its source was published and when we inspected it. An old event encountered today is not a new observation of progress. A revised source should retain the earlier interpretation so that changed beliefs remain auditable.
