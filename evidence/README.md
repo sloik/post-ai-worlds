@@ -18,6 +18,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [Frontier compute used for company-owned work](forecasts/2026-12-02-frontier-compute-allocation.md) issues six 2030 and 2035 estimates, including literal 100% for a full year. Each threshold also requires at least a quarter of the same compute for real downstream work.
 
+[Where AI progress can stall](2026-12-04-ai-walls.md) distinguishes a frontier capability plateau from bottlenecks in workflow, research, physical delivery and investment payback.
+
 ## Signals worth developing
 
 Track capability and concentration separately. Candidate indicators include practical model portability, switching cost, independent access to compute and energy, productive ownership, labour bargaining power, enforceable public oversight, synthetic-companion use, displacement of human interaction, AI-welfare advocacy, and cultural expression around automation. Each needs a population, measurement instrument, sampling limits and a dated baseline before prospective thresholds can be registered.

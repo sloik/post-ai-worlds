@@ -148,18 +148,25 @@
       "sha256": "446236b0169994d062599f8042f2358632a648c622c7077aeb15e4580d1d1a1a"
     },
     {
+      "id": "evidence/2026-12-04-ai-walls.md",
+      "label": "Where AI progress can stall",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-04-ai-walls.md",
+      "kind": "document",
+      "sha256": "4bc897117648ed568ed6dd932828eb4dc67ab2220847ecff95c248af34780c32"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "60efd044e7edcabac27c96ded34d8555c46366fdcf32a5b1acd0b25093656236"
+      "sha256": "a13542669388a3d88647f89ac09c1deb0b639178f937c37d79eac3f547c34c01"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "409e25113d672ba87d76a903ec1904288f352ccdb0d40d6a7600309029dc3bea"
+      "sha256": "e54ffb3336dd1b1459ea4ebc6f54240dbc21ba1a58fa3f002cb17965ad1c5e88"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -1150,12 +1157,42 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-04-ai-walls.md",
+      "target": "evidence/FORECAST-REVIEWS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-04-ai-walls.md",
+      "source_lines": [
+        26
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-04-ai-walls.md",
+      "target": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-04-ai-walls.md",
+      "source_lines": [
+        22
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-04-ai-walls.md",
+      "target": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-04-ai-walls.md",
+      "source_lines": [
+        23
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        26
+        28
       ],
       "anchors": []
     },
@@ -1165,8 +1202,8 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        21,
-        22
+        23,
+        24
       ],
       "anchors": [
         "what-independent-sources-validate"
@@ -1178,7 +1215,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        30
+        32
       ],
       "anchors": []
     },
@@ -1188,7 +1225,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        32
+        34
       ],
       "anchors": []
     },
@@ -1198,7 +1235,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        34
+        36
       ],
       "anchors": [
         "forecast-review"
@@ -1210,7 +1247,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        28
+        30
       ],
       "anchors": []
     },
@@ -1220,7 +1257,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        38
+        40
       ],
       "anchors": [
         "forecast-review"
@@ -1232,7 +1269,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        36
+        38
       ],
       "anchors": [
         "proposed-forecast-on-sustained-casting-scrap-reduction"
@@ -1244,7 +1281,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        44
+        46
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-04-ai-walls.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        5
       ],
       "anchors": []
     },
@@ -1254,7 +1301,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        16
+        18
       ],
       "anchors": []
     },
@@ -1264,7 +1311,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -1274,7 +1321,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        42
+        44
       ],
       "anchors": []
     },
@@ -1284,7 +1331,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        40
+        42
       ],
       "anchors": []
     },
@@ -1294,7 +1341,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        46
+        48
       ],
       "anchors": []
     },
@@ -1304,7 +1351,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        50
+        52
       ],
       "anchors": []
     },
@@ -1314,7 +1361,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1324,7 +1371,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1334,7 +1381,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1374,7 +1421,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1410,11 +1457,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/2026-12-04-ai-walls.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        21
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/companions-and-civic-dependence.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1434,7 +1491,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1444,7 +1501,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        50
+        52
       ],
       "anchors": []
     },
@@ -1454,7 +1511,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        50
+        52
       ],
       "anchors": []
     },

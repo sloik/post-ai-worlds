@@ -2,6 +2,8 @@
 
 Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz with Argo. No automation is active.
 
+- **AI bottlenecks reviewed 2026-12-04.** At the February review, look for matched-budget research gains, committed versus energized capacity and independent evidence of payback-driven commissioning or deferral. Treat missing denominators as unknown. The indicators remain unscored and all nineteen issued probabilities carry forward. [Mechanism tests](2026-12-04-ai-walls.md)
+
 - Review the registered questions against their frozen prospective criteria, source lineage and opposing cases.
 - Retain the initial estimate; append a dated probability update with rationale, or record why no change is warranted.
 - Material criterion changes require a superseding question, never editing an issued record.
