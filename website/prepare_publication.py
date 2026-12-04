@@ -38,7 +38,7 @@ print(f'Merged Omnicorp; preserved {len(retained)} existing files byte for byte.
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('apps_site',type=Path);args=parser.parse_args();target=args.apps_site.resolve()
  assert (target/'build.py').is_file() and (target/'site.json').is_file()
- src=ROOT/'dist/omnicorp';assert len(list(src.rglob('*.html')))==33
+ src=ROOT/'dist/omnicorp';assert len(list(src.rglob('*.html')))==34
  # Explicit allowlist: all input is the reviewed public dist, never content/ or docs.
  shutil.copytree(src,target/'omnicorp-public',dirs_exist_ok=True)
  (target/'build_omnicorp.py').write_text(HELPER)
