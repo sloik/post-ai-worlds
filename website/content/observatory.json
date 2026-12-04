@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-02",
-  "summary": "Could a frontier AI company earn more by using compute in its own businesses? The six new forecasts track 50%, 75% and literal 100% self-directed use by 2030 and 2035, with a minimum share for real downstream work.",
+  "reviewed_on": "2026-12-04",
+  "summary": "Where can AI progress stall? The latest review compares model gains with the workflow, research, infrastructure and investment constraints that govern what gets delivered.",
   "events": [
     {
       "id": "chatgpt",
@@ -2408,6 +2408,13 @@
       "title": "Forecasts on frontier compute used for company-owned work",
       "reason": "Q14–Q19 give 46%, 31% and 6% by 2030, and 68%, 53% and 18% by 2035, for at least 50%, at least 75% and exactly 100% self-directed use. All outcomes require a documented year and at least 25% of the same compute for owned downstream products or operations. Review on 5 February 2027 or on material evidence.",
       "initial_forecasts": 6,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Where AI progress can stall",
+      "reason": "A stronger model can coexist with flat accepted output. The review distinguishes workflow exceptions, harder research, physical delivery and projects whose useful life may be shorter than their payback period. Compare matched-budget frontier gains with delivery and repeat investment. These indicators are unscored. Review on 5 February 2027.",
+      "initial_forecasts": 0,
       "forecast_changes": 0
     }
   ],
