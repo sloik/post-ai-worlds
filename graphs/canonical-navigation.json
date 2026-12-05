@@ -155,6 +155,13 @@
       "sha256": "4bc897117648ed568ed6dd932828eb4dc67ab2220847ecff95c248af34780c32"
     },
     {
+      "id": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "label": "What an AI-native company would have to prove",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-05-blomfield-ai-native-company.md",
+      "kind": "document",
+      "sha256": "de18d8641b498c6a97db75d69ba08b46611940e05d842ae1adf9d85c8f80316f"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
@@ -166,7 +173,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "e54ffb3336dd1b1459ea4ebc6f54240dbc21ba1a58fa3f002cb17965ad1c5e88"
+      "sha256": "9077dcc589750d83fa352664048a5434aa8cca6b521299b2d97126884ba73aae"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -243,7 +250,7 @@
       "label": "A candidate architecture for an AI-native organisation",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/01-BLUEPRINT.md",
       "kind": "document",
-      "sha256": "c546eaa9c033f7fc226a5a2436a9f5d0d947dc3ba83b69ec611751da3f81b870"
+      "sha256": "72afcf602839ece6cd8d47adf5a24926e0e7e576a8f5bc7c6c69ca0b6d8a18fe"
     },
     {
       "id": "omnicorp/02-SOLO-TO-SCALE.md",
@@ -320,7 +327,7 @@
       "label": "The operator's counter-reading",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
       "kind": "document",
-      "sha256": "a723a3e96689951727fb3cfcdbba84b27b3d674d727254dadcd6aec8ff9d27f0"
+      "sha256": "c36d27bc36fa178e3823eb2a672b4e159c55bc18cc97af479a22d0342f8f5551"
     },
     {
       "id": "omnicorp/13-CONTINUAL-SELF-DEVELOPMENT.md",
@@ -404,7 +411,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "c7a244d0eafc8bc71cbc74137daa5842e6764763d00b162cf30f87a2af91fe27"
+      "sha256": "0aa39dcdf4cd3264e68f790bf1b03c84bb6dd8f76c3a4896047472d526e7bbaf"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -418,7 +425,7 @@
       "label": "Work, purpose and the distribution of agency",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/05-FUTURE-OF-WORK.md",
       "kind": "document",
-      "sha256": "6c36c5333d4e05512cd524f5dd267a05f8cbaa23e019a51cb885c31b3346e40a"
+      "sha256": "663a5ec8baf16b073edb449d191f983d3d65148a26f55c580f65eb9ee89a0059"
     },
     {
       "id": "post-ai/06-THE-ALIGNMENT-QUESTION.md",
@@ -1187,6 +1194,56 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "target": "omnicorp/01-BLUEPRINT.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "source_lines": [
+        14
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "target": "omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "source_lines": [
+        14
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "target": "post-ai/03-SIGNALS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "source_lines": [
+        20
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "target": "post-ai/05-FUTURE-OF-WORK.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "source_lines": [
+        20
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "target": "worlds/README.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "source_lines": [
+        22
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1351,7 +1408,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        52
+        54
       ],
       "anchors": []
     },
@@ -1361,7 +1418,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -1371,7 +1428,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1381,7 +1438,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1421,7 +1478,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1467,11 +1524,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        23
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/companions-and-civic-dependence.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1491,7 +1558,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1501,7 +1568,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        52
+        54
       ],
       "anchors": []
     },
@@ -1511,7 +1578,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        52
+        54
       ],
       "anchors": []
     },
@@ -1809,6 +1876,16 @@
     },
     {
       "source": "omnicorp/01-BLUEPRINT.md",
+      "target": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/01-BLUEPRINT.md",
+      "source_lines": [
+        19
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/01-BLUEPRINT.md",
       "target": "omnicorp/11-THE-INCOMPRESSIBLE-HUMAN.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/01-BLUEPRINT.md",
@@ -1823,7 +1900,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/01-BLUEPRINT.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1996,11 +2073,21 @@
     },
     {
       "source": "omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
+      "target": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
+      "source_lines": [
+        17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/12-THE-OPERATOR-COUNTER-READING.md",
       "source_lines": [
-        29
+        33
       ],
       "anchors": []
     },
@@ -2558,7 +2645,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        32
+        33
       ],
       "anchors": []
     },
@@ -2568,7 +2655,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        36
+        37
       ],
       "anchors": []
     },
@@ -2578,7 +2665,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        40
+        41
       ],
       "anchors": []
     },
@@ -2588,7 +2675,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        42
+        43
       ],
       "anchors": []
     },
@@ -2598,7 +2685,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        30
+        31
       ],
       "anchors": []
     },
@@ -2608,7 +2695,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        28
+        29
       ],
       "anchors": []
     },
@@ -2618,7 +2705,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        44
+        45
       ],
       "anchors": []
     },
@@ -2628,7 +2715,17 @@
       "relation": "markdown_link",
       "source_file": "post-ai/05-FUTURE-OF-WORK.md",
       "source_lines": [
-        15
+        17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/05-FUTURE-OF-WORK.md",
+      "target": "evidence/2026-12-05-blomfield-ai-native-company.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/05-FUTURE-OF-WORK.md",
+      "source_lines": [
+        11
       ],
       "anchors": []
     },

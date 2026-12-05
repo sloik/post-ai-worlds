@@ -88,6 +88,7 @@
         "heading": "Learning without losing control",
         "paragraphs": [
           "Accepted work can improve the next cycle through better tools, reusable context and clearer practices. That feedback is the beginning of organisational development. Changes to governing instructions or authority deserve explicit review because a system should not quietly redefine what counts as success.",
+          "An internal reporting tool gives the idea a practical test. An agent can use repeated failures to propose a fix. A separate acceptance gate checks correctness and access before release, and the next real query provides feedback. Recovery is part of the test. An authorised operator should be able to stop the workflow and resume it with a substitute or a manual process.",
           "The design also calls for limited permissions, bounded effort and clear human intervention points. More agents do not automatically mean more useful work. The relevant question is whether coordination and evaluation can keep pace with generation. Future changes to model capabilities would extend this question, while preserving human direction and evidence independent of the proposed improvement."
         ]
       }

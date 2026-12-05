@@ -20,6 +20,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [Where AI progress can stall](2026-12-04-ai-walls.md) distinguishes a frontier capability plateau from bottlenecks in workflow, research, physical delivery and investment payback.
 
+[What an AI-native company would have to prove](2026-12-05-blomfield-ai-native-company.md) checks Blomfield’s reported YC example and proposes tests for operating gains, worker discretion and effective control.
+
 ## Signals worth developing
 
 Track capability and concentration separately. Candidate indicators include practical model portability, switching cost, independent access to compute and energy, productive ownership, labour bargaining power, enforceable public oversight, synthetic-companion use, displacement of human interaction, AI-welfare advocacy, and cultural expression around automation. Each needs a population, measurement instrument, sampling limits and a dated baseline before prospective thresholds can be registered.
