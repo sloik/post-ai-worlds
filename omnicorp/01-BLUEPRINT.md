@@ -16,6 +16,8 @@ NIST's AI Risk Management Framework organises risk work around governance, conte
 
 A proposed task record contains the intended outcome, scope, resources, permitted actions, acceptance method and responsible operator. Execution produces an artifact; review evaluates that artifact; integration changes the shared state. Lessons are accepted only after considering where they apply and what evidence supports them.
 
+A read-only reporting service gives the process a concrete test. Record authorised query outcomes and use repeat failures to propose changes. Use a separate acceptance gate to check correctness and permissions before release. Then follow the released revision through to the next real outcome. Keep the failed case, proposed change, acceptance result and observed effect linked. One accountable operator owns access, acceptance rules and release authority. Store decisions, provenance and correction routes in a shared record with access limited to its purpose. [AI-native company evidence review](../evidence/2026-12-05-blomfield-ai-native-company.md)
+
 ## Products and resources
 
 A product engine combines these capabilities around a recurring need. It could deliver software, analysis or another service. Different engines share useful infrastructure without being forced into identical workflows. A research note and a physical control system require different evidence.

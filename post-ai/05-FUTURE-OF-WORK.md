@@ -8,6 +8,8 @@ AI can change the composition of a job without eliminating it. Workers might spe
 
 We should therefore ask who controls the redesigned job, whose skills improve and who captures the saved time. Higher output per worker can coexist with longer hours or less security. Conversely, fewer hours can improve life without producing a dramatic productivity headline.
 
+Automating information handoffs can spread expertise and give people room to make decisions. It can also concentrate decision rights in whoever controls the workflow, its records and the route for appeals. A thinner management layer tells us little about where authority went. Check whose judgment the new system follows, who can contest or reverse its decisions, and whether savings survive the cost of review, rework and outsourced labour. [AI-native company evidence review](../evidence/2026-12-05-blomfield-ai-native-company.md)
+
 ## Capability, deployment and the labour market move at different speeds
 
 In November 2026, Anthropic Safeguards researcher Tao Lin placed broadly superhuman capability around late 2027 and described lasting mass unemployability as likely eventually. He answered no when asked whether this would happen within 15 months and pointed to the time needed to build and deploy robots. This is a personal scenario with a rough date for capability and an open horizon for employment. [Palisade Research, 03:58](https://www.youtube.com/watch?v=OPZCQk8jF-I&t=238s) · [Employment exchange, 15:33](https://www.youtube.com/watch?v=OPZCQk8jF-I&t=933s)

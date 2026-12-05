@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "c7a244d0eafc8bc71cbc74137daa5842e6764763d00b162cf30f87a2af91fe27",
+      "sha256": "0aa39dcdf4cd3264e68f790bf1b03c84bb6dd8f76c3a4896047472d526e7bbaf",
       "headings": [
         {
           "level": 1,
@@ -96,12 +96,12 @@
         {
           "level": 2,
           "text": "Preserve three dates",
-          "line": 46
+          "line": 47
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 50
+          "line": 51
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -133,7 +133,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/05-FUTURE-OF-WORK.md": {
-      "sha256": "6c36c5333d4e05512cd524f5dd267a05f8cbaa23e019a51cb885c31b3346e40a",
+      "sha256": "663a5ec8baf16b073edb449d191f983d3d65148a26f55c580f65eb9ee89a0059",
       "headings": [
         {
           "level": 1,
@@ -148,17 +148,17 @@
         {
           "level": 2,
           "text": "Capability, deployment and the labour market move at different speeds",
-          "line": 11
+          "line": 13
         },
         {
           "level": 2,
           "text": "Four work-and-purpose branches",
-          "line": 17
+          "line": 19
         },
         {
           "level": 2,
           "text": "Institutions matter before a post-work society",
-          "line": 23
+          "line": 25
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -648,7 +648,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/01-BLUEPRINT.md": {
-      "sha256": "c546eaa9c033f7fc226a5a2436a9f5d0d947dc3ba83b69ec611751da3f81b870",
+      "sha256": "72afcf602839ece6cd8d47adf5a24926e0e7e576a8f5bc7c6c69ca0b6d8a18fe",
       "headings": [
         {
           "level": 1,
@@ -668,12 +668,12 @@
         {
           "level": 2,
           "text": "Products and resources",
-          "line": 19
+          "line": 21
         },
         {
           "level": 2,
           "text": "Boundaries that should survive expansion",
-          "line": 25
+          "line": 27
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -984,7 +984,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/12-THE-OPERATOR-COUNTER-READING.md": {
-      "sha256": "a723a3e96689951727fb3cfcdbba84b27b3d674d727254dadcd6aec8ff9d27f0",
+      "sha256": "72ca59992b2fae0c5c1ed378b7383ef54f9b12c33cd31a283e2bab04c895d5d3",
       "headings": [
         {
           "level": 1,
@@ -1004,12 +1004,12 @@
         {
           "level": 2,
           "text": "What if the verifier is wrong?",
-          "line": 17
+          "line": 19
         },
         {
           "level": 2,
           "text": "What if the institution can route around opposition?",
-          "line": 23
+          "line": 27
         }
       ],
       "assurance": "editorial_inventory_only"
