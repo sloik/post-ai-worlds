@@ -22,6 +22,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [What an AI-native company would have to prove](2026-12-05-blomfield-ai-native-company.md) checks Blomfield’s reported YC example and proposes tests for operating gains, worker discretion and effective control.
 
+[Will a fully AI-designed chip work in silicon before 2035?](forecasts/2026-12-05-fully-ai-designed-chip.md) issues Q20 at 76% and traces the evidence from automated design through fabricated silicon.
+
 ## Signals worth developing
 
 Track capability and concentration separately. Candidate indicators include practical model portability, switching cost, independent access to compute and energy, productive ownership, labour bargaining power, enforceable public oversight, synthetic-companion use, displacement of human interaction, AI-welfare advocacy, and cultural expression around automation. Each needs a population, measurement instrument, sampling limits and a dated baseline before prospective thresholds can be registered.

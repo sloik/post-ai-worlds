@@ -1351,5 +1351,80 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md#resolution-rules-for-q14q19"
+  },
+  {
+    "id": "fully-ai-designed-chip",
+    "title": "Will a fully AI-designed chip work in silicon before 2035?",
+    "criteria_version": "1.0",
+    "criteria": "At least one complete, independently specified integrated-circuit device demonstrates its intended function on fabricated silicon. From a functional brief, AI chooses the substantive architecture or circuit topology, implements the logic or schematics, directs physical implementation and verification closure, and produces the design revision sent to fabrication. Humans may specify requirements and constraints, provide standard IP and tools, review and approve, arrange fabrication and perform lab tests. Material human design decisions or fixes disqualify that revision. A self-contained prototype on a shared shuttle can count. An existing complete core, a block within a larger custom chip, a simulated result, an FPGA or a board built from existing chips cannot count.",
+    "window_start": "2026-12-06",
+    "deadline": "2034-12-31",
+    "issued_on": "2026-12-05",
+    "prob": 0.76,
+    "status": "Open forecast",
+    "forecast_id": 20,
+    "forecaster": "Argo",
+    "prior": 0.65,
+    "prior_basis": "Subjective 65% starting point for one public success worldwide over roughly eight years. Mature-node shuttles make the prototype route feasible, while physical failures and incomplete public provenance remain plausible.",
+    "prior_role": "Judgmental starting point for the operator estimate.",
+    "method": "One operator forecast. A 65% prior with a joint 1.8× design-progress update and a 0.95× conditional disclosure and verification adjustment yields 76%. A conditional chain checks the design, working silicon and public evidence gates. Review on 5 February 2027.",
+    "views": [
+      0.76
+    ],
+    "why_right": [
+      "QiMeng reports an automatically generated CPU core operating in fabricated silicon. Princeton and Texas Instruments report fabricated and measured AI-designed RF circuits.",
+      "Design Conductor and Frostbite bring more design stages under AI control before fabrication. One qualifying prototype with an inspectable record is sufficient."
+    ],
+    "why_wrong": [
+      "A seemingly autonomous flow may still depend on a human engineer to make substantive fixes before tape-out or after a failed first chip.",
+      "A successful chip may be demonstrated publicly while the design history stays private. Published work may also stay at the block level."
+    ],
+    "up_trigger": {
+      "description": "Traceable AI ownership across a complete chip plus documented foundry acceptance or fabrication and a named plan to release functional silicon tests.",
+      "lr": 2.0
+    },
+    "down_trigger": {
+      "description": "By the end of 2029, at least two foundry-backed complete-device attempts require material human design fixes, with no competing traceable AI-owned foundry submission.",
+      "lr": 0.5
+    },
+    "resolver": "The Observatory maintainer archives a technical record backed by design history, run artifacts or named independent audit. It must tie the exact taped-out revision to measured intended function, with inspectable silicon test artifacts or unaffiliated technical confirmation. Both the first successful demonstration and its evidence must be public as specified in the GitHub record within the prospective window, before 1 January 2035 UTC. If no case qualifies, resolve NO after documented search through 28 February 2035. Ambiguous, private and late evidence cannot qualify.",
+    "sources": [
+      {
+        "title": "ICT/CAS: Enlightenment-1 silicon and scope",
+        "url": "https://sklp.ict.ac.cn/xwzx/202307/t20230717_170860.html"
+      },
+      {
+        "title": "IJCAI: Automated CPU Design by Learning from Input-Output Examples",
+        "url": "https://www.ijcai.org/proceedings/2024/0425.pdf"
+      },
+      {
+        "title": "Chip-Chat: Conversational Hardware Design",
+        "url": "https://arxiv.org/abs/2305.13243"
+      },
+      {
+        "title": "Princeton and Texas Instruments: AI-enabled RF circuit synthesis and silicon measurements",
+        "url": "https://collaborate.princeton.edu/en/publications/ai-enabled-design-space-discovery-and-end-to-end-synthesis-for-rf/"
+      },
+      {
+        "title": "Design Conductor: Autonomous RISC-V design to layout",
+        "url": "https://arxiv.org/abs/2603.08716"
+      },
+      {
+        "title": "Architect Labs: Frostbite pre-silicon results",
+        "url": "https://architectlabs.com/blog/frostbite"
+      },
+      {
+        "title": "OpenAI: Chip-design changes in Jalapeño and AMD hardware",
+        "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-05",
+        "prob": 0.76,
+        "reason": "Initial estimate under prospective whole-device design, working silicon and public provenance criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-05-fully-ai-designed-chip.md"
   }
 ]

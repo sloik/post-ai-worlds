@@ -166,14 +166,14 @@
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "a13542669388a3d88647f89ac09c1deb0b639178f937c37d79eac3f547c34c01"
+      "sha256": "1f940fef94cb71bf6e5610ea939acda0d8e5533dc5f3d85d56c3ed05344155aa"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "9077dcc589750d83fa352664048a5434aa8cca6b521299b2d97126884ba73aae"
+      "sha256": "b8c063334614b0e5624623ec95326047f49f638d73b92e4bf7f590609ba587dc"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -223,6 +223,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
       "kind": "document",
       "sha256": "c8dd2f85f78c7295a9596b28d5920944b164c00cc1b71c09887ee9e6b0276359"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
+      "label": "Will a fully AI-designed chip work in silicon before 2035?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
+      "kind": "document",
+      "sha256": "f0d5f40560e6567227a2c72525adfb7c7b2650ff40eca6dad64a9b127c4e0e3f"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -1403,12 +1410,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        50
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        54
+        56
       ],
       "anchors": []
     },
@@ -1418,7 +1435,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -1428,7 +1445,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1438,7 +1455,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1478,7 +1495,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1538,7 +1555,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1554,11 +1571,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        25
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/social-measurement-protocol.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1568,7 +1595,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        54
+        56
       ],
       "anchors": []
     },
@@ -1578,7 +1605,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        54
+        56
       ],
       "anchors": []
     },

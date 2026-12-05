@@ -47,4 +47,6 @@ Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz wit
 
 - **New forecasts issued 2026-12-02, Q14–Q19.** At least 50%, at least 75% and exactly 100% self-directed compute in one qualifying frontier company have 46% / 31% / 6% odds by end 2030 and 68% / 53% / 18% by end 2035. Every case requires 25% of the same denominator for owned downstream operations. Review on 5 February 2027. Resolve after the respective deadlines by 28 February 2031 or 2036. [Compute allocation forecast](forecasts/2026-12-02-frontier-compute-allocation.md)
 
+- **Q20 issued 2026-12-05 at 76%.** On 5 February 2027, review traceable full-device foundry submissions, material human sign-off fixes and revision-matched silicon measurements. Resolve after the 2034 cutoff with a documented search through 28 February 2035. [Forecast and resolution rules](forecasts/2026-12-05-fully-ai-designed-chip.md)
+
 Canonical public records: [frozen issued export](forecasts/2026-11-05-records.json) and [website snapshot](../website/content/observatory.json). Earlier private calculation/source ledgers remain historical and are not required to read these public records. Rebuild the canonical website after accepted snapshot changes; retain the immutable initial export.

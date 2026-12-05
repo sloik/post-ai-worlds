@@ -88,7 +88,9 @@ for i,q in enumerate(d['questions']):
   trigger=q[field];p+=f'<dt>{label}</dt><dd>{e(trigger["description"])} Proposed likelihood-ratio multiplier: {trigger["lr"]}. This is an update rule for review, not an automatic score.</dd>'
  p+='</dl></details><details><summary>How we estimated this +</summary><dl>'
  for field,label in [('prior_basis','One contributing analyst’s starting point'),('reference_class','Reference-class limitations'),('method','Combining perspectives'),('confidence_note','Limits of confidence')]:p+=f'<dt>{label}</dt><dd>{e(q[field])}</dd>'
- p+=f'<dt>Separately elicited views</dt><dd>{views}. The spread reflects analyst disagreement, not a confidence interval. Shared model-family and source dependencies limit the ensemble.</dd><dt>Current record</dt><dd>Forecast #{q["forecast_id"]} · initial estimate {initial}%{current_note} · not yet resolved or scored.</dd></dl><p class="eyebrow">PRIMARY EVIDENCE</p><ul class="forecast-sources">'
+ if len(q['views']) > 1:
+  p+=f'<dt>Separately elicited views</dt><dd>{views}. The spread reflects analyst disagreement, not a confidence interval. Shared model-family and source dependencies limit the ensemble.</dd>'
+ p+=f'<dt>Current record</dt><dd>Forecast #{q["forecast_id"]} · initial estimate {initial}%{current_note} · not yet resolved or scored.</dd></dl><p class="eyebrow">PRIMARY EVIDENCE</p><ul class="forecast-sources">'
  for source in q['sources']:p+=f'<li><a href="{e(source["url"],quote=True)}">{e(source["title"])} ↗</a></li>'
  p+='</ul>'
  p+='</details></article>'
