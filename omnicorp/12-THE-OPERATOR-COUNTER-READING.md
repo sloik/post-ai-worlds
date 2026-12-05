@@ -14,7 +14,7 @@ Revenue per person can rise through better delivery, higher prices, a favourable
 
 A small organisation can also underestimate the work previously supplied by a founder or specialist. Written procedures may preserve important knowledge without preserving judgment, relationships or urgency. Test a planned absence and inspect the resulting decisions rather than assuming a manual resolves the dependency.
 
-In the reporting example, ask an authorised substitute to resume pending work with only the records they are allowed to use. Treat correct deferral as a valid outcome. Test provider exit separately by revoking access and completing a named request through another provider or the manual process. Check who can reconcile pending work and whether recovery meets the agreed tolerance. [Reporting and recovery tests](../evidence/2026-12-05-blomfield-ai-native-company.md)
+In the reporting example, ask an authorised substitute to resume pending work with only the records they are allowed to use. Treat correct deferral as a valid outcome. Test provider exit separately by disconnecting the original provider and completing a named request through an alternative or the manual process using only records already available. Check who can reconcile pending work and whether recovery meets the agreed time and quality limits without the original provider’s cooperation. [Reporting and recovery tests](../evidence/2026-12-05-blomfield-ai-native-company.md)
 
 ## What if the verifier is wrong?
 
