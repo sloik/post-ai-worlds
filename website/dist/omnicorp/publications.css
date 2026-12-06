@@ -16,3 +16,87 @@
 .editorial-note p,.home-library-top p,.library-close>p:not(.eyebrow){font-size:17px;line-height:1.85}.paper-card>p:not(.eyebrow){font-size:17px;line-height:1.8}.paper-card-top,.paper-card .eyebrow,.paper-read{font-size:12px;line-height:1.7}.paper-card-top{flex-wrap:wrap}.paper-search input{font-size:17px;padding:14px}.paper-search>span,.result-count{font-size:13px}.library-filters button{font-size:16px;padding:13px 17px}.article-meta,.print-paper{font-size:13px;line-height:1.8}.article-meta{gap:18px 25px}.article-toc nav a{font-size:15px;line-height:1.6;padding:12px 0 12px 15px}.article-toc>.eyebrow,.toc-library,.paper-status,.section-number{font-size:12px}.paper-body p{font-size:20px;line-height:1.85}.paper-body li{font-size:18px;line-height:1.8}.paper-body .open-questions .eyebrow,.paper-body .paper-sources .eyebrow{font-size:12px}.edition-note p{font-size:15px;line-height:1.8}.edition-note p.mono{font-size:12px}.article-graphic figcaption{font-size:12px;line-height:1.8}.back-library{font-size:14px}.home-paper>.mono,.home-paper>span:last-child{font-size:13px}.observatory-bridge .mono{font-size:12px}.observatory-bridge>span:last-child{font-size:16px;line-height:1.8}.article-layout{grid-template-columns:260px minmax(0,720px);gap:55px}.contact-address small{font-size:14px}
 @media(max-width:1050px){.article-layout{grid-template-columns:210px minmax(0,680px);gap:30px}}
 @media(max-width:700px){.publication-page header{height:auto;min-height:105px;padding:18px 0;gap:18px}.publication-page header nav{width:100%;margin:0;justify-content:flex-start;gap:25px}.publication-page header nav a{font-size:15px}.paper-card h3{font-size:30px}.paper-card>p:not(.eyebrow){font-size:17px}.paper-card-top,.paper-card .eyebrow,.paper-read{font-size:12px}.editorial-note p{font-size:17px}.library-filters button{font-size:15px}.article-meta,.print-paper{font-size:12px}.article-toc nav{grid-template-columns:1fr}.article-toc nav a{font-size:16px}.paper-body p{font-size:18px;line-height:1.9}.paper-body li{font-size:17px}.edition-note p{font-size:15px}.article-graphic figcaption{font-size:12px}.observatory-bridge .mono{font-size:12px}.observatory-bridge>span:last-child{font-size:16px}.article-layout{display:flex}.paper-card{padding:25px}.library-orbit span{font-size:12px}}
+
+.succession-graphic {
+  container-type: inline-size;
+  margin: 30px 0;
+  padding: clamp(16px, 2.5vw, 24px);
+  border: 1px solid #3f542f;
+  background-color: #0a1012;
+  background-image:
+    radial-gradient(ellipse at 50% 20%, #294b2255, transparent 75%),
+    linear-gradient(#31452f38 1px, transparent 1px),
+    linear-gradient(90deg, #31452f38 1px, transparent 1px);
+  background-size: auto, 24px 24px, 24px 24px;
+}
+.succession-graphic figcaption {
+  margin-bottom: 20px;
+  color: var(--acid);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.succession-graphic .succession-graphic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.succession-graphic-paired .succession-graphic-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.succession-graphic-grid li {
+  --trace: var(--acid);
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 12px;
+  padding: 16px 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+  border: 1px solid #415b39;
+  background: #102019ed;
+  text-align: center;
+}
+.succession-graphic-grid li:nth-child(even) { --trace: var(--cyan); }
+.succession-graphic-paired .succession-graphic-grid li { text-align: left; }
+.succession-graphic-paired span { font-size: 15px; }
+.succession-graphic svg {
+  width: 96px;
+  max-width: 100%;
+  height: auto;
+  fill: none;
+  stroke: var(--trace);
+  stroke-width: 1.5;
+}
+.succession-graphic .diagram-trace { stroke-dasharray: 3 4; }
+.succession-graphic strong {
+  display: block;
+  color: var(--trace);
+  font: 600 15px/1.4 var(--mono);
+}
+.succession-graphic span {
+  display: block;
+  margin-top: 5px;
+  color: #bac8b5;
+  font-size: 14px;
+  line-height: 1.45;
+}
+@container (max-width: 500px) {
+  .succession-graphic .succession-graphic-grid { grid-template-columns: 1fr; }
+  .succession-graphic-grid li {
+    grid-template-columns: 60px minmax(0, 1fr);
+    justify-items: start;
+    align-items: center;
+    text-align: left;
+  }
+}
+@media print {
+  .succession-graphic { break-inside: avoid; }
+  .succession-graphic, .succession-graphic-grid li { background: white; }
+  .succession-graphic-grid li { --trace: #222; }
+  .succession-graphic-grid li:nth-child(even) { --trace: #222; }
+  .succession-graphic figcaption, .succession-graphic span { color: #222; }
+}
