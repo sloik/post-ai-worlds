@@ -22,6 +22,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [What an AI-native company would have to prove](2026-12-05-blomfield-ai-native-company.md) checks Blomfield’s reported YC example and proposes tests for operating gains, worker discretion and effective control.
 
+[AI mathematics and lab pacing](2026-12-12-ai-math-and-lab-pacing.md) checks December’s AI-mathematics releases, Anthropic’s automated-R&D determination and an Evans–Sinofsky conversation on platform shifts. It records Q01 rising to 74% and the automated-researcher proxy falling to 38%.
+
 [Will a fully AI-designed chip work in silicon before 2035?](forecasts/2026-12-05-fully-ai-designed-chip.md) issues Q20 at 76% and traces the evidence from automated design through fabricated silicon.
 
 ## Signals worth developing

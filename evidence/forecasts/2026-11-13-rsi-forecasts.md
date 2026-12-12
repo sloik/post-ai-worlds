@@ -87,4 +87,8 @@ F1, F2, F3 and F4 remain at 13%, 39%, 41% and 10%. Kokotajlo’s conditional end
 
 At the maintainer’s request, F1–F4 now appear on the Observatory as Q09–Q12. Their criteria, issue date, three views and probability history are unchanged; the observation window is read as opening on 14 November 2026. The Observatory format needs a proposed multiplier for each update trigger above. These were added for review use only: F1 2.0 up and 0.6 down, F2 1.8 and 0.6, F3 1.6 and 0.6, F4 2.5 and 0.4. They are not part of the issued criteria. [Observatory](https://stocki-apps.pages.dev/omnicorp/observatory/#unaffiliated-4x-acceleration)
 
+## 12 December 2026 review
+
+F3 falls from 41% to **38%** (subjective 0.88× on odds; ledger 85). The question scores an official company claim. Anthropic now writes that its models are not capable of full recursive self-improvement and quotes its chief executive calling it “dangerous and ill-advised”, and it has delayed its next frontier pretraining run. OpenAI writes that its reporting “should not be read as an intention to pursue full RSI”. Rising unassisted success on bounded research tasks and GPT-6.3 Astra’s High self-improvement rating limit the cut. F1 stays at 13%: Anthropic’s 2.17× is a producer estimate below 4×. F2 stays at 39%: the off-cycle update neither republishes the R&D Automation Index nor promises a successor. F4 stays at 10%. [AI mathematics and lab pacing](../2026-12-12-ai-math-and-lab-pacing.md#forecast-review)
+
 [Forecast review queue](../FORECAST-REVIEWS.md) · [Forecasting guide](../../docs/forecasting-guide.md)

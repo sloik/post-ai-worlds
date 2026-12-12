@@ -162,18 +162,25 @@
       "sha256": "2a11bbeaf420c36234875d0a21e45ffb130dfa9a3dcfc450ae9a526d1e860c61"
     },
     {
+      "id": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "label": "AI mathematics, lab pacing and the platform-shift argument",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "kind": "document",
+      "sha256": "f27c43b64a68b2df1b4521836944f7da8fa30f92a4a94d2f6d11a2ff246cff58"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "1f940fef94cb71bf6e5610ea939acda0d8e5533dc5f3d85d56c3ed05344155aa"
+      "sha256": "0c2b858e7fa564284d98c67835d7d61413cf7a9f88342f74a16b28d40cda5c3e"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "b8c063334614b0e5624623ec95326047f49f638d73b92e4bf7f590609ba587dc"
+      "sha256": "f92b1d65e2ee6e36919be9ea79dc35fc96dcdb3c611896153f71e9a3a00e9a20"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -187,7 +194,7 @@
       "label": "Forecasts issued 13 November 2026: research-automation claims",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "kind": "document",
-      "sha256": "b5c54eb4a9bfbd7595d83d9adc4d03b0866802149472d1ed780dd71b548dab64"
+      "sha256": "7b7645690cddcf4277fc108ad25b06ab8dc17c47eb7bee35db76edc07ea270dc"
     },
     {
       "id": "evidence/forecasts/2026-11-21-ai-only-operations.md",
@@ -348,7 +355,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "89b7731d6a84cbb6df020d818a51c7c6afa77428c89a755d6f11f65e14bc2c91"
+      "sha256": "89b19b88f1ac9b85965f7107000a1c737efc3b115a13d3ef9426dfa67724df7e"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -418,7 +425,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "0aa39dcdf4cd3264e68f790bf1b03c84bb6dd8f76c3a4896047472d526e7bbaf"
+      "sha256": "904cf4209d9a5d7263d4002372d45e4d6908ea3fbbbba6a194abdc15df423b8b"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1251,6 +1258,86 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "evidence/2026-12-04-ai-walls.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        48
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "evidence/FORECAST-REVIEWS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        78
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        78
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "omnicorp/11-THE-INCOMPRESSIBLE-HUMAN.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        49
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        53
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "post-ai/02-DEMAND-SIDE.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        46
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "post-ai/03-SIGNALS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        54
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "target": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "source_lines": [
+        49
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1361,6 +1448,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        52
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1425,7 +1522,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        56
+        58
       ],
       "anchors": []
     },
@@ -1435,7 +1532,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -1445,7 +1542,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1455,7 +1552,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1495,7 +1592,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -1551,11 +1648,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        25
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/companions-and-civic-dependence.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1575,7 +1682,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1585,7 +1692,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1595,7 +1702,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        56
+        58
       ],
       "anchors": []
     },
@@ -1605,7 +1712,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        56
+        58
       ],
       "anchors": []
     },
@@ -1666,7 +1773,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "source_lines": [
-        90
+        94
       ],
       "anchors": []
     },
@@ -1708,11 +1815,23 @@
     },
     {
       "source": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
+      "source_lines": [
+        92
+      ],
+      "anchors": [
+        "forecast-review"
+      ]
+    },
+    {
+      "source": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "target": "evidence/FORECAST-REVIEWS.md",
       "relation": "markdown_link",
       "source_file": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "source_lines": [
-        90
+        94
       ],
       "anchors": []
     },
@@ -2252,6 +2371,18 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        29
+      ],
+      "anchors": [
+        "omnicorp-and-post-ai"
+      ]
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
@@ -2733,6 +2864,16 @@
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
         45
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        59
       ],
       "anchors": []
     },
