@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-05",
-  "summary": "Where can AI progress stall? The latest review compares model gains with the workflow, research, infrastructure and investment constraints that govern what gets delivered.",
+  "reviewed_on": "2026-12-12",
+  "summary": "December brought major AI mathematics releases from two laboratories, still without released provenance or independent endorsement. Anthropic reports that AI now substantially drives its R&D acceleration and has slowed its next frontier run.",
   "events": [
     {
       "id": "chatgpt",
@@ -831,6 +831,67 @@
       ],
       "motion": "mixed",
       "assessed_on": "2026-12-02"
+    },
+    {
+      "id": "ai-math-december-2026",
+      "date": "2026-12-04",
+      "assessed_on": "2026-12-12",
+      "title": "Two laboratories release major mathematics results",
+      "lane": "Scientific work",
+      "direction": "New in-window research candidates",
+      "evidence": "Laboratory repositories with Lean files, press coverage and expert reactions",
+      "lineage": "Anthropic (invariant subspace counterexample, 2 December) and OpenAI (exotic four-sphere, 4 December), with a separate anonymous Lean release and Yang–Mills constructions",
+      "claim": "An Anthropic research model reportedly found a counterexample settling the invariant subspace problem. OpenAI released an exotic four-sphere disproving the smooth four-dimensional Poincaré conjecture.",
+      "interpretation": "Checking formal statements is now cheap. The scarce steps are statement fidelity, contribution provenance and expert understanding.",
+      "limit": "No released prompts or transcripts, no audited statement fidelity and no correctness-and-novelty endorsement by two unaffiliated experts. Both strongest cases are pure mathematics.",
+      "comparison": "Q01 rises from 72% to 74%, below its up-trigger.",
+      "source": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source_title": "Quanta Magazine — The AI Avalanche Continues to Sweep Over Math",
+      "affects": [
+        "independent-research"
+      ],
+      "motion": "support"
+    },
+    {
+      "id": "anthropic-automated-rd-threshold",
+      "date": "2026-12-10",
+      "assessed_on": "2026-12-12",
+      "title": "Anthropic says AI now substantially drives its R&D acceleration",
+      "lane": "Cumulative improvement",
+      "direction": "Producer determination of an automated-R&D threshold, with pacing measures",
+      "evidence": "Producer risk-report update with redactions",
+      "lineage": "Anthropic; extends METR’s October assessment",
+      "claim": "Anthropic estimates a 2.17× increase in its capability-index slope since about October 2025, attributes much of the continued acceleration to AI and reports some autonomous production-quality improvements.",
+      "interpretation": "It delays its next frontier pretraining run, adds a 14-day wait before capabilities use and says full recursive self-improvement would be dangerous. OpenAI similarly disavows that goal.",
+      "limit": "Self-reported and redacted, with no preregistered checkpoint series or unaffiliated estimate at 4×. The R&D Automation Index is not republished.",
+      "comparison": "Q03 stays at 40% and Q09 at 13%. The official automated-researcher proxy Q11 falls from 41% to 38%.",
+      "source": "https://www.anthropic.com/news/risk-report-updates",
+      "source_title": "Anthropic — Updating the alignment and AI R&D risk assessments",
+      "affects": [
+        "improvement-loop",
+        "unaffiliated-4x-acceleration",
+        "anthropic-index-half-ai-led",
+        "automated-researcher-declaration"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "evans-sinofsky-platform-shift",
+      "date": "2026-12-04",
+      "assessed_on": "2026-12-12",
+      "title": "Evans and Sinofsky: models as infrastructure, value up the stack",
+      "lane": "Real-world usefulness",
+      "direction": "Commentary on value capture and diffusion",
+      "evidence": "Podcast, with factual claims checked against primary data",
+      "lineage": "a16z interview on Evans’s November presentation",
+      "claim": "Foundation models may resemble telecoms infrastructure, while adoption stays broad but shallow and output outruns the capacity to review it.",
+      "interpretation": "Supports measuring accepted output and review cost rather than generated volume, and the closed-loop versus open-loop distinction between domains.",
+      "limit": "Commentary. Its capex, daily-use and employment claims are overstated against filings, Pew and BLS data.",
+      "comparison": "No forecast changes.",
+      "source": "https://youtu.be/RN0RgOeBXNE",
+      "source_title": "a16z — The Two Things That Changed in AI This Year",
+      "affects": [],
+      "motion": "mixed"
     }
   ],
   "questions": [
@@ -847,7 +908,7 @@
       "resolver": "Public papers, released provenance and independent validation records. Ambiguous provenance leaves the case unqualified; no public qualifying record by the deadline resolves NO. Only records first published within the stated prospective observation window count.",
       "window_start": "2026-11-06",
       "criteria_version": "1.0",
-      "prob": 0.72,
+      "prob": 0.74,
       "issued_on": "2026-11-05",
       "forecaster": "Argo / research-team synthesis",
       "prior": 0.5,
@@ -922,6 +983,11 @@
           "date": "2026-11-27",
           "prob": 0.72,
           "reason": "Independent Comparator and kernel checks strengthen correctness for Alpöge’s formal result. A single forecaster applied a subjective 1.12× multiplier on prior odds, below the full trigger. The case still lacks qualifying AI-origin provenance and a separate validated research domain."
+        },
+        {
+          "date": "2026-12-12",
+          "prob": 0.74,
+          "reason": "December’s mathematics releases from two unaffiliated laboratories widen the candidate pool. None has released provenance or two unaffiliated endorsements, and both strongest cases are pure mathematics. A single forecaster applied a subjective 1.10× multiplier on prior odds, below the full trigger."
         }
       ],
       "forecast_id": 1,
@@ -1656,7 +1722,7 @@
         0.42,
         0.3
       ],
-      "prob": 0.41,
+      "prob": 0.38,
       "forecast_id": 11,
       "probability_history": [
         {
@@ -1668,6 +1734,11 @@
           "date": "2026-11-24",
           "prob": 0.41,
           "reason": "Reported AI design contributions and growing autonomous success on bounded tasks."
+        },
+        {
+          "date": "2026-12-12",
+          "prob": 0.38,
+          "reason": "Anthropic and OpenAI publicly disavow full recursive self-improvement and Anthropic paces its frontier run, lowering the chance of an official full-automation claim. Subjective 0.88× on odds."
         }
       ],
       "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-11-13-rsi-forecasts.md"
@@ -2503,6 +2574,12 @@
       "reason": "Q20 opens at 76%. QiMeng provides fabricated evidence for AI-generated CPU logic, while Design Conductor and Frostbite provide pre-silicon evidence for broader design automation. The new milestone requires AI ownership across the complete device and public evidence from working silicon. Review on 5 February 2027.",
       "initial_forecasts": 1,
       "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-12",
+      "title": "AI mathematics and laboratory pacing",
+      "reason": "Major mathematics releases arrive from two laboratories without released provenance or independent endorsement; Q01 rises from 72% to 74%. Anthropic reports a crossed automated-R&D threshold and slows its next frontier run while both laboratories disavow full recursive self-improvement; Q11 falls from 41% to 38%. Review on 5 February 2027.",
+      "forecast_changes": 2
     }
   ],
   "curve_milestones": [
