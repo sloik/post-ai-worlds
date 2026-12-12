@@ -10,6 +10,31 @@ def forecast_date(value):
     return f'{parsed.day} {parsed:%B %Y}'
 
 
+def history_chart(q, today):
+    """Inline step chart of a forecast's probability history (no reasons, no script)."""
+    hist=q['probability_history'];start=date.fromisoformat(q['issued_on']);end=max(date.fromisoformat(today),date.fromisoformat(hist[-1]['date']))
+    span=max((end-start).days,1);vals=[round(h['prob']*100) for h in hist]
+    lo=max(0,min(vals)-5);hi=min(100,max(vals)+5)
+    if hi-lo<20:
+        mid=(hi+lo)/2;lo=max(0,round(mid-10));hi=min(100,lo+20);lo=hi-20
+    W,H,L,R,T,B=300,72,34,44,10,18
+    x=lambda day:L+(W-L-R)*(date.fromisoformat(day)-start).days/span
+    y=lambda v:T+(H-T-B)*(hi-v)/(hi-lo)
+    pts=[(x(h['date']) if i else L,y(v)) for i,(h,v) in enumerate(zip(hist,vals))]
+    path=f'M{pts[0][0]:.1f},{pts[0][1]:.1f}'
+    for px,py in pts[1:]:path+=f'H{px:.1f}V{py:.1f}'
+    path+=f'H{W-R:.1f}'
+    dots=''.join(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{3.5 if i==len(pts)-1 else 2.5}"/>' for i,(px,py) in enumerate(pts))
+    label='Probability history: '+', '.join(f'{v}% on {forecast_date(h["date"])}' for h,v in zip(hist,vals))+f'. Vertical axis {lo}% to {hi}%.'
+    return (f'<figure class="forecast-history"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(label,quote=True)}">'
+            f'<line class="grid" x1="{L}" y1="{T}" x2="{W-R}" y2="{T}"/><line class="grid" x1="{L}" y1="{H-B}" x2="{W-R}" y2="{H-B}"/>'
+            f'<text class="axis" x="{L-6}" y="{T+4}" text-anchor="end">{hi}%</text><text class="axis" x="{L-6}" y="{H-B+4}" text-anchor="end">{lo}%</text>'
+            f'<path class="line" d="{path}"/><g class="dots">{dots}</g>'
+            f'<text class="now" x="{W-R+6}" y="{pts[-1][1]+4:.1f}">{vals[-1]}%</text>'
+            f'<text class="axis" x="{L}" y="{H-3}">{start:%d %b %Y}</text><text class="axis" x="{W-R}" y="{H-3}" text-anchor="end">{end:%d %b %Y}</text>'
+            f'</svg><figcaption class="mono">HOW THIS ESTIMATE MOVED · {len(hist)} {"POINT" if len(hist)==1 else "POINTS"}</figcaption></figure>')
+
+
 d=json.loads((ROOT/'content/observatory.json').read_text())
 SLUG=re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 for kind,items in (('event',d['events']),('question',d['questions'])):
@@ -81,7 +106,7 @@ for i,q in enumerate(d['questions']):
  issued_note=f' at {initial}% · revised {hist[-1]["date"]}' if revised else ''
  current_note=f' · current estimate {percent}% since {hist[-1]["date"]}: {e(hist[-1]["reason"])}' if revised else ''
  views=' / '.join(str(round(x*100))+'%' for x in q['views'])
- p+=f'<article class="forecast-card" id="{q["id"]}"><div class="forecast-card-top mono"><span>Q{i+1:02} / {e(q["lane"])}</span><span>BY {q["deadline"]}</span><a class="permalink" href="#{q["id"]}" data-permalink aria-label="Copy link to forecast Q{i+1:02}">Copy link</a></div><h3>{e(q["title"])}</h3><div class="forecast-number"><strong>{percent}<span>%</span></strong><div>CHANCE OF YES<small>New public record by {q["deadline"]}<br>Issued {forecast_date(q["issued_on"])}{issued_note} · open forecast</small></div></div><p class="forecast-precision">Subjective estimate, not an empirical base rate or a singularity probability.</p><p class="forecast-record-link"><a class="text-link" href="'+e(q.get("record_url",FROZEN_RECORDS),quote=True)+'">Forecast record on GitHub ↗</a></p><details class="forecast-reasons"><summary>Why this may happen, and why we might be wrong +</summary><div class="forecast-cases"><div><h4>Why we think this may happen</h4><ul>'+''.join('<li>'+e(x)+'</li>' for x in q['why_right'])+'</ul></div><div><h4>Why we might be wrong</h4><ul>'+''.join('<li>'+e(x)+'</li>' for x in q['why_wrong'])+'</ul></div></div></details><details><summary>Exact outcome, timeframe & update signals +</summary><dl>'
+ p+=f'<article class="forecast-card" id="{q["id"]}"><div class="forecast-card-top mono"><span>Q{i+1:02} / {e(q["lane"])}</span><span>BY {q["deadline"]}</span><a class="permalink" href="#{q["id"]}" data-permalink aria-label="Copy link to forecast Q{i+1:02}">Copy link</a></div><h3>{e(q["title"])}</h3><div class="forecast-number"><strong>{percent}<span>%</span></strong><div>CHANCE OF YES<small>New public record by {q["deadline"]}<br>Issued {forecast_date(q["issued_on"])}{issued_note} · open forecast</small></div></div>'+history_chart(q,d['reviewed_on'])+f'<p class="forecast-precision">Subjective estimate, not an empirical base rate or a singularity probability.</p><p class="forecast-record-link"><a class="text-link" href="'+e(q.get("record_url",FROZEN_RECORDS),quote=True)+'">Forecast record on GitHub ↗</a></p><details class="forecast-reasons"><summary>Why this may happen, and why we might be wrong +</summary><div class="forecast-cases"><div><h4>Why we think this may happen</h4><ul>'+''.join('<li>'+e(x)+'</li>' for x in q['why_right'])+'</ul></div><div><h4>Why we might be wrong</h4><ul>'+''.join('<li>'+e(x)+'</li>' for x in q['why_wrong'])+'</ul></div></div></details><details><summary>Exact outcome, timeframe & update signals +</summary><dl>'
  for field,label in [('criteria','What counts as YES'),('resolver','Resolution source & edge cases')]:p+=f'<dt>{label}</dt><dd>{e(q[field])}</dd>'
  p+=f'<dt>Observation window</dt><dd>{forecast_date(q["window_start"])} through {q["deadline"]} at 23:59 UTC. Criteria version {e(q["criteria_version"])}. Previously published cases do not count as new outcomes.</dd>'
  for field,label in [('up_trigger','Evidence that would raise the probability'),('down_trigger','Evidence that would lower it')]:
