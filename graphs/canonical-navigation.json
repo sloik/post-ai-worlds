@@ -173,14 +173,14 @@
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "0c2b858e7fa564284d98c67835d7d61413cf7a9f88342f74a16b28d40cda5c3e"
+      "sha256": "9babbc5c67199d38d2849b75ec2cbbab7d2d0a66a917a2287c2733a4c94038ad"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "f92b1d65e2ee6e36919be9ea79dc35fc96dcdb3c611896153f71e9a3a00e9a20"
+      "sha256": "e2e33ecc831192f4f250131c2322c2895986805fe2aba04eded92ff922f9ed1e"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -237,6 +237,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
       "kind": "document",
       "sha256": "f0d5f40560e6567227a2c72525adfb7c7b2650ff40eca6dad64a9b127c4e0e3f"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "label": "Who defends us, and what do we demand proof for?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "kind": "document",
+      "sha256": "1746105e958232a94dc78af587b4257042fcd06dbb457dfc619288dd5efa6e25"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -1517,12 +1524,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        54
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        58
+        60
       ],
       "anchors": []
     },
@@ -1532,7 +1549,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -1542,7 +1559,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -1552,7 +1569,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1592,7 +1609,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -1662,7 +1679,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1688,11 +1705,21 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        29
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/social-measurement-protocol.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1702,7 +1729,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        58
+        60
       ],
       "anchors": []
     },
@@ -1712,7 +1739,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        58
+        60
       ],
       "anchors": []
     },

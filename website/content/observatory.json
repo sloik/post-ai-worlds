@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-12",
-  "summary": "December brought major AI mathematics releases from two laboratories, still without released provenance or independent endorsement. Anthropic reports that AI now substantially drives its R&D acceleration and has slowed its next frontier run.",
+  "reviewed_on": "2026-12-16",
+  "summary": "Two new questions ask when a major organisation will let an AI agent act alone in its defence, and when a government will demand machine-checked proof for ordinary software.",
   "events": [
     {
       "id": "chatgpt",
@@ -2432,6 +2432,138 @@
           "reason": "Initial estimate under prospective whole-device design, working silicon and public provenance criteria."
         }
       ]
+    },
+    {
+      "id": "ai-defender-without-approval",
+      "title": "Will a major organisation let an AI agent defend its live systems without approving each action?",
+      "deadline": "2028-12-31",
+      "lane": "Autonomous work",
+      "status": "Open forecast",
+      "criteria": "From 17 December 2026 through 31 December 2028 (UTC), a company on the Fortune Global 500 list published in 2026, a subsidiary it wholly owns, or a national government ministry or agency publicly documents that a general-purpose language model, or its successor, investigates and chooses the response, then isolates machines, disables accounts, revokes credentials or blocks traffic on the organisation’s own live systems. No human approves the individual action first. Limits set in advance and human review or reversal afterwards are allowed. The source must document a real action in ordinary operation or say this mode is in routine use. Preset responses, fixed playbooks, narrow detection models, tests, time-limited pilots and preview features do not count.",
+      "resolver": "The Observatory maintainer archives the organisation’s own publication, filing or official talk, or an account quoting a named employee who speaks for it. Vendor claims and anonymous customers do not count alone. A security vendor counts only for systems it runs for itself. A disclosure first published in the window counts even if the practice began earlier. If nothing qualifies, resolve NO after a documented search through 28 February 2029.",
+      "up": "A major vendor says its own agents routinely isolate its machines without per-action approval.",
+      "down": "A defending agent causes a major outage, or a regulator requires human approval.",
+      "reference_class": "Organisations that adopt autonomous defence without saying so are invisible, so no reliable success rate exists. Microsoft Defender’s automatic disruption shows that preset responses without approval are already routine.",
+      "prior": null,
+      "prior_basis": "The three views were 50%, 40% and 38%, pooled to 43%. All three put the chance that it happens at about 85%; the doubt is mostly about clear public evidence.",
+      "why_right": [
+        "Attacks now move faster than people can approve responses, and vendors gain by showing that they trust their own tools.",
+        "One qualifying organisation is enough, and limits set in advance are allowed."
+      ],
+      "why_wrong": [
+        "Organisations rarely publish how their defences work, and vendor claims alone do not count.",
+        "Official guidance stresses human oversight. One public outage caused by a defending agent could delay adoption."
+      ],
+      "up_trigger": {
+        "description": "Google, Microsoft or another listed company says its own agents routinely isolate its machines, short of the full criteria.",
+        "lr": 3.0
+      },
+      "down_trigger": {
+        "description": "A defending agent causes a major public outage, or a major regulator requires human approval of each action.",
+        "lr": 0.65
+      },
+      "sources": [
+        {
+          "title": "Microsoft: Automatic attack disruption",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption"
+        },
+        {
+          "title": "CrowdStrike: Charlotte AI response defaults",
+          "url": "https://www.crowdstrike.com/en-us/platform/charlotte-ai/"
+        },
+        {
+          "title": "Google: Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "views": [
+        0.5,
+        0.4,
+        0.38
+      ],
+      "prob": 0.43,
+      "forecast_id": 21,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "issued_on": "2026-12-16",
+      "window_start": "2026-12-17",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No single analyst prior was published. Each estimate pools three separately elicited views.",
+      "method": "Geometric mean of odds of three separately elicited AI views, without extremizing. Estimates were reconfirmed after the rules were tightened to exclude preview features. Review on 5 February 2027.",
+      "confidence_note": "All three views share a model family and one evidence pack, with almost no new research by the forecasters. Judgment under limited evidence. The limited search for an existing case cannot rule one out.",
+      "probability_history": [
+        {
+          "date": "2026-12-16",
+          "prob": 0.43,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
+    },
+    {
+      "id": "mandatory-software-proof",
+      "title": "Will a government require machine-checked proof for ordinary commercial software?",
+      "deadline": "2034-12-31",
+      "lane": "Real-world usefulness",
+      "status": "Open forecast",
+      "criteria": "From 17 December 2026 through 31 December 2034 (UTC), a national government, the EU, a US state or a regulator with legal power over a sector finally adopts a binding rule that requires, for at least one stated property, a mathematical proof checked by software and holding for all inputs and states in its stated scope. The proof must cover source code or a binary, not just a design or protocol. The covered class must include software sold or offered to businesses or the public, or a named component used in it. Binding purchasing rules across a national government count. The rule need not be in force yet. Recommending or funding proof, or accepting it as one of several routes, does not count.",
+      "resolver": "The Observatory maintainer decides from the official text. Testing, bounded model checking, ordinary type checking and memory-safe compilation do not count as proof. Industry bodies such as PCI do not count as authorities. Rules limited to aviation, rail, cars, medical devices, nuclear, defence, smart cards and secure hardware, e-voting or blockchain contracts do not count. If nothing qualifies, resolve NO after a documented search through 28 February 2035.",
+      "up": "An official draft makes proof mandatory for a class of ordinary software.",
+      "down": "EU Cyber Resilience Act standards settle without requiring proof.",
+      "reference_class": "We found no binding rule or live proposal of this kind. Swiss e-voting rules require proofs for the voting protocol, not the finished software. No reliable base rate for a wider mandate was available.",
+      "prior": null,
+      "prior_basis": "The three views were 1.7%, 2.5% and 5%, pooled to 2.8% and shown as 3%.",
+      "why_right": [
+        "AI could make proof cheap enough to demand, and a severe attack could trigger an emergency purchasing rule.",
+        "One narrow rule in one country is enough."
+      ],
+      "why_wrong": [
+        "Regulators usually demand an outcome and accept several ways to show it.",
+        "Eight years is short for an idea with no bill that we could find."
+      ],
+      "up_trigger": {
+        "description": "A national government, the EU or a sector regulator publishes a draft that makes proof mandatory for ordinary commercial software.",
+        "lr": 3.0
+      },
+      "down_trigger": {
+        "description": "Harmonised standards for the EU Cyber Resilience Act settle without requiring machine-checked proof.",
+        "lr": 0.4
+      },
+      "sources": [
+        {
+          "title": "Swiss federal ordinance on electronic voting",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/336/de"
+        },
+        {
+          "title": "ARIA: Can AI help us prove software is secure?",
+          "url": "https://aria.org.uk/insights/2026/can-ai-help-us-prove-software-is-secure"
+        },
+        {
+          "title": "Anthropic: AI-written proofs for 123 libraries",
+          "url": "https://www.anthropic.com/research/formal-verification"
+        }
+      ],
+      "views": [
+        0.017,
+        0.025,
+        0.05
+      ],
+      "prob": 0.03,
+      "forecast_id": 22,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "issued_on": "2026-12-16",
+      "window_start": "2026-12-17",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No single analyst prior was published. Each estimate pools three separately elicited views.",
+      "method": "Geometric mean of odds of three separately elicited AI views, without extremizing. Estimates were reconfirmed after the rules were tightened to exclude bounded model checking. Review on 5 February 2027.",
+      "confidence_note": "All three views share a model family and one evidence pack, with almost no new research by the forecasters. Judgment under limited evidence. Argo maintains dodona, an early open-source assurance tool that a proof requirement could benefit, and runs on Anthropic models.",
+      "probability_history": [
+        {
+          "date": "2026-12-16",
+          "prob": 0.03,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
     }
   ],
   "reviews": [
@@ -2580,6 +2712,13 @@
       "title": "AI mathematics and laboratory pacing",
       "reason": "Major mathematics releases arrive from two laboratories without released provenance or independent endorsement; Q01 rises from 72% to 74%. Anthropic reports a crossed automated-R&D threshold and slows its next frontier run while both laboratories disavow full recursive self-improvement; Q11 falls from 41% to 38%. Review on 5 February 2027.",
       "forecast_changes": 2
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Who defends us, and what do we demand proof for?",
+      "reason": "Q21 opens at 43% and Q22 at 3%. Security tools already take preset actions without approval, but we found no major organisation documenting an AI agent that chooses and takes them alone. We found no rule or proposal that requires machine-checked proof for ordinary commercial software. Review on 5 February 2027.",
+      "initial_forecasts": 2,
+      "forecast_changes": 0
     }
   ],
   "curve_milestones": [
