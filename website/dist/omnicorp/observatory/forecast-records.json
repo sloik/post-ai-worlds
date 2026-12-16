@@ -1436,5 +1436,127 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-05-fully-ai-designed-chip.md"
+  },
+  {
+    "id": "ai-defender-without-approval",
+    "title": "Will a major organisation let an AI agent defend its live systems without approving each action?",
+    "criteria_version": "1.0",
+    "criteria": "From 17 December 2026 through 31 December 2028 (UTC), a company on the Fortune Global 500 list published in 2026, a subsidiary it wholly owns, or a national government ministry or agency publicly documents that a general-purpose language model, or its successor, investigates and chooses the response, then isolates machines, disables accounts, revokes credentials or blocks traffic on the organisation’s own live systems. No human approves the individual action first. Limits set in advance and human review or reversal afterwards are allowed. The source must document a real action in ordinary operation or say this mode is in routine use. Preset responses, fixed playbooks, narrow detection models, tests, time-limited pilots and preview features do not count.",
+    "window_start": "2026-12-17",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-16",
+    "prob": 0.43,
+    "status": "Open forecast",
+    "forecast_id": 21,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": null,
+    "prior_basis": "The three views were 50%, 40% and 38%, pooled to 43%. All three put the chance that it happens at about 85%; the doubt is mostly about clear public evidence.",
+    "prior_role": "No single analyst prior was published. Each estimate pools three separately elicited views.",
+    "method": "Geometric mean of odds of three separately elicited AI views, without extremizing. Estimates were reconfirmed after the rules were tightened to exclude preview features. Review on 5 February 2027.",
+    "views": [
+      0.5,
+      0.4,
+      0.38
+    ],
+    "why_right": [
+      "Attacks now move faster than people can approve responses, and vendors gain by showing that they trust their own tools.",
+      "One qualifying organisation is enough, and limits set in advance are allowed."
+    ],
+    "why_wrong": [
+      "Organisations rarely publish how their defences work, and vendor claims alone do not count.",
+      "Official guidance stresses human oversight. One public outage caused by a defending agent could delay adoption."
+    ],
+    "up_trigger": {
+      "description": "Google, Microsoft or another listed company says its own agents routinely isolate its machines, short of the full criteria.",
+      "lr": 3.0
+    },
+    "down_trigger": {
+      "description": "A defending agent causes a major public outage, or a major regulator requires human approval of each action.",
+      "lr": 0.65
+    },
+    "resolver": "The Observatory maintainer archives the organisation’s own publication, filing or official talk, or an account quoting a named employee who speaks for it. Vendor claims and anonymous customers do not count alone. A security vendor counts only for systems it runs for itself. A disclosure first published in the window counts even if the practice began earlier. If nothing qualifies, resolve NO after a documented search through 28 February 2029.",
+    "sources": [
+      {
+        "title": "Microsoft: Automatic attack disruption",
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption"
+      },
+      {
+        "title": "CrowdStrike: Charlotte AI response defaults",
+        "url": "https://www.crowdstrike.com/en-us/platform/charlotte-ai/"
+      },
+      {
+        "title": "Google: Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-16",
+        "prob": 0.43,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md"
+  },
+  {
+    "id": "mandatory-software-proof",
+    "title": "Will a government require machine-checked proof for ordinary commercial software?",
+    "criteria_version": "1.0",
+    "criteria": "From 17 December 2026 through 31 December 2034 (UTC), a national government, the EU, a US state or a regulator with legal power over a sector finally adopts a binding rule that requires, for at least one stated property, a mathematical proof checked by software and holding for all inputs and states in its stated scope. The proof must cover source code or a binary, not just a design or protocol. The covered class must include software sold or offered to businesses or the public, or a named component used in it. Binding purchasing rules across a national government count. The rule need not be in force yet. Recommending or funding proof, or accepting it as one of several routes, does not count.",
+    "window_start": "2026-12-17",
+    "deadline": "2034-12-31",
+    "issued_on": "2026-12-16",
+    "prob": 0.03,
+    "status": "Open forecast",
+    "forecast_id": 22,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": null,
+    "prior_basis": "The three views were 1.7%, 2.5% and 5%, pooled to 2.8% and shown as 3%.",
+    "prior_role": "No single analyst prior was published. Each estimate pools three separately elicited views.",
+    "method": "Geometric mean of odds of three separately elicited AI views, without extremizing. Estimates were reconfirmed after the rules were tightened to exclude bounded model checking. Review on 5 February 2027.",
+    "views": [
+      0.017,
+      0.025,
+      0.05
+    ],
+    "why_right": [
+      "AI could make proof cheap enough to demand, and a severe attack could trigger an emergency purchasing rule.",
+      "One narrow rule in one country is enough."
+    ],
+    "why_wrong": [
+      "Regulators usually demand an outcome and accept several ways to show it.",
+      "Eight years is short for an idea with no bill that we could find."
+    ],
+    "up_trigger": {
+      "description": "A national government, the EU or a sector regulator publishes a draft that makes proof mandatory for ordinary commercial software.",
+      "lr": 3.0
+    },
+    "down_trigger": {
+      "description": "Harmonised standards for the EU Cyber Resilience Act settle without requiring machine-checked proof.",
+      "lr": 0.4
+    },
+    "resolver": "The Observatory maintainer decides from the official text. Testing, bounded model checking, ordinary type checking and memory-safe compilation do not count as proof. Industry bodies such as PCI do not count as authorities. Rules limited to aviation, rail, cars, medical devices, nuclear, defence, smart cards and secure hardware, e-voting or blockchain contracts do not count. If nothing qualifies, resolve NO after a documented search through 28 February 2035.",
+    "sources": [
+      {
+        "title": "Swiss federal ordinance on electronic voting",
+        "url": "https://www.fedlex.admin.ch/eli/cc/2022/336/de"
+      },
+      {
+        "title": "ARIA: Can AI help us prove software is secure?",
+        "url": "https://aria.org.uk/insights/2026/can-ai-help-us-prove-software-is-secure"
+      },
+      {
+        "title": "Anthropic: AI-written proofs for 123 libraries",
+        "url": "https://www.anthropic.com/research/formal-verification"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-16",
+        "prob": 0.03,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md"
   }
 ]

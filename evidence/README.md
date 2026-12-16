@@ -26,6 +26,8 @@ Distinguish observations, candidate indicators, forecasts, conditional arguments
 
 [Will a fully AI-designed chip work in silicon before 2035?](forecasts/2026-12-05-fully-ai-designed-chip.md) issues Q20 at 76% and traces the evidence from automated design through fabricated silicon.
 
+[Who defends us, and what do we demand proof for?](forecasts/2026-12-16-defender-autonomy-and-proof.md) issues Q21 at 43% on AI agents that defend live systems without per-action approval, and Q22 at 3% on mandatory proof for ordinary commercial software.
+
 ## Signals worth developing
 
 Track capability and concentration separately. Candidate indicators include practical model portability, switching cost, independent access to compute and energy, productive ownership, labour bargaining power, enforceable public oversight, synthetic-companion use, displacement of human interaction, AI-welfare advocacy, and cultural expression around automation. Each needs a population, measurement instrument, sampling limits and a dated baseline before prospective thresholds can be registered.
