@@ -133,7 +133,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/05-FUTURE-OF-WORK.md": {
-      "sha256": "663a5ec8baf16b073edb449d191f983d3d65148a26f55c580f65eb9ee89a0059",
+      "sha256": "962158fb8f993e515595dbc6af712d7be3cb5a7ba34c474c0462755447edd69e",
       "headings": [
         {
           "level": 1,
@@ -152,13 +152,18 @@
         },
         {
           "level": 2,
-          "text": "Four work-and-purpose branches",
+          "text": "The job that never opens",
           "line": 19
         },
         {
           "level": 2,
-          "text": "Institutions matter before a post-work society",
+          "text": "Four work-and-purpose branches",
           "line": 25
+        },
+        {
+          "level": 2,
+          "text": "Institutions matter before a post-work society",
+          "line": 31
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -679,7 +684,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/02-SOLO-TO-SCALE.md": {
-      "sha256": "db49e0ca0d06c37b67941e6ee635f0996fbd7ff5394638380008b1c355f17998",
+      "sha256": "ef2b16386b198285810c2c85fe792b089177b96687a18edba1a9bfc1c99f6275",
       "headings": [
         {
           "level": 1,
@@ -698,13 +703,18 @@
         },
         {
           "level": 2,
-          "text": "Add an adjacent capability",
+          "text": "Test the next hire against a real queue",
           "line": 19
         },
         {
           "level": 2,
+          "text": "Add an adjacent capability",
+          "line": 27
+        },
+        {
+          "level": 2,
           "text": "Become an organisation that can expand",
-          "line": 25
+          "line": 33
         }
       ],
       "assurance": "editorial_inventory_only"

@@ -16,6 +16,14 @@ The next step is repeatability without constant improvisation. Instructions, exa
 
 Research on ML system debt identifies risks from dependencies, feedback loops and changes outside the model itself. It is a reason to evaluate the surrounding system, not just the newest model checkpoint. [Sculley and colleagues](https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html).
 
+## Test the next hire against a real queue
+
+Before adding a coordinator, try a recurring reconciliation. Give an operator read-only access to a test order book and a simulated supplier portal. Ask for a draft list of missing, duplicate and disputed orders with a source for each finding. Compare manual work, a simple export and join, and an agent using the existing screens on matched unseen batches. Include stale records, an outage and a changed layout. Block external writes and keep a manual fallback.
+
+Use an independent answer key. Over several weeks count all human minutes, including occupied waiting time, failed attempts, setup, review and repair, divided by accepted batches. Record missed discrepancies, cost per accepted batch and the longest exception queue. Test what happens when the usual reviewer is away. An unauthorised action or a missed critical discrepancy stops the trial.
+
+Postpone a hire only if the existing team can absorb peak demand within its usual hours and service commitments at lower total cost and equivalent quality. Prefer the export if it wins. If customers still need someone to resolve disputes, hire for that work. The durable advantage is knowing which discrepancies matter and having the customer's trust to resolve them. Competitors can buy the same fast cursor. [Skydive evidence and break-even example](../evidence/2026-12-17-skydive.md)
+
 ## Add an adjacent capability
 
 A second engine should exploit a genuine shared asset: knowledge of a customer problem, a tested operating method or a distribution relationship. A familiar model API is not enough. Ask what becomes easier because the first engine exists, and what new risks are introduced by combining them.

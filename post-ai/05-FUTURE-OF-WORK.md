@@ -16,6 +16,12 @@ In November 2026, Anthropic Safeguards researcher Tao Lin placed broadly superhu
 
 An early warning could show up in hiring before layoffs or aggregate unemployment. US payroll evidence through June 2026 shows weaker hiring among young workers in more exposed occupations, while Danish data from the early chatbot period show task change with little measurable movement in earnings or hours. Our near-term outlook is uneven reorganisation and tighter entry routes in some occupations. Broad, persistent displacement needs corroboration across cohorts, sectors and data sources. [US payroll study](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/) · [Danish administrative study](https://www.nber.org/papers/w33777) · [Dated assessment](../evidence/2026-11-24-tao-lin-labour-transition.md)
 
+## The job that never opens
+
+A new firm might once have hired a coordinator when its founders ran out of time to copy orders between portals, reconcile spreadsheets and prepare customer updates. If an agent can use all three applications, the founder may review exceptions between sales calls. Nobody gets laid off. The coordinator's first job never appears. An established competitor can face the same pressure through lower bids from the new firm, even if it never adopts the software.
+
+This can widen access to entrepreneurship while narrowing access to apprenticeship. Who learns to spot a bad reconciliation after the routine cases disappear? Compare entry hires per hundred customers, paid training time, progression into exception handling and the share of savings reaching customers through prices. Include unpaid work shifted onto buyers. The same productivity gain can finance shorter hours, a lower price or a larger return to the owner. [Skydive and the staffing arithmetic](../evidence/2026-12-17-skydive.md)
+
 ## Four work-and-purpose branches
 
 WORK-Renaissance describes wider access to craft, learning, care and civic activity. WORK-Anomie describes abundant consumption with weak belonging and few meaningful commitments. WORK-Stratified describes an owning group with consequential choices alongside a dependent population. WORK-Renewal describes communities rebuilding purpose around voluntary traditions, service or discipline.
