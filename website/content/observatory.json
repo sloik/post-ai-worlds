@@ -2906,31 +2906,31 @@
     },
     {
       "event_id": "imo-silver",
-      "position": 0.39,
+      "position": 0.36,
       "label": "IMO silver",
       "subtitle": "Formal reasoning / 2024"
     },
     {
       "event_id": "imo-gold",
-      "position": 0.47,
+      "position": 0.43,
       "label": "IMO gold",
       "subtitle": "Proofs in natural language / 2025"
     },
     {
       "event_id": "opus-45",
-      "position": 0.55,
+      "position": 0.5,
       "label": "Opus 4.5",
       "subtitle": "Working partner / Nov 2025"
     },
     {
       "event_id": "fermat-formalization",
-      "position": 0.62,
+      "position": 0.55,
       "label": "Fermat formalized",
       "subtitle": "Verification / Sep 2026"
     },
     {
       "event_id": "skydive",
-      "position": 0.68,
+      "position": 0.6,
       "label": "Skydive",
       "subtitle": "Desktop work / Dec 2026"
     }
