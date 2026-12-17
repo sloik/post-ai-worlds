@@ -53,4 +53,6 @@ Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz wit
 
 - **Q21 and Q22 issued 2026-12-16 at 43% and 3%.** On 5 February 2027, look for a listed company or government describing its own AI agents isolating machines without per-action approval, outages caused by defending agents, and any official draft that makes proof mandatory. Resolve Q21 by 28 February 2029 and Q22 by 28 February 2035. [Forecasts and resolution rules](forecasts/2026-12-16-defender-autonomy-and-proof.md)
 
+- **17 December 2026.** [Q23 and Q24](forecasts/2026-12-17-desktop-agents.md) open at 66% and 15%. On 5 February 2027 check employer disclosures for human minutes, actual vacancies and sustained volume. Retain Q01–Q22. The nearest, Q04, Q07 and Q21, require evidence about deployment authority, human review policy or autonomous defence. Desktop speed alone establishes none of these.
+
 Canonical public records: [frozen issued export](forecasts/2026-11-05-records.json) and [website snapshot](../website/content/observatory.json). Earlier private calculation/source ledgers remain historical and are not required to read these public records. Rebuild the canonical website after accepted snapshot changes; retain the immutable initial export.

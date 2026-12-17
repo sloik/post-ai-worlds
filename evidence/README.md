@@ -4,6 +4,8 @@ Public chapters cite public sources directly. A source establishes only what it 
 
 Distinguish observations, candidate indicators, forecasts, conditional arguments and values. Unknown or unmeasured baselines are not negative results. A plausible mechanism is not an estimated effect size. Laboratory and self-reported findings do not establish deployment performance or society-wide outcomes.
 
+**Q23 and Q24** · [Desktop agents and staffing](forecasts/2026-12-17-desktop-agents.md) open at 66% for measured time savings and 15% for a linked reduction in positions by the end of 2028.
+
 [Skydive and staffing](2026-12-17-skydive.md) examines when faster desktop work can eliminate a vacancy and when review or rising demand absorbs the saving.
 
 [AI plurality and human control](2026-11-25-ai-plurality-and-human-control.md) reviews Barak and Wolfram, describes what would demonstrate effective oversight, and proposes a forecast on independent frontier development.
