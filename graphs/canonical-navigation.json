@@ -169,18 +169,25 @@
       "sha256": "f27c43b64a68b2df1b4521836944f7da8fa30f92a4a94d2f6d11a2ff246cff58"
     },
     {
+      "id": "evidence/2026-12-17-skydive.md",
+      "label": "Can fast computer use change who gets hired?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-17-skydive.md",
+      "kind": "document",
+      "sha256": "9c46d62f59de15d21a627442c545a93eb321afac2b8199d29d367086bcbf4f71"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "9babbc5c67199d38d2849b75ec2cbbab7d2d0a66a917a2287c2733a4c94038ad"
+      "sha256": "aedadad33b574316c13d01bb2343cb283de69e8e648f875e7775a0a0f358f88f"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "e2e33ecc831192f4f250131c2322c2895986805fe2aba04eded92ff922f9ed1e"
+      "sha256": "cd7c70d9218dc0dbfa70cb0ce4f3f7be0411a0ede289ec4b4a9a513606bd25cd"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -246,6 +253,13 @@
       "sha256": "1746105e958232a94dc78af587b4257042fcd06dbb457dfc619288dd5efa6e25"
     },
     {
+      "id": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "label": "Faster desktop work and fewer positions",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md",
+      "kind": "document",
+      "sha256": "10fad425f909509263da0fb0472f3dc0763a09e294341e7897d88e9e0f3c1ad4"
+    },
+    {
       "id": "evidence/social-measurement-protocol.md",
       "label": "Proposed measurement protocol: companions and civic dependence",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/social-measurement-protocol.md",
@@ -278,7 +292,7 @@
       "label": "From a small operation to multiple capabilities",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/02-SOLO-TO-SCALE.md",
       "kind": "document",
-      "sha256": "db49e0ca0d06c37b67941e6ee635f0996fbd7ff5394638380008b1c355f17998"
+      "sha256": "ef2b16386b198285810c2c85fe792b089177b96687a18edba1a9bfc1c99f6275"
     },
     {
       "id": "omnicorp/03-AGENT-TEAMS.md",
@@ -446,7 +460,7 @@
       "label": "Work, purpose and the distribution of agency",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/05-FUTURE-OF-WORK.md",
       "kind": "document",
-      "sha256": "663a5ec8baf16b073edb449d191f983d3d65148a26f55c580f65eb9ee89a0059"
+      "sha256": "962158fb8f993e515595dbc6af712d7be3cb5a7ba34c474c0462755447edd69e"
     },
     {
       "id": "post-ai/06-THE-ALIGNMENT-QUESTION.md",
@@ -1345,6 +1359,26 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-17-skydive.md",
+      "target": "omnicorp/02-SOLO-TO-SCALE.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-17-skydive.md",
+      "source_lines": [
+        45
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-17-skydive.md",
+      "target": "post-ai/05-FUTURE-OF-WORK.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-17-skydive.md",
+      "source_lines": [
+        45
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1534,12 +1568,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        56
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        60
+        64
       ],
       "anchors": []
     },
@@ -1549,7 +1593,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -1559,7 +1603,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        45
       ],
       "anchors": []
     },
@@ -1569,7 +1613,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        43
       ],
       "anchors": []
     },
@@ -1579,7 +1623,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        7
+        11
       ],
       "anchors": []
     },
@@ -1589,7 +1633,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        13
       ],
       "anchors": []
     },
@@ -1599,7 +1643,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        15
       ],
       "anchors": []
     },
@@ -1609,7 +1653,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        47
       ],
       "anchors": []
     },
@@ -1619,7 +1663,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        19
       ],
       "anchors": []
     },
@@ -1629,7 +1673,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        17
       ],
       "anchors": []
     },
@@ -1639,7 +1683,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        21
       ],
       "anchors": []
     },
@@ -1649,7 +1693,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        25
       ],
       "anchors": []
     },
@@ -1659,7 +1703,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        27
       ],
       "anchors": []
     },
@@ -1669,7 +1713,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        29
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-17-skydive.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
       ],
       "anchors": []
     },
@@ -1679,7 +1733,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -1689,7 +1743,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        23
       ],
       "anchors": []
     },
@@ -1699,7 +1753,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        31
       ],
       "anchors": []
     },
@@ -1709,7 +1763,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        33
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        7
       ],
       "anchors": []
     },
@@ -1719,7 +1783,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -1729,7 +1793,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        60
+        64
       ],
       "anchors": []
     },
@@ -1739,7 +1803,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        60
+        64
       ],
       "anchors": []
     },
@@ -1937,6 +2001,16 @@
       "anchors": []
     },
     {
+      "source": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "target": "evidence/2026-12-17-skydive.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "source_lines": [
+        26
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/social-measurement-protocol.md",
       "target": "docs/forecasting-guide.md",
       "relation": "markdown_link",
@@ -2079,11 +2153,21 @@
     },
     {
       "source": "omnicorp/02-SOLO-TO-SCALE.md",
+      "target": "evidence/2026-12-17-skydive.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/02-SOLO-TO-SCALE.md",
+      "source_lines": [
+        25
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/02-SOLO-TO-SCALE.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/02-SOLO-TO-SCALE.md",
       "source_lines": [
-        29
+        37
       ],
       "anchors": []
     },
@@ -2921,6 +3005,16 @@
       "source_file": "post-ai/05-FUTURE-OF-WORK.md",
       "source_lines": [
         11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/05-FUTURE-OF-WORK.md",
+      "target": "evidence/2026-12-17-skydive.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/05-FUTURE-OF-WORK.md",
+      "source_lines": [
+        23
       ],
       "anchors": []
     },

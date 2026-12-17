@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-16",
-  "summary": "Two new questions ask when a major organisation will let an AI agent act alone in its defence, and when a government will demand machine-checked proof for ordinary software.",
+  "reviewed_on": "2026-12-17",
+  "summary": "Can a computer agent halve the time people spend on a case? Would the employer then cut positions? Our two new forecasts separate the productivity claim from the staffing decision.",
   "events": [
     {
       "id": "chatgpt",
@@ -892,6 +892,27 @@
       "source_title": "a16z — The Two Things That Changed in AI This Year",
       "affects": [],
       "motion": "mixed"
+    },
+    {
+      "id": "skydive",
+      "date": "2026-12-14",
+      "assessed_on": "2026-12-17",
+      "title": "Skydive brings faster AI control to the desktop",
+      "lane": "Real-world usefulness",
+      "direction": "Faster execution at similar benchmark accuracy",
+      "evidence": "Vendor comparison on OSWorld 2.1",
+      "lineage": "OpenAI launch evaluation",
+      "claim": "OpenAI reports that GPT-6.1 Terra took about two minutes per desktop task with Skydive, down from eleven with its previous computer interface at similar accuracy.",
+      "interpretation": "Opus 4.5 changed what we handed to a coding agent. Skydive could do the same for office work. One coordinator might handle several queues if checking the result takes less time than doing the work.",
+      "limit": "The clock measures the agent. We still need to count human review, repairs and interruptions. A company could use the saving to serve more customers or leave a vacancy unfilled.",
+      "comparison": "Q23 asks for measured human time saved. Q24 also requires ten actual positions lost at sustained volume. Existing forecasts stay unchanged.",
+      "source": "https://openai.com/index/meet-skydive/",
+      "source_title": "OpenAI, Meet Skydive",
+      "affects": [
+        "desktop-human-time",
+        "desktop-positions"
+      ],
+      "motion": "support"
     }
   ],
   "questions": [
@@ -2564,6 +2585,154 @@
           "reason": "Initial estimate under prospective criteria."
         }
       ]
+    },
+    {
+      "id": "desktop-human-time",
+      "title": "Will a large employer report that desktop agents halved human time per case?",
+      "deadline": "2028-12-31",
+      "lane": "Real-world usefulness",
+      "status": "Open forecast",
+      "criteria": "A named employer with at least 1,000 employees worldwide reports a production AI agent choosing and taking actions through graphical controls in at least two distinct business applications in one recurring noncoding workflow. Over at least 30 consecutive days, average human time per completed case falls at least 50% against a stated manual baseline for comparable cases. Include routine review and rework. Browser apps count. Scripts alone, API-only work and pilots do not.",
+      "resolver": "The Observatory maintainer uses dated employer publications, filings or attributable public testimony first released in the window. Combine records for the same deployment. Vendor-only claims and ambiguous or partial results fail. Resolve NO if no qualifying disclosure is found after a documented search through 28 February 2029.",
+      "up": "Two employers document qualifying production use and labour accounting but have under 30 days of results.",
+      "down": "Two employers publish comparable month-long trials where review leaves under 25% savings.",
+      "reference_class": "DBS India reports a 50% reduction in data-entry workload. That leaves human time across a whole case unknown. No reliable denominator for qualifying disclosures.",
+      "prior": null,
+      "prior_basis": "A wide pool of employers gives one strong example many chances to appear. The hard part is counting time spent checking the work.",
+      "why_right": [
+        "Existing portals can be used without building integrations.",
+        "Reconciliation offers checkable results across several systems."
+      ],
+      "why_wrong": [
+        "The employer may measure elapsed time alone.",
+        "Exceptions and repairs can absorb the saving."
+      ],
+      "up_trigger": {
+        "description": "Two employers document qualifying production use and labour accounting but have under 30 days of results.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "Two employers publish comparable month-long trials where review leaves under 25% savings.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "OpenAI, Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "title": "DBS Bank India, AI at scale",
+          "url": "https://www.dbs.com/india/newsroom_media/what-ai-at-scale-looks-like-inside-dbs-bank-india.page"
+        },
+        {
+          "title": "Klarna registration statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025026990/klarnagroupplcf-1a.htm"
+        },
+        {
+          "title": "Bonney and colleagues, US Census survey analysis",
+          "url": "https://www.nber.org/papers/w35141"
+        },
+        {
+          "title": "Taobao customer service experiment",
+          "url": "https://arxiv.org/abs/2605.14830"
+        }
+      ],
+      "views": [
+        0.65,
+        0.7,
+        0.64
+      ],
+      "prob": 0.66,
+      "forecast_id": 23,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md",
+      "issued_on": "2026-12-17",
+      "window_start": "2026-12-18",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and research context. The strict public reporting requirement could dominate the result. The estimates concern disclosures anywhere in the world, across providers.",
+      "probability_history": [
+        {
+          "date": "2026-12-17",
+          "prob": 0.66,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
+    },
+    {
+      "id": "desktop-positions",
+      "title": "Will an employer also cut ten positions while keeping output steady?",
+      "deadline": "2028-12-31",
+      "lane": "Real-world usefulness",
+      "status": "Open forecast",
+      "criteria": "A named employer with at least 1,000 employees worldwide reports a production AI agent choosing and taking actions through graphical controls in at least two distinct business applications in one recurring noncoding workflow. Over at least 30 consecutive days, average human time per completed case falls at least 50% against a stated manual baseline for comparable cases. Include routine review and rework. Browser apps count. Scripts alone, API-only work and pilots do not. The same employer must also attribute at least ten paid positions eliminated or vacated and left unfilled in that workflow to the deployment. Completed cases per day must at least match the manual baseline over that period with the smaller staff. Exclude hypothetical hires, transfers, hours converted to jobs and company-wide cuts without a direct link.",
+      "resolver": "The Observatory maintainer uses dated employer publications, filings or attributable public testimony first released in the window. Combine records for the same deployment. Vendor-only claims and ambiguous or partial results fail. Resolve NO if no qualifying disclosure is found after a documented search through 28 February 2029.",
+      "up": "A Q23 employer announces a plan to remove ten positions in the measured workflow.",
+      "down": "Three Q23 employers document stable staffing or reassignment six months after deployment.",
+      "reference_class": "Klarna estimated work equivalent to over 700 agents. This does not identify actual positions lost. The US Census survey covers broader AI use, with no matching denominator.",
+      "prior": null,
+      "prior_basis": "Even with a large saving, a firm can absorb growth or reassign people. Disclosing a specific reduction is a further hurdle.",
+      "why_right": [
+        "Large shared service teams have enough turnover to leave ten positions vacant.",
+        "An employer explaining restructuring costs may quantify both staffing and throughput."
+      ],
+      "why_wrong": [
+        "Firms can retain staff to clear backlogs.",
+        "Reporting rarely connects staffing, case volume and the specific software used."
+      ],
+      "up_trigger": {
+        "description": "A Q23 employer announces a plan to remove ten positions in the measured workflow.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "Three Q23 employers document stable staffing or reassignment six months after deployment.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "OpenAI, Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "title": "DBS Bank India, AI at scale",
+          "url": "https://www.dbs.com/india/newsroom_media/what-ai-at-scale-looks-like-inside-dbs-bank-india.page"
+        },
+        {
+          "title": "Klarna registration statement",
+          "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025026990/klarnagroupplcf-1a.htm"
+        },
+        {
+          "title": "Bonney and colleagues, US Census survey analysis",
+          "url": "https://www.nber.org/papers/w35141"
+        },
+        {
+          "title": "Taobao customer service experiment",
+          "url": "https://arxiv.org/abs/2605.14830"
+        }
+      ],
+      "views": [
+        0.15,
+        0.18,
+        0.13
+      ],
+      "prob": 0.15,
+      "forecast_id": 24,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md",
+      "issued_on": "2026-12-17",
+      "window_start": "2026-12-18",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and research context. The strict public reporting requirement could dominate the result. The estimates concern disclosures anywhere in the world, across providers.",
+      "probability_history": [
+        {
+          "date": "2026-12-17",
+          "prob": 0.15,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
     }
   ],
   "reviews": [
@@ -2719,6 +2888,13 @@
       "reason": "Q21 opens at 43% and Q22 at 3%. Security tools already take preset actions without approval, but we found no major organisation documenting an AI agent that chooses and takes them alone. We found no rule or proposal that requires machine-checked proof for ordinary commercial software. Review on 5 February 2027.",
       "initial_forecasts": 2,
       "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-17",
+      "title": "When faster desktop work changes staffing",
+      "reason": "Q23 opens at 66% and Q24 at 15%. Skydive shortens a benchmark task. A staffing claim also needs human time, payroll and throughput evidence. Q01–Q22 remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 2,
+      "forecast_changes": 0
     }
   ],
   "curve_milestones": [
@@ -2751,6 +2927,12 @@
       "position": 0.62,
       "label": "Fermat formalized",
       "subtitle": "Verification / Sep 2026"
+    },
+    {
+      "event_id": "skydive",
+      "position": 0.68,
+      "label": "Skydive",
+      "subtitle": "Desktop work / Dec 2026"
     }
   ],
   "forecast_method": "Subjective priors; documented likelihood-ratio reasoning; two separately elicited research views pooled by geometric mean of odds without extremizing. Shared model-family/source dependence is disclosed. No empirical calibration claim.",

@@ -1558,5 +1558,143 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md"
+  },
+  {
+    "id": "desktop-human-time",
+    "title": "Will a large employer report that desktop agents halved human time per case?",
+    "criteria_version": "1.0",
+    "criteria": "A named employer with at least 1,000 employees worldwide reports a production AI agent choosing and taking actions through graphical controls in at least two distinct business applications in one recurring noncoding workflow. Over at least 30 consecutive days, average human time per completed case falls at least 50% against a stated manual baseline for comparable cases. Include routine review and rework. Browser apps count. Scripts alone, API-only work and pilots do not.",
+    "window_start": "2026-12-18",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-17",
+    "prob": 0.66,
+    "status": "Open forecast",
+    "forecast_id": 23,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": null,
+    "prior_basis": "A wide pool of employers gives one strong example many chances to appear. The hard part is counting time spent checking the work.",
+    "prior_role": "No separate pooled prior. Direct subjective estimates.",
+    "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+    "views": [
+      0.65,
+      0.7,
+      0.64
+    ],
+    "why_right": [
+      "Existing portals can be used without building integrations.",
+      "Reconciliation offers checkable results across several systems."
+    ],
+    "why_wrong": [
+      "The employer may measure elapsed time alone.",
+      "Exceptions and repairs can absorb the saving."
+    ],
+    "up_trigger": {
+      "description": "Two employers document qualifying production use and labour accounting but have under 30 days of results.",
+      "lr": 1.5
+    },
+    "down_trigger": {
+      "description": "Two employers publish comparable month-long trials where review leaves under 25% savings.",
+      "lr": 0.67
+    },
+    "resolver": "The Observatory maintainer uses dated employer publications, filings or attributable public testimony first released in the window. Combine records for the same deployment. Vendor-only claims and ambiguous or partial results fail. Resolve NO if no qualifying disclosure is found after a documented search through 28 February 2029.",
+    "sources": [
+      {
+        "title": "OpenAI, Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "title": "DBS Bank India, AI at scale",
+        "url": "https://www.dbs.com/india/newsroom_media/what-ai-at-scale-looks-like-inside-dbs-bank-india.page"
+      },
+      {
+        "title": "Klarna registration statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025026990/klarnagroupplcf-1a.htm"
+      },
+      {
+        "title": "Bonney and colleagues, US Census survey analysis",
+        "url": "https://www.nber.org/papers/w35141"
+      },
+      {
+        "title": "Taobao customer service experiment",
+        "url": "https://arxiv.org/abs/2605.14830"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-17",
+        "prob": 0.66,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md"
+  },
+  {
+    "id": "desktop-positions",
+    "title": "Will an employer also cut ten positions while keeping output steady?",
+    "criteria_version": "1.0",
+    "criteria": "A named employer with at least 1,000 employees worldwide reports a production AI agent choosing and taking actions through graphical controls in at least two distinct business applications in one recurring noncoding workflow. Over at least 30 consecutive days, average human time per completed case falls at least 50% against a stated manual baseline for comparable cases. Include routine review and rework. Browser apps count. Scripts alone, API-only work and pilots do not. The same employer must also attribute at least ten paid positions eliminated or vacated and left unfilled in that workflow to the deployment. Completed cases per day must at least match the manual baseline over that period with the smaller staff. Exclude hypothetical hires, transfers, hours converted to jobs and company-wide cuts without a direct link.",
+    "window_start": "2026-12-18",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-17",
+    "prob": 0.15,
+    "status": "Open forecast",
+    "forecast_id": 24,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": null,
+    "prior_basis": "Even with a large saving, a firm can absorb growth or reassign people. Disclosing a specific reduction is a further hurdle.",
+    "prior_role": "No separate pooled prior. Direct subjective estimates.",
+    "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+    "views": [
+      0.15,
+      0.18,
+      0.13
+    ],
+    "why_right": [
+      "Large shared service teams have enough turnover to leave ten positions vacant.",
+      "An employer explaining restructuring costs may quantify both staffing and throughput."
+    ],
+    "why_wrong": [
+      "Firms can retain staff to clear backlogs.",
+      "Reporting rarely connects staffing, case volume and the specific software used."
+    ],
+    "up_trigger": {
+      "description": "A Q23 employer announces a plan to remove ten positions in the measured workflow.",
+      "lr": 1.5
+    },
+    "down_trigger": {
+      "description": "Three Q23 employers document stable staffing or reassignment six months after deployment.",
+      "lr": 0.67
+    },
+    "resolver": "The Observatory maintainer uses dated employer publications, filings or attributable public testimony first released in the window. Combine records for the same deployment. Vendor-only claims and ambiguous or partial results fail. Resolve NO if no qualifying disclosure is found after a documented search through 28 February 2029.",
+    "sources": [
+      {
+        "title": "OpenAI, Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "title": "DBS Bank India, AI at scale",
+        "url": "https://www.dbs.com/india/newsroom_media/what-ai-at-scale-looks-like-inside-dbs-bank-india.page"
+      },
+      {
+        "title": "Klarna registration statement",
+        "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025026990/klarnagroupplcf-1a.htm"
+      },
+      {
+        "title": "Bonney and colleagues, US Census survey analysis",
+        "url": "https://www.nber.org/papers/w35141"
+      },
+      {
+        "title": "Taobao customer service experiment",
+        "url": "https://arxiv.org/abs/2605.14830"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-17",
+        "prob": 0.15,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md"
   }
 ]

@@ -47,4 +47,4 @@ curve_ids=['curve-'+x for x in re.findall(r'<button type="button" data-curve-eve
 home_ids=re.findall(r'\sid="([^"]+)"',home)+curve_ids
 assert len(home_ids)==len(set(home_ids)), 'curve deep-link anchors collide with home page ids'
 p.write_text(home)
-print('Built five dated milestones and four conditional accelerators.')
+print(f"Built {len(d['curve_milestones'])} dated milestones and {len(d['curve_accelerators'])} conditional accelerators.")
