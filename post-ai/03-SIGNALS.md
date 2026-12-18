@@ -2,6 +2,10 @@
 
 A signal is useful when it distinguishes explanations. Another impressive demonstration may confirm that a task can be performed while saying little about affordability, deployment, social benefit or control. A research dashboard should record that distinction rather than accumulate encouraging headlines.
 
+## When ideas outpace verification
+
+[Claude Conjectures](../evidence/2026-12-18-claude-conjectures.md) makes two futures easier to distinguish. If AI accelerates discovery, more independently accepted results should emerge per year. If it mainly expands the queue, the number awaiting review and their age can rise while accepted output stays flat. Follow fixed cohorts at the same age and report both the absolute number accepted and the share. A falling success rate can coexist with more discoveries.
+
 ## Candidate instruments
 
 | Question | Evidence worth seeking | What it would not establish |

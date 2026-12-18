@@ -4,6 +4,10 @@ An organisation that wants to improve should be able to distinguish what happene
 
 This public edition does not reconstruct or re-register earlier forecast records. The [frozen public forecast export](../evidence/forecasts/2026-11-05-records.json) is retained in this canonical repository and presented by the [public Observatory](https://stocki-apps.pages.dev/omnicorp/observatory/). Its original issued bytes are preserved. Each original registration owns its wording, criteria, probability, observation window and resolution rules. A new explanation here must not silently alter those terms or imply that a past event was forecast prospectively.
 
+## What should one operator scale?
+
+The [Claude Conjectures review](../evidence/2026-12-18-claude-conjectures.md) suggests a test for a small team. Hold reviewer hours fixed and compare two batches of similar work with different numbers of agents. Record accepted outputs per reviewer hour, total cost per accepted output, later reversals and the age of unfinished reviews. Count outside review time too. If leads double while accepted work stays flat and the queue ages, spend the next hour on checking or prioritisation before adding agents. The laboratory report gives us no estimate of the gain for a solo operator.
+
 ## Record the narrow observation
 
 For an evidence entry, retain a primary source, publication date, observation date and the precise claim it supports. Say whether the result is reported by its producer, examined externally or reproduced under independent conditions. Related articles repeating one result share an evidence lineage; they are not independent replications.
