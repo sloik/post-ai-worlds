@@ -1061,7 +1061,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "a4048a5e141cfddb59a4d8784ae8c11818e7898334e0ac4ea7132bb632851c1a",
+      "sha256": "e4c45ec6c06f84a817e0ff524336f356e92e3bed3e2ead1e11363e998e579f0c",
       "headings": [
         {
           "level": 1,
@@ -1070,23 +1070,28 @@
         },
         {
           "level": 2,
-          "text": "What should one operator scale?",
+          "text": "Can an AI run the business alone?",
           "line": 7
         },
         {
           "level": 2,
-          "text": "Record the narrow observation",
+          "text": "What should one operator scale?",
           "line": 11
         },
         {
           "level": 2,
+          "text": "Record the narrow observation",
+          "line": 15
+        },
+        {
+          "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 21
+          "line": 25
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 27
+          "line": 31
         }
       ],
       "assurance": "editorial_inventory_only"

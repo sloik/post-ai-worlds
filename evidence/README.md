@@ -4,6 +4,8 @@ Public chapters cite public sources directly. A source establishes only what it 
 
 Distinguish observations, candidate indicators, forecasts, conditional arguments and values. Unknown or unmeasured baselines are not negative results. A plausible mechanism is not an estimated effect size. Laboratory and self-reported findings do not establish deployment performance or society-wide outcomes.
 
+**Q25 and Q26** · [An autonomous 100x venture and a US open-weight leader](forecasts/2026-12-18-autonomous-venture-and-open-weights.md) open at 3% and 12% for 2027. The [Moonshots 2027 prediction ledger](2026-12-18-moonshots-2027-predictions.md) tracks all twenty-eight host predictions from the episode for scoring in January 2028.
+
 [Claude Conjectures](2026-12-18-claude-conjectures.md) separates published research leads from independently accepted results. Q01 stays at 74%.
 
 **Q23 and Q24** · [Desktop agents and staffing](forecasts/2026-12-17-desktop-agents.md) open at 66% for measured time savings and 15% for a linked reduction in positions by the end of 2028.

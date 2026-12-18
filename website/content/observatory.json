@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-12-18",
-  "summary": "Anthropic has opened hundreds of research leads to outside scientists. How many will survive independent checks? Our forecast for two qualifying results in different fields stays at 74%.",
+  "summary": "Can an AI turn $1,000 into $100,000 by running a business on its own? Fifteen real trials all lost money. We give a verified 100x venture in 2027 a 3% chance, and a US open-weight model leading the open rankings 12%.",
   "events": [
     {
       "id": "chatgpt",
@@ -933,6 +933,26 @@
         "independent-research"
       ],
       "motion": "mixed"
+    },
+    {
+      "id": "andon-million-bench",
+      "date": "2026-12-05",
+      "assessed_on": "2026-12-18",
+      "title": "Fifteen AI-run businesses all lose money",
+      "lane": "Autonomous work",
+      "direction": "A negative public baseline for autonomous ventures",
+      "evidence": "Live trial with real payments and advertising, as reported",
+      "lineage": "Andon Labs evaluation",
+      "claim": "Three frontier models each ran five real businesses with $1,000 apiece for 77 hours. All fifteen lost money, with twelve sales and about $826 of revenue in total.",
+      "interpretation": "This is the baseline for Peter Diamandis’s prediction of a 100x autonomous venture in 2027. Most sales came with heavy advertising spending.",
+      "limit": "Seventy-seven hours is short and five businesses per model is a small sample. Andon Labs declines to rank the models. A longer run could look different.",
+      "comparison": "Q25 opens at 3% for a verified hundredfold net cash return in 2027. The Moonshots predictions are tracked in a separate ledger. Existing forecasts stay unchanged.",
+      "source": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source_title": "The Decoder, Andon Labs business trial",
+      "affects": [
+        "autonomous-100x-venture"
+      ],
+      "motion": "challenge"
     }
   ],
   "questions": [
@@ -2753,6 +2773,130 @@
           "reason": "Initial estimate under prospective criteria."
         }
       ]
+    },
+    {
+      "id": "autonomous-100x-venture",
+      "title": "Will an AI running a business on its own turn $1,000 into $100,000?",
+      "deadline": "2027-12-31",
+      "lane": "Autonomous work",
+      "status": "Open forecast",
+      "criteria": "A frontier AI system receives a cash stake of at least US$1,000 from a named sponsor. Acting autonomously, it runs a business whose net cash and cash equivalents, after all business expenses and liabilities, reach at least 100 times the stake during the window. The stake is the only capital provided. The sponsor may pay for model inference and compute if it discloses this. Humans may carry out only legally required actions at the AI’s direction and may not choose products, prices, customers or spending. Gains from holding, trading or issuing crypto tokens or other speculative assets, donations, grants, prizes and sales to the sponsor or its affiliates are excluded. A venture may start earlier, but the 100x balance must be reached and verified in the window.",
+      "resolver": "The Observatory maintainer requires account records verified by an organisation unaffiliated with the sponsor, or published by the sponsor with third-party attestation, first released in the window. Sponsor-only claims, screenshots and revenue without balances fail. Resolve NO if no qualifying record is found after a documented search through 29 February 2028.",
+      "up": "A verified AI-run business reaches 10x net cash on a real product, or a sponsor preregisters an attested trial with a named auditor.",
+      "down": "A second large public trial lasting at least a month again finds that most businesses lose money.",
+      "reference_class": "Andon Labs’ December 2026 trial: fifteen of fifteen AI-run businesses lost money in 77 hours. No public case has met these criteria.",
+      "prior": null,
+      "prior_basis": "Starting from a negative baseline, a hundredfold net return within a year needs both a breakout product and verified accounts.",
+      "why_right": [
+        "Many sponsors may try, and one viral digital product could pass $100,000 on a small stake.",
+        "Agents that can run for weeks may fix the advertising losses seen in short trials."
+      ],
+      "why_wrong": [
+        "Revenue is not net cash. Advertising and refunds can absorb sales.",
+        "Independent verification of the accounts rules out most informal claims."
+      ],
+      "up_trigger": {
+        "description": "A verified AI-run business reaches 10x net cash on a real product, or a sponsor preregisters an attested trial with a named auditor.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "A second large public trial lasting at least a month again finds that most businesses lose money.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "The Decoder, Andon Labs business trial",
+          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+        },
+        {
+          "title": "Moonshots EP #323, 2027 predictions",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s"
+        }
+      ],
+      "views": [
+        0.03,
+        0.02,
+        0.03
+      ],
+      "prob": 0.03,
+      "forecast_id": 25,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "issued_on": "2026-12-18",
+      "window_start": "2026-12-19",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and one fact sheet. The strict verification requirement could dominate the result.",
+      "probability_history": [
+        {
+          "date": "2026-12-18",
+          "prob": 0.03,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
+    },
+    {
+      "id": "us-open-weight-lead",
+      "title": "Will a US model lead the open-weight rankings at any point in 2027?",
+      "deadline": "2027-12-31",
+      "lane": "Public access",
+      "status": "Open forecast",
+      "criteria": "At any time in the window, the first-ranked open-weights model on the Artificial Analysis Intelligence Index, in whatever version Artificial Analysis then shows, is developed by a company headquartered in the United States. A US subsidiary of a non-US parent does not count. A tie counts only if Artificial Analysis lists the US model first.",
+      "resolver": "The Observatory maintainer uses archived leaderboard snapshots or dated Artificial Analysis publications naming the open-weights leader. Later material may authenticate an in-window ranking but cannot supply one. Resolve NO if no qualifying record is found after a documented search through 29 February 2028.",
+      "up": "A US developer releases open weights scoring at least 45 on the index, or announces an open release of near-frontier quality.",
+      "down": "A new Chinese open-weights release widens the lead to at least 12 points.",
+      "reference_class": "In mid-December 2026, Kimi K3.1 Pro led open weights at about 47 and Amazon Ergo was the best US entry at about 38. From memory, not re-verified: a Chinese model has led continuously since about January 2025.",
+      "prior": null,
+      "prior_basis": "One release only has to lead for one day, but the gap is nine points and Chinese labs release often.",
+      "why_right": [
+        "US policy and large companies may push hard for a leading American open model.",
+        "Any single strong release counts, even briefly."
+      ],
+      "why_wrong": [
+        "US labs tend to keep their best models closed.",
+        "Several Chinese labs release frequently and can respond quickly."
+      ],
+      "up_trigger": {
+        "description": "A US developer releases open weights scoring at least 45 on the index, or announces an open release of near-frontier quality.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "A new Chinese open-weights release widens the lead to at least 12 points.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "Artificial Analysis, model leaderboard",
+          "url": "https://artificialanalysis.ai/models"
+        },
+        {
+          "title": "Moonshots EP #323, 2027 predictions",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s"
+        }
+      ],
+      "views": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "prob": 0.12,
+      "forecast_id": 26,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "issued_on": "2026-12-18",
+      "window_start": "2026-12-19",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and one fact sheet, so their identical estimates are not independent confirmation.",
+      "probability_history": [
+        {
+          "date": "2026-12-18",
+          "prob": 0.12,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
     }
   ],
   "reviews": [
@@ -2921,6 +3065,13 @@
       "title": "Research leads await independent tests",
       "reason": "Q01 stays at 74%. The grant offer improves access to testing. No result in this release clears every gate. All 24 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Tracking the Moonshots predictions for 2027",
+      "reason": "Q25 opens at 3% and Q26 at 12%. We log twenty-eight host predictions in a public ledger and map three onto Q01, Q21 and Q24. Q01–Q24 remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 2,
       "forecast_changes": 0
     }
   ],
