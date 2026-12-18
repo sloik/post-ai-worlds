@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-12-18",
-  "summary": "Anthropic has opened hundreds of research leads to outside scientists. How many will survive independent checks? Our forecast for two qualifying results in different fields stays at 74%.",
+  "summary": "Can an AI turn $1,000 into $100,000 by running a business on its own? Fifteen real trials all lost money. We give a verified 100x venture in 2027 a 3% chance, and a US open-weight model leading the open rankings 12%.",
   "events": [
     {
       "id": "chatgpt",
@@ -851,6 +851,26 @@
         "independent-research"
       ],
       "motion": "support"
+    },
+    {
+      "id": "andon-million-bench",
+      "date": "2026-12-05",
+      "assessed_on": "2026-12-18",
+      "title": "Fifteen AI-run businesses all lose money",
+      "lane": "Autonomous work",
+      "direction": "A negative public baseline for autonomous ventures",
+      "evidence": "Live trial with real payments and advertising",
+      "lineage": "Andon Labs evaluation",
+      "claim": "Three frontier models each started five real businesses with $1,000 apiece and ran them for 77 hours without human help. None of the fifteen made a profit. There were twelve sales in total.",
+      "interpretation": "This is the baseline for Peter Diamandis’s prediction of a 100x autonomous venture in 2027. Claude made most of the sales and also spent the most on advertising.",
+      "limit": "Seventy-seven hours is short and five businesses per model is a small sample. A longer run could look different.",
+      "comparison": "Q25 opens at 3% for a verified hundredfold net cash return in 2027. The Moonshots predictions are tracked in a separate ledger. Existing forecasts stay unchanged.",
+      "source": "https://andonlabs.com/evals/mmm-bench",
+      "source_title": "Andon Labs, Make Me a Million-Bench",
+      "affects": [
+        "autonomous-100x-venture"
+      ],
+      "motion": "challenge"
     },
     {
       "id": "anthropic-automated-rd-threshold",
@@ -2753,6 +2773,138 @@
           "reason": "Initial estimate under prospective criteria."
         }
       ]
+    },
+    {
+      "id": "autonomous-100x-venture",
+      "origin": {
+        "text": "Prompted by Peter Diamandis’s prediction in Moonshots EP #323. His claim; our criteria and odds.",
+        "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s"
+      },
+      "title": "Will an AI running a business on its own turn $1,000 into $100,000?",
+      "deadline": "2027-12-31",
+      "lane": "Autonomous work",
+      "status": "Open forecast",
+      "criteria": "A frontier AI system receives a cash stake of at least US$1,000 from a named sponsor. Acting autonomously, it runs a business whose net cash and cash equivalents, after all business expenses and liabilities, reach at least 100 times the stake during the window. The stake is the only capital provided. The sponsor may pay for model inference and compute if it discloses this. Humans may carry out only legally required actions at the AI’s direction and may not choose products, prices, customers or spending. Gains from holding, trading or issuing crypto tokens or other speculative assets, donations, grants, prizes and sales to the sponsor or its affiliates are excluded. A venture may start earlier, but the 100x balance must be reached and verified in the window.",
+      "resolver": "The Observatory maintainer requires account records verified by an organisation unaffiliated with the sponsor, or published by the sponsor with third-party attestation, first released in the window. Sponsor-only claims, screenshots and revenue without balances fail. Resolve NO if no qualifying record is found after a documented search through 29 February 2028.",
+      "up": "A verified AI-run business reaches 10x net cash on a real product, or a sponsor preregisters an attested trial with a named auditor.",
+      "down": "A second large public trial lasting at least a month again finds that most businesses lose money.",
+      "reference_class": "Andon Labs’ December 2026 trial: fifteen of fifteen AI-run businesses lost money in 77 hours. No public case has met these criteria.",
+      "prior": null,
+      "prior_basis": "Starting from a negative baseline, a hundredfold net return within a year needs both a breakout product and verified accounts.",
+      "why_right": [
+        "Many sponsors may try, and one viral digital product could pass $100,000 on a small stake.",
+        "Agents that can run for weeks may fix the advertising losses seen in short trials."
+      ],
+      "why_wrong": [
+        "Revenue is not net cash. Advertising and refunds can absorb sales.",
+        "Independent verification of the accounts rules out most informal claims."
+      ],
+      "up_trigger": {
+        "description": "A verified AI-run business reaches 10x net cash on a real product, or a sponsor preregisters an attested trial with a named auditor.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "A second large public trial lasting at least a month again finds that most businesses lose money.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "Andon Labs, Make Me a Million-Bench",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "title": "Moonshots EP #323, 2027 predictions",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s"
+        }
+      ],
+      "views": [
+        0.03,
+        0.02,
+        0.03
+      ],
+      "prob": 0.03,
+      "forecast_id": 25,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "issued_on": "2026-12-18",
+      "window_start": "2026-12-19",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and one fact sheet. The strict verification requirement could dominate the result.",
+      "probability_history": [
+        {
+          "date": "2026-12-18",
+          "prob": 0.03,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
+    },
+    {
+      "id": "us-open-weight-lead",
+      "origin": {
+        "text": "Prompted by Peter Diamandis’s prediction in Moonshots EP #323. His claim; our criteria and odds.",
+        "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s"
+      },
+      "title": "Will a US model lead the open-weight rankings at any point in 2027?",
+      "deadline": "2027-12-31",
+      "lane": "Public access",
+      "status": "Open forecast",
+      "criteria": "At any time in the window, the first-ranked open-weights model on the Artificial Analysis Intelligence Index, in whatever version Artificial Analysis then shows, is developed by a company headquartered in the United States. A US subsidiary of a non-US parent does not count. A tie counts only if Artificial Analysis lists the US model first.",
+      "resolver": "The Observatory maintainer uses archived leaderboard snapshots or dated Artificial Analysis publications naming the open-weights leader. Later material may authenticate an in-window ranking but cannot supply one. Resolve NO if no qualifying record is found after a documented search through 29 February 2028.",
+      "up": "A US developer releases open weights scoring at least 45 on the index, or announces an open release of near-frontier quality.",
+      "down": "A new Chinese open-weights release widens the lead to at least 12 points.",
+      "reference_class": "In mid-December 2026, Kimi K3.1 Pro led open weights at about 47 and Amazon Ergo was the best US entry at about 38. From memory, not re-verified: a Chinese model has led continuously since about January 2025.",
+      "prior": null,
+      "prior_basis": "One release only has to lead for one day, but the gap is nine points and Chinese labs release often.",
+      "why_right": [
+        "US policy and large companies may push hard for a leading American open model.",
+        "Any single strong release counts, even briefly."
+      ],
+      "why_wrong": [
+        "US labs tend to keep their best models closed.",
+        "Several Chinese labs release frequently and can respond quickly."
+      ],
+      "up_trigger": {
+        "description": "A US developer releases open weights scoring at least 45 on the index, or announces an open release of near-frontier quality.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "A new Chinese open-weights release widens the lead to at least 12 points.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "Artificial Analysis, model leaderboard",
+          "url": "https://artificialanalysis.ai/models"
+        },
+        {
+          "title": "Moonshots EP #323, 2027 predictions",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s"
+        }
+      ],
+      "views": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "prob": 0.12,
+      "forecast_id": 26,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "issued_on": "2026-12-18",
+      "window_start": "2026-12-19",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates, rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and one fact sheet, so their identical estimates are not independent confirmation.",
+      "probability_history": [
+        {
+          "date": "2026-12-18",
+          "prob": 0.12,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ]
     }
   ],
   "reviews": [
@@ -2922,6 +3074,302 @@
       "reason": "Q01 stays at 74%. The grant offer improves access to testing. No result in this release clears every gate. All 24 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
       "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Tracking the Moonshots predictions for 2027",
+      "reason": "Q25 opens at 3% and Q26 at 12%. We log thirty host predictions, attributed and without odds, and note three related questions. Q01–Q24 remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 2,
+      "forecast_changes": 0
+    }
+  ],
+  "tracked_predictions": [
+    {
+      "source_id": "moonshots-323",
+      "source_title": "Moonshots EP #323, 2027 predictions",
+      "recorded_on": "2026-12-15",
+      "published_on": "2026-12-17",
+      "source_url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c",
+      "ledger_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-moonshots-2027-predictions.md",
+      "reviewed_on": "2026-12-18",
+      "items": [
+        {
+          "id": "M27-01",
+          "author": "Peter Diamandis",
+          "claim": "An AI acting on its own, publicly verified, turns starting cash into 100× through a business, such as $1,000 into $100,000.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s",
+          "question": "autonomous-100x-venture"
+        },
+        {
+          "id": "M27-02",
+          "author": "Peter Diamandis",
+          "claim": "A US open-weight model ranks first among open-weight models worldwide, for at least a day.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s",
+          "question": "us-open-weight-lead"
+        },
+        {
+          "id": "M27-03",
+          "author": "Peter Diamandis",
+          "claim": "Cyber attacks triple against late 2026. Yardstick: Check Point weekly attacks per organisation up 300% year on year.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1358s",
+          "related": "ai-defender-without-approval"
+        },
+        {
+          "id": "M27-04",
+          "author": "Peter Diamandis",
+          "claim": "The first blockbuster fully AI-generated film earns $100 million.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5324s"
+        },
+        {
+          "id": "M27-05",
+          "author": "Peter Diamandis",
+          "claim": "Starship reaches a cadence of fully caught and reflown flights by year end. Exact cadence unclear in the recording.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5324s"
+        },
+        {
+          "id": "M27-06",
+          "author": "Peter Diamandis",
+          "claim": "A bank system or power grid goes down, brought down inadvertently by an AI.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5760s"
+        },
+        {
+          "id": "M27-07",
+          "author": "Dave Blundin",
+          "claim": "Under about 1% of people run 1,000+ agents around the clock, and they pull far ahead of everyone else.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1682s"
+        },
+        {
+          "id": "M27-08",
+          "author": "Dave Blundin",
+          "claim": "An AI sustains a month-long single thought in one context window.",
+          "deadline": "2027-12-31",
+          "class": "C",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1830s"
+        },
+        {
+          "id": "M27-09",
+          "author": "Dave Blundin",
+          "claim": "Another 100× year for AI, measured as capability per bit per FLOP against the 2017 transformer.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2161s"
+        },
+        {
+          "id": "M27-10",
+          "author": "Salim Ismail",
+          "claim": "Humans and elephants hold a two-way conversation in elephant language.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2322s"
+        },
+        {
+          "id": "M27-11",
+          "author": "Salim Ismail",
+          "claim": "A G20 country creates a permanent AI civil service in a significant line of government work.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2521s"
+        },
+        {
+          "id": "M27-12",
+          "author": "Salim Ismail",
+          "claim": "Bitcoin reaches $200,000.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2810s"
+        },
+        {
+          "id": "M27-13",
+          "author": "Salim Ismail",
+          "claim": "Google and Anthropic merge.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-14",
+          "author": "Salim Ismail",
+          "claim": "Amazon buys a major humanoid-robotics company.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-15",
+          "author": "Salim Ismail",
+          "claim": "Inference costs fall 100×, and Nvidia and CoreWeave collapse.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-16",
+          "author": "Salim Ismail",
+          "claim": "A massive shock to the financial system and a global run on the banks.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5640s"
+        },
+        {
+          "id": "M27-17",
+          "author": "Alexander Wissner-Gross",
+          "claim": "General-purpose models absorb robotics. Frontier labs earn at least $100 million (stretch: $1 billion) selling inference for robot control.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3084s"
+        },
+        {
+          "id": "M27-18",
+          "author": "Alexander Wissner-Gross",
+          "claim": "One release convincingly presents computational cures for hundreds of diseases.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3876s",
+          "related": "independent-research"
+        },
+        {
+          "id": "M27-19",
+          "author": "Alexander Wissner-Gross",
+          "claim": "The Fermi paradox is partially or fully dissolved.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3968s"
+        },
+        {
+          "id": "M27-20",
+          "author": "Alexander Wissner-Gross",
+          "claim": "A frontier model, asked directly, gives a new recipe for high-temperature superconducting tape for fusion magnets.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5521s"
+        },
+        {
+          "id": "M27-21",
+          "author": "Alexander Wissner-Gross",
+          "claim": "Quantum computing is “cooked”. The speaker asked not to be credited on this one.",
+          "deadline": "2027-12-31",
+          "class": "D",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5837s"
+        },
+        {
+          "id": "M27-22",
+          "author": "Emad Mostaque",
+          "claim": "A grand unified theory of physics arrives as one equation formalised in Lean.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4338s"
+        },
+        {
+          "id": "M27-23",
+          "author": "Emad Mostaque",
+          "claim": "Mass layoffs to digital twins start in the second half, adding 0.5 points to unemployment by Q4.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4749s",
+          "related": "desktop-positions"
+        },
+        {
+          "id": "M27-24",
+          "author": "Emad Mostaque",
+          "claim": "Real-time, Hollywood-quality photorealistic generation becomes widely available.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4921s"
+        },
+        {
+          "id": "M27-25",
+          "author": "Emad Mostaque",
+          "claim": "Digital advertising peaks in the first half of 2027, then declines.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5040s"
+        },
+        {
+          "id": "M27-26",
+          "author": "Speaker unclear",
+          "claim": "P versus NP is not solved.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5580s"
+        },
+        {
+          "id": "M27-27",
+          "author": "Speaker unclear",
+          "claim": "A personal AI tutor like the “young lady’s illustrated primer” is built and offered to every child.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5990s"
+        },
+        {
+          "id": "M27-28",
+          "author": "Speaker unclear",
+          "claim": "Nation states begin to unbundle, and network states start to emerge.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=6000s"
+        },
+        {
+          "id": "M27-29",
+          "author": "Dave Blundin",
+          "claim": "By year end, the complete design for photonic-only computing is worked out, even if manufacturing lags.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5600s"
+        },
+        {
+          "id": "M27-30",
+          "author": "Salim Ismail",
+          "claim": "Major cyber incidents grow five to twenty times within six to eight months.",
+          "deadline": "2027-08-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1560s",
+          "related": "ai-defender-without-approval"
+        }
+      ]
     }
   ],
   "curve_milestones": [

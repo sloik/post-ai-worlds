@@ -183,18 +183,25 @@
       "sha256": "e4e3e3494e35be123869c4db0ecf7c6caeba39d135cbfaeb0b2bda0ad7efc996"
     },
     {
+      "id": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "label": "Moonshots predictions for 2027: tracking ledger",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-moonshots-2027-predictions.md",
+      "kind": "document",
+      "sha256": "8da08ee03367117f93aff4b7217093b0a437f59079fff0bf20c7811d8924f831"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "fc6bb2d64977dd07b5bd6ea926f6803187db0f6d515539d5e9167787af9fe284"
+      "sha256": "f5c3d26fd5a2c68cd22d6a338699b26ea9ff8736962dde5829ace5d4a54c1eb8"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "67e93464bec645ab8319a5fc86dfb16eed51ca2a6aef62cae012a1e71f7ea3c9"
+      "sha256": "4185c91c57b52d9d98f16b5f6cd4e775701fe73898bf835199c770c02dc8663c"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -265,6 +272,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-17-desktop-agents.md",
       "kind": "document",
       "sha256": "10fad425f909509263da0fb0472f3dc0763a09e294341e7897d88e9e0f3c1ad4"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "label": "An autonomous 100x venture and a US open-weight leader",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "kind": "document",
+      "sha256": "08d61ad069e5ff7c486580d23f976a41fc691156cdabe51c45f8062bfa43e82d"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -383,7 +397,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "a4048a5e141cfddb59a4d8784ae8c11818e7898334e0ac4ea7132bb632851c1a"
+      "sha256": "e4c45ec6c06f84a817e0ff524336f356e92e3bed3e2ead1e11363e998e579f0c"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -453,7 +467,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "fd9a0569b12234741ac4713930137f55a6a1ecd54ca9789e298b39107aa1fddb"
+      "sha256": "adbd34ccf935a97de6678d3819a4fe563782260d8acbb5b912949ce707451dec"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1386,6 +1400,28 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "target": "evidence/README.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "source_lines": [
+        75
+      ],
+      "anchors": [
+        "signals-worth-developing"
+      ]
+    },
+    {
+      "source": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "source_lines": [
+        5
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1516,6 +1552,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        60
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1595,12 +1641,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        60
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        66
+        68
       ],
       "anchors": []
     },
@@ -1610,7 +1666,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        53
+        55
       ],
       "anchors": []
     },
@@ -1620,7 +1676,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        49
       ],
       "anchors": []
     },
@@ -1630,7 +1686,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -1640,7 +1696,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -1650,7 +1706,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -1660,7 +1716,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -1670,7 +1726,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": []
     },
@@ -1680,7 +1736,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -1690,7 +1746,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -1700,7 +1756,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -1710,7 +1766,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1720,7 +1776,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1730,7 +1786,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1740,13 +1796,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        13
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -1760,7 +1826,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -1770,7 +1836,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1780,7 +1846,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1790,7 +1856,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1800,7 +1866,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        7
       ],
       "anchors": []
     },
@@ -1810,7 +1886,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -1820,7 +1896,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        66
+        68
       ],
       "anchors": []
     },
@@ -1830,7 +1906,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        66
+        68
       ],
       "anchors": []
     },
@@ -2034,6 +2110,16 @@
       "source_file": "evidence/forecasts/2026-12-17-desktop-agents.md",
       "source_lines": [
         26
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "source_lines": [
+        10
       ],
       "anchors": []
     },
@@ -2491,7 +2577,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        19
+        23
       ],
       "anchors": []
     },
@@ -2501,7 +2587,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        17
+        21
       ],
       "anchors": [
         "forecast-review"
@@ -2513,7 +2599,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        33
+        37
       ],
       "anchors": [
         "omnicorp-and-post-ai"
@@ -2522,6 +2608,16 @@
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        13
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
@@ -2535,7 +2631,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        31
+        35
       ],
       "anchors": []
     },
@@ -2951,7 +3047,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -2961,7 +3057,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        41
+        45
       ],
       "anchors": []
     },
@@ -2971,7 +3067,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        45
+        49
       ],
       "anchors": []
     },
@@ -2981,7 +3077,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -2991,7 +3087,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        35
+        39
       ],
       "anchors": []
     },
@@ -3001,7 +3097,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        33
+        37
       ],
       "anchors": []
     },
@@ -3011,7 +3107,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        49
+        53
       ],
       "anchors": []
     },
@@ -3021,13 +3117,23 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        63
+        67
       ],
       "anchors": []
     },
     {
       "source": "post-ai/03-SIGNALS.md",
       "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [

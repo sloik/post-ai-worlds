@@ -2,6 +2,10 @@
 
 A signal is useful when it distinguishes explanations. Another impressive demonstration may confirm that a task can be performed while saying little about affordability, deployment, social benefit or control. A research dashboard should record that distinction rather than accumulate encouraging headlines.
 
+## Scoring loud forecasts about institutions
+
+The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md) records several claims about how institutions respond, all from the same five speakers: digital twins replacing staff, a G20 government with an AI civil service, a run on the banks, and the unbundling of the nation state. Most have no threshold or named source, so a year from now a believer and a skeptic could each read the outcome as confirmation. Before treating any of them as a signal, fix the instrument: unemployment attributed by employers rather than inferred from totals, a named government process with staffing before and after, deposit flows and emergency guarantees, or legal recognition of non-state services. Score them together as one set of claims sharing a source and a worldview, not as five independent confirmations.
+
 ## When ideas outpace verification
 
 [Claude Conjectures](../evidence/2026-12-18-claude-conjectures.md) makes two futures easier to distinguish. If AI accelerates discovery, more independently accepted results should emerge per year. If it mainly expands the queue, the number awaiting review and their age can rise while accepted output stays flat. Follow fixed cohorts at the same age and report both the absolute number accepted and the share. A falling success rate can coexist with more discoveries.
