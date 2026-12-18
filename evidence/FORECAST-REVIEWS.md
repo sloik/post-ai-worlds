@@ -55,4 +55,6 @@ Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz wit
 
 - **17 December 2026.** [Q23 and Q24](forecasts/2026-12-17-desktop-agents.md) open at 66% and 15%. On 5 February 2027 check employer disclosures for human minutes, actual vacancies and sustained volume. Retain Q01–Q22. The nearest, Q04, Q07 and Q21, require evidence about deployment authority, human review policy or autonomous defence. Desktop speed alone establishes none of these.
 
+**18 December 2026.** [Claude Conjectures](2026-12-18-claude-conjectures.md) expands access to leads. Q01 remains at 74%. No qualifying independent result established. All 24 forecasts retained. Check provenance, independent outcomes and producer relationships on 5 February 2027.
+
 Canonical public records: [frozen issued export](forecasts/2026-11-05-records.json) and [website snapshot](../website/content/observatory.json). Earlier private calculation/source ledgers remain historical and are not required to read these public records. Rebuild the canonical website after accepted snapshot changes; retain the immutable initial export.

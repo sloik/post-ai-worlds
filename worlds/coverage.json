@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "904cf4209d9a5d7263d4002372d45e4d6908ea3fbbbba6a194abdc15df423b8b",
+      "sha256": "fd9a0569b12234741ac4713930137f55a6a1ecd54ca9789e298b39107aa1fddb",
       "headings": [
         {
           "level": 1,
@@ -90,18 +90,23 @@
         },
         {
           "level": 2,
-          "text": "Candidate instruments",
+          "text": "When ideas outpace verification",
           "line": 5
         },
         {
           "level": 2,
+          "text": "Candidate instruments",
+          "line": 9
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 47
+          "line": 51
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 51
+          "line": 55
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -1056,7 +1061,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "89b19b88f1ac9b85965f7107000a1c737efc3b115a13d3ef9426dfa67724df7e",
+      "sha256": "a4048a5e141cfddb59a4d8784ae8c11818e7898334e0ac4ea7132bb632851c1a",
       "headings": [
         {
           "level": 1,
@@ -1065,18 +1070,23 @@
         },
         {
           "level": 2,
-          "text": "Record the narrow observation",
+          "text": "What should one operator scale?",
           "line": 7
         },
         {
           "level": 2,
+          "text": "Record the narrow observation",
+          "line": 11
+        },
+        {
+          "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 17
+          "line": 21
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 23
+          "line": 27
         }
       ],
       "assurance": "editorial_inventory_only"

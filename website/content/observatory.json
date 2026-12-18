@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-17",
-  "summary": "Can a computer agent halve the time people spend on a case? Would the employer then cut positions? Our two new forecasts separate the productivity claim from the staffing decision.",
+  "reviewed_on": "2026-12-18",
+  "summary": "Anthropic has opened hundreds of research leads to outside scientists. How many will survive independent checks? Our forecast for two qualifying results in different fields stays at 74%.",
   "events": [
     {
       "id": "chatgpt",
@@ -913,6 +913,26 @@
         "desktop-positions"
       ],
       "motion": "support"
+    },
+    {
+      "id": "claude-conjectures",
+      "date": "2026-12-17",
+      "assessed_on": "2026-12-18",
+      "title": "Claude Conjectures opens research leads to outside labs",
+      "lane": "Scientific work",
+      "direction": "More opportunities for independent testing",
+      "evidence": "Public catalogue and grant offer",
+      "lineage": "Anthropic life sciences team",
+      "claim": "Anthropic reports tens of thousands of candidates in two months, several hundred selected for publication and up to $100 million in grants.",
+      "interpretation": "Outside scientists can now pursue selected ideas. Track how many survive independent checks and how long the rest wait.",
+      "limit": "The scores describe potential importance if true. Neither a score nor a collaboration establishes independent acceptance.",
+      "comparison": "Q01 stays at 74%. Biology adds a domain, but Anthropic’s own mathematics and biology teams share an origin. We still need public provenance, independent checks and acceptance for each result.",
+      "source": "https://www.anthropic.com/conjectures",
+      "source_title": "Anthropic, Claude Conjectures",
+      "affects": [
+        "independent-research"
+      ],
+      "motion": "mixed"
     }
   ],
   "questions": [
@@ -2894,6 +2914,13 @@
       "title": "When faster desktop work changes staffing",
       "reason": "Q23 opens at 66% and Q24 at 15%. Skydive shortens a benchmark task. A staffing claim also needs human time, payroll and throughput evidence. Q01–Q22 remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 2,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Research leads await independent tests",
+      "reason": "Q01 stays at 74%. The grant offer improves access to testing. No result in this release clears every gate. All 24 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
       "forecast_changes": 0
     }
   ],

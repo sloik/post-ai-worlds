@@ -176,18 +176,25 @@
       "sha256": "9c46d62f59de15d21a627442c545a93eb321afac2b8199d29d367086bcbf4f71"
     },
     {
+      "id": "evidence/2026-12-18-claude-conjectures.md",
+      "label": "How many leads become independent discoveries?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-claude-conjectures.md",
+      "kind": "document",
+      "sha256": "e4e3e3494e35be123869c4db0ecf7c6caeba39d135cbfaeb0b2bda0ad7efc996"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "aedadad33b574316c13d01bb2343cb283de69e8e648f875e7775a0a0f358f88f"
+      "sha256": "fc6bb2d64977dd07b5bd6ea926f6803187db0f6d515539d5e9167787af9fe284"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "cd7c70d9218dc0dbfa70cb0ce4f3f7be0411a0ede289ec4b4a9a513606bd25cd"
+      "sha256": "67e93464bec645ab8319a5fc86dfb16eed51ca2a6aef62cae012a1e71f7ea3c9"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -376,7 +383,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "89b19b88f1ac9b85965f7107000a1c737efc3b115a13d3ef9426dfa67724df7e"
+      "sha256": "a4048a5e141cfddb59a4d8784ae8c11818e7898334e0ac4ea7132bb632851c1a"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -446,7 +453,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "904cf4209d9a5d7263d4002372d45e4d6908ea3fbbbba6a194abdc15df423b8b"
+      "sha256": "fd9a0569b12234741ac4713930137f55a6a1ecd54ca9789e298b39107aa1fddb"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1499,6 +1506,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        58
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1583,7 +1600,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        64
+        66
       ],
       "anchors": []
     },
@@ -1593,7 +1610,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        51
+        53
       ],
       "anchors": []
     },
@@ -1603,7 +1620,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -1613,7 +1630,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -1623,7 +1640,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        13
       ],
       "anchors": []
     },
@@ -1633,7 +1650,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -1643,7 +1660,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -1653,7 +1670,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        49
       ],
       "anchors": []
     },
@@ -1663,7 +1680,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -1673,7 +1690,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -1683,7 +1700,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -1693,7 +1710,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1703,7 +1720,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1713,7 +1730,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1723,53 +1740,13 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        11
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
-      "target": "evidence/companions-and-civic-dependence.md",
-      "relation": "markdown_link",
-      "source_file": "evidence/README.md",
-      "source_lines": [
-        41
-      ],
-      "anchors": []
-    },
-    {
-      "source": "evidence/README.md",
-      "target": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
-      "relation": "markdown_link",
-      "source_file": "evidence/README.md",
-      "source_lines": [
-        23
-      ],
-      "anchors": []
-    },
-    {
-      "source": "evidence/README.md",
-      "target": "evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
-      "relation": "markdown_link",
-      "source_file": "evidence/README.md",
-      "source_lines": [
-        31
-      ],
-      "anchors": []
-    },
-    {
-      "source": "evidence/README.md",
-      "target": "evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
-      "relation": "markdown_link",
-      "source_file": "evidence/README.md",
-      "source_lines": [
-        33
-      ],
-      "anchors": []
-    },
-    {
-      "source": "evidence/README.md",
-      "target": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "target": "evidence/2026-12-18-claude-conjectures.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -1779,11 +1756,61 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/companions-and-civic-dependence.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        43
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-02-frontier-compute-allocation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        25
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-05-fully-ai-designed-chip.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        33
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-16-defender-autonomy-and-proof.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        35
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-17-desktop-agents.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/social-measurement-protocol.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -1793,7 +1820,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        64
+        66
       ],
       "anchors": []
     },
@@ -1803,7 +1830,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        64
+        66
       ],
       "anchors": []
     },
@@ -2464,7 +2491,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        15
+        19
       ],
       "anchors": []
     },
@@ -2474,7 +2501,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        13
+        17
       ],
       "anchors": [
         "forecast-review"
@@ -2486,7 +2513,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        29
+        33
       ],
       "anchors": [
         "omnicorp-and-post-ai"
@@ -2494,11 +2521,21 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        27
+        31
       ],
       "anchors": []
     },
@@ -2914,7 +2951,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        33
+        37
       ],
       "anchors": []
     },
@@ -2924,7 +2961,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -2934,7 +2971,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        41
+        45
       ],
       "anchors": []
     },
@@ -2944,7 +2981,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        43
+        47
       ],
       "anchors": []
     },
@@ -2954,7 +2991,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        31
+        35
       ],
       "anchors": []
     },
@@ -2964,7 +3001,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        29
+        33
       ],
       "anchors": []
     },
@@ -2974,7 +3011,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        45
+        49
       ],
       "anchors": []
     },
@@ -2984,7 +3021,17 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        59
+        63
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        7
       ],
       "anchors": []
     },
