@@ -2776,6 +2776,10 @@
     },
     {
       "id": "autonomous-100x-venture",
+      "origin": {
+        "text": "Prompted by Peter Diamandis’s prediction in Moonshots EP #323. His claim; our criteria and odds.",
+        "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s"
+      },
       "title": "Will an AI running a business on its own turn $1,000 into $100,000?",
       "deadline": "2027-12-31",
       "lane": "Autonomous work",
@@ -2838,6 +2842,10 @@
     },
     {
       "id": "us-open-weight-lead",
+      "origin": {
+        "text": "Prompted by Peter Diamandis’s prediction in Moonshots EP #323. His claim; our criteria and odds.",
+        "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s"
+      },
       "title": "Will a US model lead the open-weight rankings at any point in 2027?",
       "deadline": "2027-12-31",
       "lane": "Public access",
@@ -3073,6 +3081,275 @@
       "reason": "Q25 opens at 3% and Q26 at 12%. We log twenty-eight host predictions in a public ledger and map three onto Q01, Q21 and Q24. Q01–Q24 remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 2,
       "forecast_changes": 0
+    }
+  ],
+  "tracked_predictions": [
+    {
+      "source_id": "moonshots-323",
+      "source_title": "Moonshots EP #323, 2027 predictions",
+      "recorded_on": "2026-12-15",
+      "published_on": "2026-12-17",
+      "source_url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c",
+      "ledger_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-moonshots-2027-predictions.md",
+      "reviewed_on": "2026-12-18",
+      "items": [
+        {
+          "id": "M27-01",
+          "author": "Peter Diamandis",
+          "claim": "An AI acting on its own, publicly verified, turns starting cash into 100× through a business, such as $1,000 into $100,000.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=946s",
+          "question": "autonomous-100x-venture"
+        },
+        {
+          "id": "M27-02",
+          "author": "Peter Diamandis",
+          "claim": "A US open-weight model ranks first among open-weight models worldwide, for at least a day.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1130s",
+          "question": "us-open-weight-lead"
+        },
+        {
+          "id": "M27-03",
+          "author": "Peter Diamandis",
+          "claim": "Cyber attacks triple against late 2026. Yardstick: Check Point weekly attacks per organisation up 300% year on year.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1358s"
+        },
+        {
+          "id": "M27-04",
+          "author": "Peter Diamandis",
+          "claim": "The first blockbuster fully AI-generated film earns $100 million.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5324s"
+        },
+        {
+          "id": "M27-05",
+          "author": "Peter Diamandis",
+          "claim": "Starship reaches a cadence of fully caught and reflown flights by year end. Exact cadence unclear in the recording.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5324s"
+        },
+        {
+          "id": "M27-06",
+          "author": "Peter Diamandis",
+          "claim": "A bank system or power grid goes down, brought down inadvertently by an AI.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5760s"
+        },
+        {
+          "id": "M27-07",
+          "author": "Dave Blundin",
+          "claim": "Under about 1% of people run 1,000+ agents around the clock, and they pull far ahead of everyone else.",
+          "deadline": "2027-12-31",
+          "class": "C",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1682s"
+        },
+        {
+          "id": "M27-08",
+          "author": "Dave Blundin",
+          "claim": "An AI sustains a month-long single thought in one context window.",
+          "deadline": "2027-12-31",
+          "class": "C",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1830s"
+        },
+        {
+          "id": "M27-09",
+          "author": "Dave Blundin",
+          "claim": "Another 100× year for AI, measured as capability per bit per FLOP against the 2017 transformer.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2161s"
+        },
+        {
+          "id": "M27-10",
+          "author": "Salim Ismail",
+          "claim": "Humans and elephants hold a two-way conversation in elephant language.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2322s"
+        },
+        {
+          "id": "M27-11",
+          "author": "Salim Ismail",
+          "claim": "A G20 country creates a permanent AI civil service in a significant line of government work.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2521s"
+        },
+        {
+          "id": "M27-12",
+          "author": "Salim Ismail",
+          "claim": "Bitcoin reaches $200,000.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2810s"
+        },
+        {
+          "id": "M27-13",
+          "author": "Salim Ismail",
+          "claim": "Google and Anthropic merge.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-14",
+          "author": "Salim Ismail",
+          "claim": "Amazon buys a major humanoid-robotics company.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-15",
+          "author": "Salim Ismail",
+          "claim": "Inference costs fall 100×, and Nvidia and CoreWeave collapse.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=2908s"
+        },
+        {
+          "id": "M27-16",
+          "author": "Salim Ismail",
+          "claim": "A massive shock to the financial system and a global run on the banks.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5640s"
+        },
+        {
+          "id": "M27-17",
+          "author": "Alexander Wissner-Gross",
+          "claim": "General-purpose models absorb robotics. Frontier labs earn at least $100 million (stretch: $1 billion) selling inference for robot control.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3084s"
+        },
+        {
+          "id": "M27-18",
+          "author": "Alexander Wissner-Gross",
+          "claim": "One release convincingly presents computational cures for hundreds of diseases.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3876s",
+          "question": "independent-research"
+        },
+        {
+          "id": "M27-19",
+          "author": "Alexander Wissner-Gross",
+          "claim": "The Fermi paradox is partially or fully dissolved.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3968s"
+        },
+        {
+          "id": "M27-20",
+          "author": "Alexander Wissner-Gross",
+          "claim": "A frontier model, asked directly, gives a new recipe for high-temperature superconducting tape for fusion magnets.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5521s"
+        },
+        {
+          "id": "M27-21",
+          "author": "Alexander Wissner-Gross",
+          "claim": "Quantum computing is “cooked”. The speaker asked not to be credited on this one.",
+          "deadline": "2027-12-31",
+          "class": "D",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5837s"
+        },
+        {
+          "id": "M27-22",
+          "author": "Emad Mostaque",
+          "claim": "A grand unified theory of physics arrives as one equation formalised in Lean.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4338s"
+        },
+        {
+          "id": "M27-23",
+          "author": "Emad Mostaque",
+          "claim": "Mass layoffs to digital twins start in the second half, adding 0.5 points to unemployment by Q4.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4749s",
+          "question": "desktop-positions"
+        },
+        {
+          "id": "M27-24",
+          "author": "Emad Mostaque",
+          "claim": "Real-time, Hollywood-quality photorealistic generation becomes widely available.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4921s"
+        },
+        {
+          "id": "M27-25",
+          "author": "Emad Mostaque",
+          "claim": "Digital advertising peaks in the first half of 2027, then declines.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5040s"
+        },
+        {
+          "id": "M27-26",
+          "author": "Speaker unclear",
+          "claim": "P versus NP is not solved.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5580s"
+        },
+        {
+          "id": "M27-27",
+          "author": "Speaker unclear",
+          "claim": "A personal AI tutor like the “young lady’s illustrated primer” is built and offered to every child.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5990s"
+        },
+        {
+          "id": "M27-28",
+          "author": "Salim Ismail",
+          "claim": "Nation states begin to unbundle, and network states start to emerge.",
+          "deadline": "2027-12-31",
+          "class": "C",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=6000s"
+        }
+      ]
     }
   ],
   "curve_milestones": [

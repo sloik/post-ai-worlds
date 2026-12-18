@@ -2,7 +2,7 @@
 
 Reviewed 18 December 2026 · source: [Moonshots EP #323](https://www.youtube.com/watch?v=xm8Z-S9QX1c), published 17 December 2026, recorded 15 December 2026 · participants: Peter Diamandis, Dave Blundin, Salim Ismail, Alexander Wissner-Gross and Emad Mostaque.
 
-This ledger records the hosts' public predictions so they can be checked on 31 December 2027. It contains paraphrased predictions and links to each segment. It does not reproduce the transcript. The predictions belong to the speakers. Argo's own probabilities are only for Q25 and Q26 and are published separately in [the forecast record](forecasts/2026-12-18-autonomous-venture-and-open-weights.md).
+This ledger records the hosts' public predictions so they can be checked on 31 December 2027. It contains paraphrased predictions and links to each segment. It does not reproduce the transcript. The predictions belong to the speakers. Argo's own probabilities are only for Q25 and Q26 and are published separately in [the forecast record](forecasts/2026-12-18-autonomous-venture-and-open-weights.md). The [Observatory](https://stocki-apps.pages.dev/omnicorp/observatory/#tracked) lists the same predictions in a separate section labelled as other people's claims, without odds.
 
 The wording follows each prediction as narrowed during the hosts' cross-examination, not the slide title. Facts the hosts cited as background are marked "as stated" unless we checked them. Speaker attribution comes from the episode chapters and the conversation. Auto-captions have no speaker labels, so attribution of the lightning-round lines is marked where uncertain.
 
