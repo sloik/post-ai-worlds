@@ -30,7 +30,7 @@ Resolve NO if no qualifying record is found after a documented search through 29
 
 ## Starting evidence and opposing cases
 
-**Q25.** The closest public trial is Andon Labs' Make Me a Million-Bench. It was [reported on 5 December 2026](https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/). Three frontier models ran fifteen real businesses with $1,000 each for 77 hours, using live payment accounts and advertising. All fifteen lost money. Together they made twelve sales and about $826 in revenue. Truth Terminal's reported crypto wealth came from token dynamics and donations, which this question excludes.
+**Q25.** The closest public trial is Andon Labs' Make Me a Million-Bench. Its [results page](https://andonlabs.com/evals/mmm-bench) reports that three frontier models started five businesses each on 30 November 2026, with $1,000 each, and ran them for 77 hours without human help, selling to real customers with paid advertising. None of the fifteen made a profit. There were twelve sales in total, and Claude's eleven brought $698 in revenue. Truth Terminal's reported crypto wealth came from token dynamics and donations, which this question excludes.
 
 - **For:** agent capability is improving quickly, and many sponsors may try. A cheap digital product with viral demand could pass $100,000 on a small stake.
 - **Against:** the baseline is negative, and the bar is a hundredfold net return on cash, not revenue. Our verification rule rules out most informal claims.

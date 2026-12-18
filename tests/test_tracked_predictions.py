@@ -35,9 +35,16 @@ class TrackedPredictions(unittest.TestCase):
                     row = re.search(r'<tr id="%s">.*?</tr>' % item["id"].lower(), self.section, re.S)
                     self.assertIsNotNone(row)
                     self.assertIn(item["author"], row[0])
+                    self.assertFalse("question" in item and "related" in item)
                     if "question" in item:
-                        self.assertIn(item["question"], question_ids)
+                        # Our-odds links only for questions actually derived from this claim.
+                        question = next(q for q in self.data["questions"] if q["id"] == item["question"])
+                        self.assertIn("origin", question)
                         self.assertIn('href="#%s"' % item["question"], row[0])
+                        self.assertNotIn("Related", row[0])
+                    if "related" in item:
+                        self.assertIn(item["related"], question_ids)
+                        self.assertIn("not our odds", row[0])
 
     def test_tracked_claims_never_enter_the_forecast_export(self):
         records = json.loads((SITE / "dist/omnicorp/observatory/forecast-records.json").read_text())

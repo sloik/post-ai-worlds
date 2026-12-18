@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "fd9a0569b12234741ac4713930137f55a6a1ecd54ca9789e298b39107aa1fddb",
+      "sha256": "adbd34ccf935a97de6678d3819a4fe563782260d8acbb5b912949ce707451dec",
       "headings": [
         {
           "level": 1,
@@ -90,23 +90,28 @@
         },
         {
           "level": 2,
-          "text": "When ideas outpace verification",
+          "text": "Scoring loud forecasts about institutions",
           "line": 5
         },
         {
           "level": 2,
-          "text": "Candidate instruments",
+          "text": "When ideas outpace verification",
           "line": 9
         },
         {
           "level": 2,
+          "text": "Candidate instruments",
+          "line": 13
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 51
+          "line": 55
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 55
+          "line": 59
         }
       ],
       "assurance": "editorial_inventory_only"

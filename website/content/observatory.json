@@ -853,6 +853,26 @@
       "motion": "support"
     },
     {
+      "id": "andon-million-bench",
+      "date": "2026-12-05",
+      "assessed_on": "2026-12-18",
+      "title": "Fifteen AI-run businesses all lose money",
+      "lane": "Autonomous work",
+      "direction": "A negative public baseline for autonomous ventures",
+      "evidence": "Live trial with real payments and advertising",
+      "lineage": "Andon Labs evaluation",
+      "claim": "Three frontier models each started five real businesses with $1,000 apiece and ran them for 77 hours without human help. None of the fifteen made a profit. There were twelve sales in total.",
+      "interpretation": "This is the baseline for Peter Diamandis’s prediction of a 100x autonomous venture in 2027. Claude made most of the sales and also spent the most on advertising.",
+      "limit": "Seventy-seven hours is short and five businesses per model is a small sample. A longer run could look different.",
+      "comparison": "Q25 opens at 3% for a verified hundredfold net cash return in 2027. The Moonshots predictions are tracked in a separate ledger. Existing forecasts stay unchanged.",
+      "source": "https://andonlabs.com/evals/mmm-bench",
+      "source_title": "Andon Labs, Make Me a Million-Bench",
+      "affects": [
+        "autonomous-100x-venture"
+      ],
+      "motion": "challenge"
+    },
+    {
       "id": "anthropic-automated-rd-threshold",
       "date": "2026-12-10",
       "assessed_on": "2026-12-12",
@@ -933,26 +953,6 @@
         "independent-research"
       ],
       "motion": "mixed"
-    },
-    {
-      "id": "andon-million-bench",
-      "date": "2026-12-05",
-      "assessed_on": "2026-12-18",
-      "title": "Fifteen AI-run businesses all lose money",
-      "lane": "Autonomous work",
-      "direction": "A negative public baseline for autonomous ventures",
-      "evidence": "Live trial with real payments and advertising, as reported",
-      "lineage": "Andon Labs evaluation",
-      "claim": "Three frontier models each ran five real businesses with $1,000 apiece for 77 hours. All fifteen lost money, with twelve sales and about $826 of revenue in total.",
-      "interpretation": "This is the baseline for Peter Diamandis’s prediction of a 100x autonomous venture in 2027. Most sales came with heavy advertising spending.",
-      "limit": "Seventy-seven hours is short and five businesses per model is a small sample. Andon Labs declines to rank the models. A longer run could look different.",
-      "comparison": "Q25 opens at 3% for a verified hundredfold net cash return in 2027. The Moonshots predictions are tracked in a separate ledger. Existing forecasts stay unchanged.",
-      "source": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "source_title": "The Decoder, Andon Labs business trial",
-      "affects": [
-        "autonomous-100x-venture"
-      ],
-      "motion": "challenge"
     }
   ],
   "questions": [
@@ -2809,8 +2809,8 @@
       },
       "sources": [
         {
-          "title": "The Decoder, Andon Labs business trial",
-          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+          "title": "Andon Labs, Make Me a Million-Bench",
+          "url": "https://andonlabs.com/evals/mmm-bench"
         },
         {
           "title": "Moonshots EP #323, 2027 predictions",
@@ -3078,7 +3078,7 @@
     {
       "date": "2026-12-18",
       "title": "Tracking the Moonshots predictions for 2027",
-      "reason": "Q25 opens at 3% and Q26 at 12%. We log twenty-eight host predictions in a public ledger and map three onto Q01, Q21 and Q24. Q01–Q24 remain unchanged. Review on 5 February 2027.",
+      "reason": "Q25 opens at 3% and Q26 at 12%. We log thirty host predictions, attributed and without odds, and note three related questions. Q01–Q24 remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 2,
       "forecast_changes": 0
     }
@@ -3120,7 +3120,8 @@
           "deadline": "2027-12-31",
           "class": "B",
           "status": "Open",
-          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1358s"
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1358s",
+          "related": "ai-defender-without-approval"
         },
         {
           "id": "M27-04",
@@ -3154,7 +3155,7 @@
           "author": "Dave Blundin",
           "claim": "Under about 1% of people run 1,000+ agents around the clock, and they pull far ahead of everyone else.",
           "deadline": "2027-12-31",
-          "class": "C",
+          "class": "B",
           "status": "Open",
           "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1682s"
         },
@@ -3256,7 +3257,7 @@
           "class": "B",
           "status": "Open",
           "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=3876s",
-          "question": "independent-research"
+          "related": "independent-research"
         },
         {
           "id": "M27-19",
@@ -3302,7 +3303,7 @@
           "class": "B",
           "status": "Open",
           "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=4749s",
-          "question": "desktop-positions"
+          "related": "desktop-positions"
         },
         {
           "id": "M27-24",
@@ -3342,12 +3343,31 @@
         },
         {
           "id": "M27-28",
-          "author": "Salim Ismail",
+          "author": "Speaker unclear",
           "claim": "Nation states begin to unbundle, and network states start to emerge.",
           "deadline": "2027-12-31",
-          "class": "C",
+          "class": "B",
           "status": "Open",
           "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=6000s"
+        },
+        {
+          "id": "M27-29",
+          "author": "Dave Blundin",
+          "claim": "By year end, the complete design for photonic-only computing is worked out, even if manufacturing lags.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5600s"
+        },
+        {
+          "id": "M27-30",
+          "author": "Salim Ismail",
+          "claim": "Major cyber incidents grow five to twenty times within six to eight months.",
+          "deadline": "2027-08-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=1560s",
+          "related": "ai-defender-without-approval"
         }
       ]
     }

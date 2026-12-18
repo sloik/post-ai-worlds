@@ -1737,8 +1737,8 @@
     "resolver": "The Observatory maintainer requires account records verified by an organisation unaffiliated with the sponsor, or published by the sponsor with third-party attestation, first released in the window. Sponsor-only claims, screenshots and revenue without balances fail. Resolve NO if no qualifying record is found after a documented search through 29 February 2028.",
     "sources": [
       {
-        "title": "The Decoder, Andon Labs business trial",
-        "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"
+        "title": "Andon Labs, Make Me a Million-Bench",
+        "url": "https://andonlabs.com/evals/mmm-bench"
       },
       {
         "title": "Moonshots EP #323, 2027 predictions",

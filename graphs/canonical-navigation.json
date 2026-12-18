@@ -187,21 +187,21 @@
       "label": "Moonshots predictions for 2027: tracking ledger",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-moonshots-2027-predictions.md",
       "kind": "document",
-      "sha256": "be0b304156650f58fe7a418fc0f1453fa30edffd8d319576a6e15cc9def077f9"
+      "sha256": "8da08ee03367117f93aff4b7217093b0a437f59079fff0bf20c7811d8924f831"
     },
     {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "18a658e088c86a5b89ebde4c97482bc671ed5bddbe2ed4cd801cece0ba2d3695"
+      "sha256": "f5c3d26fd5a2c68cd22d6a338699b26ea9ff8736962dde5829ace5d4a54c1eb8"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "dec41d92da89dd686b24237ce91927f491764c7b4d43dca3669d5633e905d605"
+      "sha256": "4185c91c57b52d9d98f16b5f6cd4e775701fe73898bf835199c770c02dc8663c"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -278,7 +278,7 @@
       "label": "An autonomous 100x venture and a US open-weight leader",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "kind": "document",
-      "sha256": "b2e5cff1a7f5399f9f778303c9ab5c1ac10f4c67ef47200eb54f2a77e11bee4b"
+      "sha256": "08d61ad069e5ff7c486580d23f976a41fc691156cdabe51c45f8062bfa43e82d"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -467,7 +467,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "fd9a0569b12234741ac4713930137f55a6a1ecd54ca9789e298b39107aa1fddb"
+      "sha256": "adbd34ccf935a97de6678d3819a4fe563782260d8acbb5b912949ce707451dec"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1405,7 +1405,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/2026-12-18-moonshots-2027-predictions.md",
       "source_lines": [
-        73
+        75
       ],
       "anchors": [
         "signals-worth-developing"
@@ -3047,7 +3047,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -3057,7 +3057,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        41
+        45
       ],
       "anchors": []
     },
@@ -3067,7 +3067,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        45
+        49
       ],
       "anchors": []
     },
@@ -3077,7 +3077,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -3087,7 +3087,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        35
+        39
       ],
       "anchors": []
     },
@@ -3097,7 +3097,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        33
+        37
       ],
       "anchors": []
     },
@@ -3107,7 +3107,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        49
+        53
       ],
       "anchors": []
     },
@@ -3117,13 +3117,23 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        63
+        67
       ],
       "anchors": []
     },
     {
       "source": "post-ai/03-SIGNALS.md",
       "target": "evidence/2026-12-18-claude-conjectures.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
