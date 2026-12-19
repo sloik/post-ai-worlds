@@ -190,18 +190,25 @@
       "sha256": "8da08ee03367117f93aff4b7217093b0a437f59079fff0bf20c7811d8924f831"
     },
     {
+      "id": "evidence/2026-12-19-jepa-world-models.md",
+      "label": "Robots that learn from experience, and the people paid to supply it",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-19-jepa-world-models.md",
+      "kind": "document",
+      "sha256": "a400a665aeca9150b7679922640e9c0d77615af456a508e2cf434d3fa7d0e461"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "f5c3d26fd5a2c68cd22d6a338699b26ea9ff8736962dde5829ace5d4a54c1eb8"
+      "sha256": "267ba6fb425d645847608be4623cdf53ef2417490af86858e729b3b8e7543282"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "4185c91c57b52d9d98f16b5f6cd4e775701fe73898bf835199c770c02dc8663c"
+      "sha256": "2fe0b170a1e8fc4c6c45c55a973eb73a9abc8961845581cc1f67be78db632b55"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -467,7 +474,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "adbd34ccf935a97de6678d3819a4fe563782260d8acbb5b912949ce707451dec"
+      "sha256": "d40713d4d5f3dc94a3fff28073468e5b444f31ed00802ca96ab38fcfd5e036d8"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1422,6 +1429,18 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-19-jepa-world-models.md",
+      "target": "post-ai/03-SIGNALS.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-19-jepa-world-models.md",
+      "source_lines": [
+        24
+      ],
+      "anchors": [
+        "who-gets-paid-to-teach-robots"
+      ]
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1562,6 +1581,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-19-jepa-world-models.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        62
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1656,7 +1685,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        68
+        70
       ],
       "anchors": []
     },
@@ -1666,7 +1695,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        55
+        57
       ],
       "anchors": []
     },
@@ -1676,7 +1705,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": []
     },
@@ -1686,7 +1715,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        49
       ],
       "anchors": []
     },
@@ -1696,7 +1725,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -1706,7 +1735,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -1716,7 +1745,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -1726,7 +1755,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        51
+        53
       ],
       "anchors": []
     },
@@ -1736,7 +1765,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -1746,7 +1775,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -1756,7 +1785,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1766,7 +1795,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1776,7 +1805,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1786,7 +1815,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1796,7 +1825,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -1806,13 +1835,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        11
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-19-jepa-world-models.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -1826,7 +1865,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -1836,7 +1875,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1846,7 +1885,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1856,7 +1895,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -1866,7 +1905,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        13
       ],
       "anchors": []
     },
@@ -1876,7 +1915,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        7
+        9
       ],
       "anchors": []
     },
@@ -1886,7 +1925,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -1896,7 +1935,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        68
+        70
       ],
       "anchors": []
     },
@@ -1906,7 +1945,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        68
+        70
       ],
       "anchors": []
     },
@@ -3047,7 +3086,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        41
+        45
       ],
       "anchors": []
     },
@@ -3057,7 +3096,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        45
+        49
       ],
       "anchors": []
     },
@@ -3067,7 +3106,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        49
+        53
       ],
       "anchors": []
     },
@@ -3077,7 +3116,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        51
+        55
       ],
       "anchors": []
     },
@@ -3087,7 +3126,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        39
+        43
       ],
       "anchors": []
     },
@@ -3097,7 +3136,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -3107,7 +3146,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        53
+        57
       ],
       "anchors": []
     },
@@ -3117,7 +3156,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        67
+        71
       ],
       "anchors": []
     },
@@ -3138,6 +3177,16 @@
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
         7
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-19-jepa-world-models.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        15
       ],
       "anchors": []
     },

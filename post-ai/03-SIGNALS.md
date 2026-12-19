@@ -10,6 +10,10 @@ The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md
 
 [Claude Conjectures](../evidence/2026-12-18-claude-conjectures.md) makes two futures easier to distinguish. If AI accelerates discovery, more independently accepted results should emerge per year. If it mainly expands the queue, the number awaiting review and their age can rise while accepted output stays flat. Follow fixed cohorts at the same age and report both the absolute number accepted and the share. A falling success rate can coexist with more discoveries.
 
+## Who gets paid to teach robots?
+
+Robots that learn from physical experience need people to supply it. [Our review of the JEPA episode](../evidence/2026-12-19-jepa-world-models.md) finds that this is already paid work at scale. JD.com plans to involve 600,000 people, and Chinese business media cite about a million part-time collectors. It may also be a brief boom: reported prices for footage fell by half or more within three months. Two futures are worth distinguishing. If physical experience stays scarce, collection becomes an occupation with stable pay, training and data rights. If simulation and robots' own practice replace it, pay keeps falling and the work disappears. Track the price per usable hour, the share of footage accepted, the number of people actually paid by named companies, and whether contracts give collectors any rights over recordings of their homes.
+
 ## Candidate instruments
 
 | Question | Evidence worth seeking | What it would not establish |

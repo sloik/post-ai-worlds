@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-18",
-  "summary": "Can an AI turn $1,000 into $100,000 by running a business on its own? Fifteen real trials all lost money. We give a verified 100x venture in 2027 a 3% chance, and a US open-weight model leading the open rankings 12%.",
+  "reviewed_on": "2026-12-19",
+  "summary": "Robots that learn from the physical world need people to supply the experience. In China an estimated million part-time workers already film tasks for robot training, and reported pay is falling. We track this as a signal. All 26 forecasts are unchanged.",
   "events": [
     {
       "id": "chatgpt",
@@ -3080,6 +3080,13 @@
       "title": "Tracking the Moonshots predictions for 2027",
       "reason": "Q25 opens at 3% and Q26 at 12%. We log thirty host predictions, attributed and without odds, and note three related questions. Q01–Q24 remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 2,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Who supplies robots with physical experience?",
+      "reason": "No question covers robots learning from the physical world. We did not open one on paid data-collection work, because JD.com's announced plan could settle it. We track it as a signal. A machine-checked proof about a constructed task does not meet Q01 without expert endorsement. All 26 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
       "forecast_changes": 0
     }
   ],
