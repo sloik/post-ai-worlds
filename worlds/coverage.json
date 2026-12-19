@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "adbd34ccf935a97de6678d3819a4fe563782260d8acbb5b912949ce707451dec",
+      "sha256": "d40713d4d5f3dc94a3fff28073468e5b444f31ed00802ca96ab38fcfd5e036d8",
       "headings": [
         {
           "level": 1,
@@ -100,18 +100,23 @@
         },
         {
           "level": 2,
-          "text": "Candidate instruments",
+          "text": "Who gets paid to teach robots?",
           "line": 13
         },
         {
           "level": 2,
+          "text": "Candidate instruments",
+          "line": 17
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 55
+          "line": 59
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 59
+          "line": 63
         }
       ],
       "assurance": "editorial_inventory_only"
