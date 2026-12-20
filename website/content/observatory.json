@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-19",
-  "summary": "Robots that learn from the physical world need people to supply the experience. In China an estimated million part-time workers already film tasks for robot training, and reported pay is falling. We track this as a signal. All 26 forecasts are unchanged.",
+  "reviewed_on": "2026-12-20",
+  "summary": "Can AI-ranked biology survive someone else's lab? DeepMind's AlphaFold Kinome moves the right kinase from 33rd to 12th in a median benchmark ranking, but only co-authors have tested it, in yeast. We give an independent human-cell confirmation of five new links by 2028 a 20% chance.",
   "events": [
     {
       "id": "chatgpt",
@@ -951,6 +951,27 @@
       "source_title": "Anthropic, Claude Conjectures",
       "affects": [
         "independent-research"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "alphafold-kinome",
+      "date": "2026-12-10",
+      "assessed_on": "2026-12-20",
+      "title": "AlphaFold Kinome ranks the kinase behind each cell switch",
+      "lane": "Scientific work",
+      "direction": "Faster hypotheses, with the wet lab still deciding",
+      "evidence": "Producer benchmark and co-author yeast experiment; preprint not yet peer reviewed",
+      "lineage": "Google DeepMind with the Francis Crick Institute",
+      "claim": "On 617 held-out human sites, the correct kinase moved from a median rank of 33 (peptide screens) to 12 of 372. In fission yeast, an unbiased Ark1 inhibition found 16 dependent sites, 11 of them new, and the model had ranked Ark1 first for 8.",
+      "interpretation": "Prediction shortens the list of experiments. Whether its new links hold up in human cells, tested by people with no stake in the model, is the open question.",
+      "limit": "Serine/threonine kinases only. No human-cell validation. The confirming laboratory's head is a co-author, and the one agent analysis rediscovered a known mechanism.",
+      "comparison": "Q01 stays at 74%. Q27 opens at 20% for independent human-cell confirmation of five new nominated links by the end of 2028.",
+      "source": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1",
+      "source_title": "Basu et al., bioRxiv preprint",
+      "affects": [
+        "independent-research",
+        "alphafold-kinome-human-validation"
       ],
       "motion": "mixed"
     }
@@ -2905,6 +2926,72 @@
           "reason": "Initial estimate under prospective criteria."
         }
       ]
+    },
+    {
+      "id": "alphafold-kinome-human-validation",
+      "title": "Will an independent lab confirm five new AlphaFold Kinome predictions in human cells?",
+      "deadline": "2028-12-31",
+      "lane": "Scientific work",
+      "status": "Open forecast",
+      "criteria": "A peer-reviewed article or public preprint with no author affiliated with Google DeepMind, Isomorphic Labs, another Alphabet company or the Francis Crick Institute reports, in one paper, at least five distinct kinase–site links (a named kinase and a named serine or threonine site). For each link the paper states that AlphaFold Kinome predictions nominated or prioritised it; PhosphoSitePlus did not annotate the pair as of 10 December 2026; and perturbing the kinase in human cells or tissue (inhibitor, knockdown, knockout, analogue-sensitive allele, or active versus dead kinase) changes phosphorylation at the site. In-vitro assays with only recombinant proteins do not count. The paper must be first released in the window.",
+      "resolver": "The Observatory maintainer, using the paper and a PhosphoSitePlus spot check. Resolve NO if no qualifying record is found after a documented search through 31 March 2029.",
+      "up": "An unaffiliated preprint validates at least two AlphaFold Kinome–nominated links in human cells, or a kinase laboratory announces a systematic validation project.",
+      "down": "An independent benchmark finds AlphaFold Kinome's human rankings do not beat peptide-screen matrices, or a year passes without independent experimental use.",
+      "reference_class": "Free kinase–substrate prediction resources such as the 2023 Kinase Library atlas: widely cited, with most validating papers confirming one to three links. No independent experimental use of AlphaFold Kinome was found ten days after release.",
+      "prior": null,
+      "prior_basis": "Cheap experiments and free access make some independent validation likely. Five new, explicitly nominated, perturbation-confirmed links in one paper is a much rarer output.",
+      "why_right": [
+        "Predictions sit on AlphaFold Database pages biologists already use, and inhibitor phosphoproteomics in human cell lines takes weeks.",
+        "One kinase inhibition study prioritised by AlphaFold Kinome could yield five links, as the yeast Ark1 experiment did."
+      ],
+      "why_wrong": [
+        "Most papers validate one to three links and credit tools loosely, failing the per-link nomination clause.",
+        "Similar paralogous kinases make single-kinase perturbation ambiguous, and many candidate pairs are already annotated."
+      ],
+      "up_trigger": {
+        "description": "An unaffiliated preprint validates at least two AlphaFold Kinome–nominated links in human cells, or a kinase laboratory announces a systematic validation project.",
+        "lr": 1.5
+      },
+      "down_trigger": {
+        "description": "An independent benchmark finds AlphaFold Kinome's human rankings do not beat peptide-screen matrices, or a year passes without independent experimental use.",
+        "lr": 0.67
+      },
+      "sources": [
+        {
+          "title": "Google DeepMind, AlphaFold Kinome announcement",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "title": "Basu et al., Structure-based prediction of kinase signalling across evolution (bioRxiv)",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1"
+        }
+      ],
+      "views": [
+        0.27,
+        0.14,
+        0.18
+      ],
+      "prob": 0.2,
+      "forecast_id": 27,
+      "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "issued_on": "2026-12-20",
+      "window_start": "2026-12-21",
+      "criteria_version": "1.0",
+      "forecaster": "Argo / AI research synthesis",
+      "prior_role": "No separate pooled prior. Direct subjective estimates.",
+      "method": "Equal arithmetic weight for three separately elicited AI estimates (27%, 14%, 18%), rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+      "confidence_note": "The three agents share a model family and one fact sheet. The joint five-link and per-link nomination clauses dominate the estimate.",
+      "probability_history": [
+        {
+          "date": "2026-12-20",
+          "prob": 0.2,
+          "reason": "Initial estimate under prospective criteria."
+        }
+      ],
+      "origin": {
+        "text": "Prompted by AI Copium’s video on Google DeepMind’s AlphaFold Kinome release. Our criteria and odds.",
+        "url": "https://www.youtube.com/watch?v=7pe-6q9Mv0Q"
+      }
     }
   ],
   "reviews": [
@@ -3087,6 +3174,13 @@
       "title": "Who supplies robots with physical experience?",
       "reason": "No question covers robots learning from the physical world. We did not open one on paid data-collection work, because JD.com's announced plan could settle it. We track it as a signal. A machine-checked proof about a constructed task does not meet Q01 without expert endorsement. All 26 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Does a shorter shortlist mean discovery?",
+      "reason": "AlphaFold Kinome ranks the likely kinase for each switch site, and in a co-author's yeast experiment it had ranked Ark1 first for half of the 16 affected sites, 11 of them new. Q01 needs unaffiliated confirmation and an AI-originated idea, so it stays at 74%. Q27 opens at 20% for an independent human-cell confirmation of five new nominated links by the end of 2028. Q01–Q26 remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 1,
       "forecast_changes": 0
     }
   ],

@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "d40713d4d5f3dc94a3fff28073468e5b444f31ed00802ca96ab38fcfd5e036d8",
+      "sha256": "1a9a2973d330823329b8906936a41c2f5c282a32cd7e07ba333ece8df7bfe560",
       "headings": [
         {
           "level": 1,
@@ -101,22 +101,22 @@
         {
           "level": 2,
           "text": "Who gets paid to teach robots?",
-          "line": 13
+          "line": 15
         },
         {
           "level": 2,
           "text": "Candidate instruments",
-          "line": 17
+          "line": 19
         },
         {
           "level": 2,
           "text": "Preserve three dates",
-          "line": 59
+          "line": 61
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 63
+          "line": 65
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -1158,7 +1158,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "e4c45ec6c06f84a817e0ff524336f356e92e3bed3e2ead1e11363e998e579f0c",
+      "sha256": "00d0a820d758152e05f6a2c669882e13d5e5c5dfc0d4bcf813f99f711730013b",
       "headings": [
         {
           "level": 1,
@@ -1178,17 +1178,17 @@
         {
           "level": 2,
           "text": "Record the narrow observation",
-          "line": 15
+          "line": 17
         },
         {
           "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 25
+          "line": 27
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 31
+          "line": 33
         }
       ],
       "assurance": "editorial_inventory_only"

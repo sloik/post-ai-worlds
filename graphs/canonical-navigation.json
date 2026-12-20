@@ -197,18 +197,25 @@
       "sha256": "a400a665aeca9150b7679922640e9c0d77615af456a508e2cf434d3fa7d0e461"
     },
     {
+      "id": "evidence/2026-12-20-alphafold-kinome.md",
+      "label": "A shorter shortlist, the same wet lab",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-20-alphafold-kinome.md",
+      "kind": "document",
+      "sha256": "6d28c5b285b56b268758bc68ed5b504c64dae0be08f5c0f9f2d5f2af2a64fdc0"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "267ba6fb425d645847608be4623cdf53ef2417490af86858e729b3b8e7543282"
+      "sha256": "4f6f16f564f21c20d17bb937f79d4db0654b44a04d33c879219eb3ad6d5d0e9d"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "2fe0b170a1e8fc4c6c45c55a973eb73a9abc8961845581cc1f67be78db632b55"
+      "sha256": "66f6360d464b96d4946cdaa989f4e17f94f42f1291b446ec947ffb9d74ed2127"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -286,6 +293,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "kind": "document",
       "sha256": "08d61ad069e5ff7c486580d23f976a41fc691156cdabe51c45f8062bfa43e82d"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "label": "Independent human-cell confirmation of AlphaFold Kinome predictions",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "kind": "document",
+      "sha256": "6151ab1e62778f33dcfcc80a1a2474ea2f514e725dbbacb1f417dd5802f1e490"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -404,7 +418,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "e4c45ec6c06f84a817e0ff524336f356e92e3bed3e2ead1e11363e998e579f0c"
+      "sha256": "00d0a820d758152e05f6a2c669882e13d5e5c5dfc0d4bcf813f99f711730013b"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -474,7 +488,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "d40713d4d5f3dc94a3fff28073468e5b444f31ed00802ca96ab38fcfd5e036d8"
+      "sha256": "1a9a2973d330823329b8906936a41c2f5c282a32cd7e07ba333ece8df7bfe560"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1455,6 +1469,16 @@
       ]
     },
     {
+      "source": "evidence/2026-12-20-alphafold-kinome.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-20-alphafold-kinome.md",
+      "source_lines": [
+        38
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1605,6 +1629,18 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        66
+      ],
+      "anchors": [
+        "registered-and-proposed-forecasts"
+      ]
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1694,12 +1730,22 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        66
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        70
+        74
       ],
       "anchors": []
     },
@@ -1709,7 +1755,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        57
+        61
       ],
       "anchors": []
     },
@@ -1719,7 +1765,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        51
+        55
       ],
       "anchors": []
     },
@@ -1729,7 +1775,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        49
+        53
       ],
       "anchors": []
     },
@@ -1739,7 +1785,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        21
       ],
       "anchors": []
     },
@@ -1749,7 +1795,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        23
       ],
       "anchors": []
     },
@@ -1759,7 +1805,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        25
       ],
       "anchors": []
     },
@@ -1769,7 +1815,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        53
+        57
       ],
       "anchors": []
     },
@@ -1779,7 +1825,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        29
       ],
       "anchors": []
     },
@@ -1789,7 +1835,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        27
       ],
       "anchors": []
     },
@@ -1799,7 +1845,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        31
       ],
       "anchors": []
     },
@@ -1809,7 +1855,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        35
       ],
       "anchors": []
     },
@@ -1819,7 +1865,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        37
       ],
       "anchors": []
     },
@@ -1829,7 +1875,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        39
       ],
       "anchors": []
     },
@@ -1839,7 +1885,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        19
       ],
       "anchors": []
     },
@@ -1849,7 +1895,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        15
       ],
       "anchors": []
     },
@@ -1859,13 +1905,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        13
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/2026-12-19-jepa-world-models.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        11
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -1879,7 +1935,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -1889,7 +1945,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        33
       ],
       "anchors": []
     },
@@ -1899,7 +1955,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        41
       ],
       "anchors": []
     },
@@ -1909,7 +1965,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        43
       ],
       "anchors": []
     },
@@ -1919,13 +1975,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        17
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        13
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -1939,7 +2005,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -1949,7 +2015,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        70
+        74
       ],
       "anchors": []
     },
@@ -1959,7 +2025,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        70
+        74
       ],
       "anchors": []
     },
@@ -2173,6 +2239,16 @@
       "source_file": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "source_lines": [
         10
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "source_lines": [
+        9
       ],
       "anchors": []
     },
@@ -2630,7 +2706,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -2640,7 +2716,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": [
         "forecast-review"
@@ -2652,7 +2728,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": [
         "omnicorp-and-post-ai"
@@ -2670,6 +2746,16 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        15
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
@@ -2680,11 +2766,21 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        15
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -3100,7 +3196,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -3110,7 +3206,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": []
     },
@@ -3120,7 +3216,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        53
+        55
       ],
       "anchors": []
     },
@@ -3130,7 +3226,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        55
+        57
       ],
       "anchors": []
     },
@@ -3140,7 +3236,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -3150,7 +3246,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -3160,7 +3256,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        57
+        59
       ],
       "anchors": []
     },
@@ -3170,7 +3266,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        71
+        73
       ],
       "anchors": []
     },
@@ -3200,7 +3296,17 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        15
+        17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        13
       ],
       "anchors": []
     },
