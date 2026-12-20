@@ -610,7 +610,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/22-GROWN-ACROSS-SUBSTRATES.md": {
-      "sha256": "f1dd783792d51e7624cfe0ab0223b61351a99988b57c8303544e1d708a30822b",
+      "sha256": "081ad4d6e9d86e0dc69d48ff57066bc9d382a618505c6053cdad60f7b7c12561",
       "headings": [
         {
           "level": 1,
@@ -660,6 +660,42 @@
       ],
       "assurance": "editorial_inventory_only"
     },
+    "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md": {
+      "sha256": "b0f9dce744812a38897b7f348088f413b7c50c3d4f2a2695e24de8863c6d9463",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Can gravity hold a distributed mind together?",
+          "line": 1
+        },
+        {
+          "level": 2,
+          "text": "What gravity changes, and what it does not",
+          "line": 5
+        },
+        {
+          "level": 2,
+          "text": "Matched depth is the real version of the idea",
+          "line": 20
+        },
+        {
+          "level": 2,
+          "text": "An infinite universe does not supply infinite sites",
+          "line": 36
+        },
+        {
+          "level": 2,
+          "text": "Conscious agents and the light-speed limit",
+          "line": 40
+        },
+        {
+          "level": 2,
+          "text": "Why ask it now",
+          "line": 46
+        }
+      ],
+      "assurance": "editorial_inventory_only"
+    },
     "post-ai/GLOSSARY.md": {
       "sha256": "a67132e2f1e4c4af9f67b409363377fe7b31799cfe75b66538cee0d544f60b67",
       "headings": [
@@ -672,7 +708,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/README.md": {
-      "sha256": "5442b35fa249af14d852ee31b12759019eb0f55dc68957766754ef4503e8362c",
+      "sha256": "476e0f5d9873d7adf023c42beb7525bd1ad24d428c443fb70d8b939539faf101",
       "headings": [
         {
           "level": 1,
@@ -687,7 +723,7 @@
         {
           "level": 2,
           "text": "Namespaces and assurance",
-          "line": 39
+          "line": 40
         }
       ],
       "assurance": "editorial_inventory_only"
