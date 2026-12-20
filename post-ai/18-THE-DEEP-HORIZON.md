@@ -18,6 +18,6 @@ Distributed settlements or machines could widen practical exit while making enfo
 
 ## What present research can usefully do
 
-Study recoverability, reliable local autonomy, resource accounting and institutional revision now. Those questions remain relevant if extreme scenarios never occur. A far-future hypothesis earns its place when it exposes a current design choice or a neglected assumption, rather than only enlarging the imagined machinery.
+Study recoverability, reliable local autonomy, resource accounting and institutional revision now. Those questions remain relevant if extreme scenarios never occur. A far-future hypothesis earns its place when it exposes a current design choice or a neglected assumption, rather than only enlarging the imagined machinery. The [substrate thought experiment](22-GROWN-ACROSS-SUBSTRATES.md) is one example: a far-off scenario that exposes the present assumption that one body hosts one mind.
 
 OMNI abundance and adaptive-collective universes are conceptual comparisons, not extrapolated probabilities. This chapter makes no century-scale forecast, investment thesis or executable-assurance claim. [PROP-601/602](../worlds/proposed-branch-contracts.md) specify separate resource-closure and delayed-authority contract families with observation and dependency requirements; no new registered OMNI world or formal assurance is asserted.
