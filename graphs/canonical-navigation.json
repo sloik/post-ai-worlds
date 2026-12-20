@@ -295,6 +295,13 @@
       "sha256": "08d61ad069e5ff7c486580d23f976a41fc691156cdabe51c45f8062bfa43e82d"
     },
     {
+      "id": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "label": "Independent human-cell confirmation of AlphaFold Kinome predictions",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "kind": "document",
+      "sha256": "6151ab1e62778f33dcfcc80a1a2474ea2f514e725dbbacb1f417dd5802f1e490"
+    },
+    {
       "id": "evidence/social-measurement-protocol.md",
       "label": "Proposed measurement protocol: companions and civic dependence",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/social-measurement-protocol.md",
@@ -1462,6 +1469,16 @@
       ]
     },
     {
+      "source": "evidence/2026-12-20-alphafold-kinome.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-20-alphafold-kinome.md",
+      "source_lines": [
+        38
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1709,6 +1726,16 @@
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
         60
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        66
       ],
       "anchors": []
     },
@@ -1964,6 +1991,16 @@
     },
     {
       "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
       "target": "evidence/social-measurement-protocol.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
@@ -2202,6 +2239,16 @@
       "source_file": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "source_lines": [
         10
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "source_lines": [
+        9
       ],
       "anchors": []
     },
@@ -2714,6 +2761,16 @@
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
         9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        15
       ],
       "anchors": []
     },
