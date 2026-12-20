@@ -444,7 +444,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md": {
-      "sha256": "7b91c1e1290da6db0f62a144dc2093e8ea06774873fd4332fd19e98d4488aa8f",
+      "sha256": "4f9bef19aa38d8b71bd21feb32a353b92cb713d83f6dec57d31a5e25353a020b",
       "headings": [
         {
           "level": 1,
@@ -506,7 +506,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/18-THE-DEEP-HORIZON.md": {
-      "sha256": "9e4e5bb187c389c4dfadda1b908ab84273e458d41ba2bf2703a84f1cc6b06100",
+      "sha256": "c0668cf7dfa0b05eed8c1d625a4672610ebe504918fc44d09609fd89d0172c82",
       "headings": [
         {
           "level": 1,
@@ -609,6 +609,93 @@
       ],
       "assurance": "editorial_inventory_only"
     },
+    "post-ai/22-GROWN-ACROSS-SUBSTRATES.md": {
+      "sha256": "081ad4d6e9d86e0dc69d48ff57066bc9d382a618505c6053cdad60f7b7c12561",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Grown across substrates: whose consciousness, and where?",
+          "line": 1
+        },
+        {
+          "level": 2,
+          "text": "The thought experiment",
+          "line": 5
+        },
+        {
+          "level": 2,
+          "text": "First connection and later arrivals",
+          "line": 18
+        },
+        {
+          "level": 2,
+          "text": "Disconnection: the split-brain analogue",
+          "line": 22
+        },
+        {
+          "level": 2,
+          "text": "Memory, many bodies and the speed of light",
+          "line": 26
+        },
+        {
+          "level": 2,
+          "text": "When the parts meet again",
+          "line": 32
+        },
+        {
+          "level": 2,
+          "text": "Neighbouring ideas",
+          "line": 36
+        },
+        {
+          "level": 2,
+          "text": "Three frameworks, different answers",
+          "line": 47
+        },
+        {
+          "level": 2,
+          "text": "Why ask it now",
+          "line": 57
+        }
+      ],
+      "assurance": "editorial_inventory_only"
+    },
+    "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md": {
+      "sha256": "b0f9dce744812a38897b7f348088f413b7c50c3d4f2a2695e24de8863c6d9463",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Can gravity hold a distributed mind together?",
+          "line": 1
+        },
+        {
+          "level": 2,
+          "text": "What gravity changes, and what it does not",
+          "line": 5
+        },
+        {
+          "level": 2,
+          "text": "Matched depth is the real version of the idea",
+          "line": 20
+        },
+        {
+          "level": 2,
+          "text": "An infinite universe does not supply infinite sites",
+          "line": 36
+        },
+        {
+          "level": 2,
+          "text": "Conscious agents and the light-speed limit",
+          "line": 40
+        },
+        {
+          "level": 2,
+          "text": "Why ask it now",
+          "line": 46
+        }
+      ],
+      "assurance": "editorial_inventory_only"
+    },
     "post-ai/GLOSSARY.md": {
       "sha256": "a67132e2f1e4c4af9f67b409363377fe7b31799cfe75b66538cee0d544f60b67",
       "headings": [
@@ -621,7 +708,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/README.md": {
-      "sha256": "c462cc158298c192218b3dc969c6079dfd6762c1c5689ab276baecb69f6fa8cc",
+      "sha256": "476e0f5d9873d7adf023c42beb7525bd1ad24d428c443fb70d8b939539faf101",
       "headings": [
         {
           "level": 1,
@@ -636,7 +723,7 @@
         {
           "level": 2,
           "text": "Namespaces and assurance",
-          "line": 38
+          "line": 40
         }
       ],
       "assurance": "editorial_inventory_only"

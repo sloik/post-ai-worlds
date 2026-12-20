@@ -18,6 +18,6 @@ Human oversight has analogous limits. Assigning a person a signature without inf
 
 Future institutions could recognise new kinds of actors or protect possible nonhuman interests. Those are open legal, scientific and normative questions. Continuity and capability may matter to their design, but neither settles subjective experience or automatically creates a mandate to govern.
 
-For current deployments, identify the actual operator, obligations and remedies rather than treating an assistant's apparent personality as a responsible institution. For research, define the specific property being investigated and resist using a broad word such as “personhood” to hide unresolved details.
+For current deployments, identify the actual operator, obligations and remedies rather than treating an assistant's apparent personality as a responsible institution. For research, define the specific property being investigated and resist using a broad word such as “personhood” to hide unresolved details. The [substrate thought experiment](22-GROWN-ACROSS-SUBSTRATES.md) shows how quickly identity over time stops being tied to one body.
 
 OMNI scenarios are conceptual contexts for those questions. This chapter assigns no consciousness probability, asserts no new legal status and claims no executable assurance.

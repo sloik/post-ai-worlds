@@ -565,7 +565,7 @@
       "label": "Can AI be held accountable?",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
       "kind": "document",
-      "sha256": "7b91c1e1290da6db0f62a144dc2093e8ea06774873fd4332fd19e98d4488aa8f"
+      "sha256": "4f9bef19aa38d8b71bd21feb32a353b92cb713d83f6dec57d31a5e25353a020b"
     },
     {
       "id": "post-ai/17-PHYSICAL-AI.md",
@@ -579,7 +579,7 @@
       "label": "The deep horizon: physics, institutions and long-lived consequences",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/18-THE-DEEP-HORIZON.md",
       "kind": "document",
-      "sha256": "9e4e5bb187c389c4dfadda1b908ab84273e458d41ba2bf2703a84f1cc6b06100"
+      "sha256": "c0668cf7dfa0b05eed8c1d625a4672610ebe504918fc44d09609fd89d0172c82"
     },
     {
       "id": "post-ai/19-THE-SMALL-COUNTRY.md",
@@ -603,6 +603,20 @@
       "sha256": "b1f1e612999f25d3b7eb4977c30787a082c7701ba7c2ca047906037e19fb2a29"
     },
     {
+      "id": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "label": "Grown across substrates: whose consciousness, and where?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "kind": "document",
+      "sha256": "081ad4d6e9d86e0dc69d48ff57066bc9d382a618505c6053cdad60f7b7c12561"
+    },
+    {
+      "id": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "label": "Can gravity hold a distributed mind together?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "kind": "document",
+      "sha256": "b0f9dce744812a38897b7f348088f413b7c50c3d4f2a2695e24de8863c6d9463"
+    },
+    {
       "id": "post-ai/GLOSSARY.md",
       "label": "Glossary",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/GLOSSARY.md",
@@ -614,7 +628,7 @@
       "label": "The societal vision",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/README.md",
       "kind": "document",
-      "sha256": "c462cc158298c192218b3dc969c6079dfd6762c1c5689ab276baecb69f6fa8cc"
+      "sha256": "476e0f5d9873d7adf023c42beb7525bd1ad24d428c443fb70d8b939539faf101"
     },
     {
       "id": "website/README.md",
@@ -3231,12 +3245,32 @@
       "anchors": []
     },
     {
+      "source": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "source_lines": [
+        21
+      ],
+      "anchors": []
+    },
+    {
       "source": "post-ai/17-PHYSICAL-AI.md",
       "target": "evidence/2026-11-27-prometheus-physical-ai.md",
       "relation": "markdown_link",
       "source_file": "post-ai/17-PHYSICAL-AI.md",
       "source_lines": [
         19
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/18-THE-DEEP-HORIZON.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/18-THE-DEEP-HORIZON.md",
+      "source_lines": [
+        21
       ],
       "anchors": []
     },
@@ -3251,13 +3285,73 @@
       "anchors": []
     },
     {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/07-VIEW-FROM-INSIDE.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        61
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        61
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        30
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "target": "post-ai/18-THE-DEEP-HORIZON.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "source_lines": [
+        48
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "target": "post-ai/21-THE-SWARM-INCIDENT.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "source_lines": [
+        48
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "source_lines": [
+        3
+      ],
+      "anchors": []
+    },
+    {
       "source": "post-ai/README.md",
       "target": "README.md",
       "relation": "markdown_link",
       "source_file": "post-ai/README.md",
       "source_lines": [
         3,
-        42
+        44
       ],
       "anchors": []
     },
@@ -3503,11 +3597,33 @@
     },
     {
       "source": "post-ai/README.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/README.md",
+      "source_lines": [
+        11,
+        37
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/README.md",
+      "target": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/README.md",
+      "source_lines": [
+        11,
+        38
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/README.md",
       "target": "post-ai/GLOSSARY.md",
       "relation": "markdown_link",
       "source_file": "post-ai/README.md",
       "source_lines": [
-        42
+        44
       ],
       "anchors": []
     },
