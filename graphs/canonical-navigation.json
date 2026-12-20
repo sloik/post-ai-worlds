@@ -197,11 +197,18 @@
       "sha256": "a400a665aeca9150b7679922640e9c0d77615af456a508e2cf434d3fa7d0e461"
     },
     {
+      "id": "evidence/2026-12-20-alphafold-kinome.md",
+      "label": "A shorter shortlist, the same wet lab",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-20-alphafold-kinome.md",
+      "kind": "document",
+      "sha256": "03e5cb7b3ec2c9e2bcd3dff9d03519ffde9d85b2791f84e983594d45d6fb84b8"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "b484b6e710911f93890819c772585d06756803db0d853a8f560f1e1553855c99"
+      "sha256": "67e9d02b98ee02bcb2578a9a2c02ba4286952f6034aff09110bf94b946d139d6"
     },
     {
       "id": "evidence/README.md",
@@ -404,7 +411,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "c1f71e761beff473ef58d8c4b3a9b5fb28bbc6d2db74bc7510e7c6df8bcb591d"
+      "sha256": "914b887ba2273a24b1705a7b7dce12e7c31168f37baf48a944169661bf706850"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -474,7 +481,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "992eae2336afc34f94aca9ce4cc2f7a335baae515b3d82a9dfccc66d9effdd1f"
+      "sha256": "1a9a2973d330823329b8906936a41c2f5c282a32cd7e07ba333ece8df7bfe560"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1455,6 +1462,16 @@
       ]
     },
     {
+      "source": "evidence/2026-12-20-alphafold-kinome.md",
+      "target": "docs/forecasting-guide.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-20-alphafold-kinome.md",
+      "source_lines": [
+        38
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1602,6 +1619,18 @@
         62
       ],
       "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        66
+      ],
+      "anchors": [
+        "proposed-forecasts-not-registered"
+      ]
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
@@ -1870,6 +1899,16 @@
       "source_file": "evidence/README.md",
       "source_lines": [
         9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        7
       ],
       "anchors": []
     },
@@ -2670,6 +2709,16 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        15
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
@@ -3201,6 +3250,16 @@
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
         17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-20-alphafold-kinome.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        13
       ],
       "anchors": []
     },

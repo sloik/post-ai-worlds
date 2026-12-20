@@ -10,7 +10,7 @@ The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md
 
 [Claude Conjectures](../evidence/2026-12-18-claude-conjectures.md) makes two futures easier to distinguish. If AI accelerates discovery, more independently accepted results should emerge per year. If it mainly expands the queue, the number awaiting review and their age can rise while accepted output stays flat. Follow fixed cohorts at the same age and report both the absolute number accepted and the share. A falling success rate can coexist with more discoveries.
 
-[AlphaFold Kinome](../evidence/2026-12-20-alphafold-kinome.md) shows the other half of this question. Prediction cut the median shortlist a biologist must test from 33 kinases to 12, and a trust score flags predictions to ignore. The wet lab is still the checker. A useful signal is the number of AI-nominated links confirmed by groups with no stake in the model, compared with the number of predictions released. Counting releases or downloads measures supply, not discovery.
+[AlphaFold Kinome](../evidence/2026-12-20-alphafold-kinome.md) shows the other half of this question. On a held-out benchmark, prediction cut the median rank of the correct kinase from 33 to 12, and a trust score flags predictions to ignore. The wet lab is still the checker. A useful signal is the number of AI-nominated links confirmed by groups with no stake in the model, compared with the number of predictions released. Counting releases or downloads measures supply, not discovery.
 
 ## Who gets paid to teach robots?
 
