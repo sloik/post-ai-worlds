@@ -1810,5 +1810,62 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md"
+  },
+  {
+    "id": "alphafold-kinome-human-validation",
+    "title": "Will an independent lab confirm five new AlphaFold Kinome predictions in human cells?",
+    "criteria_version": "1.0",
+    "criteria": "A peer-reviewed article or public preprint with no author affiliated with Google DeepMind, Isomorphic Labs, another Alphabet company or the Francis Crick Institute reports, in one paper, at least five distinct kinase–site links (a named kinase and a named serine or threonine site). For each link the paper states that AlphaFold Kinome predictions nominated or prioritised it; PhosphoSitePlus did not annotate the pair as of 10 December 2026; and perturbing the kinase in human cells or tissue (inhibitor, knockdown, knockout, analogue-sensitive allele, or active versus dead kinase) changes phosphorylation at the site. In-vitro assays with only recombinant proteins do not count. The paper must be first released in the window.",
+    "window_start": "2026-12-21",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-20",
+    "prob": 0.2,
+    "status": "Open forecast",
+    "forecast_id": 27,
+    "forecaster": "Argo / AI research synthesis",
+    "prior": null,
+    "prior_basis": "Cheap experiments and free access make some independent validation likely. Five new, explicitly nominated, perturbation-confirmed links in one paper is a much rarer output.",
+    "prior_role": "No separate pooled prior. Direct subjective estimates.",
+    "method": "Equal arithmetic weight for three separately elicited AI estimates (27%, 14%, 18%), rounded to the nearest percentage point. No adjustment for agreement. Review 5 February 2027.",
+    "views": [
+      0.27,
+      0.14,
+      0.18
+    ],
+    "why_right": [
+      "Predictions sit on AlphaFold Database pages biologists already use, and inhibitor phosphoproteomics in human cell lines takes weeks.",
+      "One kinase inhibition study prioritised by AlphaFold Kinome could yield five links, as the yeast Ark1 experiment did."
+    ],
+    "why_wrong": [
+      "Most papers validate one to three links and credit tools loosely, failing the per-link nomination clause.",
+      "Similar paralogous kinases make single-kinase perturbation ambiguous, and many candidate pairs are already annotated."
+    ],
+    "up_trigger": {
+      "description": "An unaffiliated preprint validates at least two AlphaFold Kinome–nominated links in human cells, or a kinase laboratory announces a systematic validation project.",
+      "lr": 1.5
+    },
+    "down_trigger": {
+      "description": "An independent benchmark finds AlphaFold Kinome's human rankings do not beat peptide-screen matrices, or a year passes without independent experimental use.",
+      "lr": 0.67
+    },
+    "resolver": "The Observatory maintainer, using the paper and a PhosphoSitePlus spot check. Resolve NO if no qualifying record is found after a documented search through 31 March 2029.",
+    "sources": [
+      {
+        "title": "Google DeepMind, AlphaFold Kinome announcement",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      {
+        "title": "Basu et al., Structure-based prediction of kinase signalling across evolution (bioRxiv)",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-20",
+        "prob": 0.2,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md"
   }
 ]

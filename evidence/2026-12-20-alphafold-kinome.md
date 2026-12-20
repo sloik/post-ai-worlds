@@ -1,6 +1,6 @@
 # A shorter shortlist, the same wet lab
 
-Reviewed 20 December 2026 · No forecast changes. Q01 remains open at **74%** through 31 December 2028. Three forecasts are proposed and not registered.
+Reviewed 20 December 2026 · Q01 remains open at **74%** through 31 December 2028. **Q27 opens at 20%**: an independent human-cell confirmation of five new AlphaFold Kinome links by the end of 2028. Two further forecasts are proposed and not registered.
 
 AI Copium's [video on AlphaFold Kinome](https://www.youtube.com/watch?v=7pe-6q9Mv0Q), published 20 December 2026, presents Google DeepMind's 10 December release as a step towards a "virtual cell": a simulation precise enough to test treatments on a digital copy of a patient's cells. We checked the video against the [DeepMind announcement](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) and the accompanying preprint, [*Structure-based prediction of kinase signalling across evolution*](https://www.biorxiv.org/content/10.64898/2026.12.10.772706v1) (Basu, Zielinski, Assael, Curran et al.).
 
@@ -31,15 +31,16 @@ The agent example points in the same direction. An agent can search a released a
 
 **Q01 (74%)** requires a result whose decisive idea came from AI, reproduced blind or formally verified, with endorsement from two unaffiliated experts, and a second qualifying result in another domain from a separate originator. The Ark1 experiment found new biology, and the model had ranked Ark1 highly for most of the affected sites. Wet-lab confirmation came from co-authors, though. The model ranks known candidates and does not propose a research direction. The result falls short of the registered criteria. It strengthens the case that biology could supply the second domain once an unaffiliated group confirms predictions. No change.
 
-**Q02 (74%)** concerns physical components, and Q03 concerns model checkpoints; neither is affected. The other questions concern deployments, policies, compute or labour. All 26 forecasts remain unchanged.
+**Q02 (74%)** concerns physical components, and Q03 concerns model checkpoints; neither is affected. The other questions concern deployments, policies, compute or labour. All 26 existing forecasts keep their probabilities.
 
-## Proposed forecasts (not registered)
+## Registered and proposed forecasts
 
-These are subjective estimates by one forecaster, with no separate elicitation. They are recorded for the 5 February 2027 review, which decides whether to register any of them under the [forecasting guide](../docs/forecasting-guide.md).
+**Q27 (20%), registered.** By 31 December 2028, does an unaffiliated group confirm in human cells, in one paper, at least five new kinase–site links that AlphaFold Kinome nominated? Full criteria, opposing cases and the three component views are in the [forecast record](forecasts/2026-12-20-alphafold-kinome-human-validation.md). An earlier draft of this review proposed 45%. That was one forecaster's figure before the per-link criteria were written, and the registered estimate replaces it.
 
-1. **Independent human-cell confirmation (45%).** By 31 December 2028, a peer-reviewed paper or preprint by a group with no Google DeepMind, Isomorphic Labs or Francis Crick Institute author reports experimental confirmation in human cells or tissue of at least five kinase–substrate links. Each link must have been absent from curated databases on 10 December 2026, and the paper must say that AlphaFold Kinome nominated it. *For:* the atlas is free, the AlphaFold Database has a large user base, and phosphoproteomics labs can test a shortlist cheaply. *Against:* publication lags of one to two years, the weaker human ranking, and the requirement to credit the tool by name.
-2. **Code and weights released (55%).** By 31 December 2027, Google DeepMind releases the AlphaFold Kinome inference code and model weights, even under access-controlled non-commercial terms. *For:* the preprint makes that promise. From memory, not re-verified, AlphaFold 3 code followed about six months after its paper. *Against:* from memory, not re-verified, AlphaFold 3 weights stayed behind an access request and the release was criticized as late. Peer review of this preprint might not finish in 2027.
-3. **A virtual-cell model that beats simple baselines (needs a baseline search first).** By a fixed date, a model predicting how human cells respond to unseen genetic or drug perturbations beats a mean or linear baseline on a public benchmark run by an independent organisation. From memory, not re-verified: published comparisons through 2025 found that such baselines often matched deep models. Before this question can receive a probability, we need to confirm that a recurring benchmark with a stable resolver exists.
+The next two remain proposals for the 5 February 2027 review. Neither is registered.
+
+- **Code and weights released (55%).** By 31 December 2027, Google DeepMind releases the AlphaFold Kinome inference code and model weights, even under access-controlled non-commercial terms. *For:* the preprint makes that promise. From memory, not re-verified, AlphaFold 3 code followed about six months after its paper. *Against:* from memory, not re-verified, AlphaFold 3 weights stayed behind an access request and the release was criticized as late. Peer review of this preprint might not finish in 2027.
+- **A virtual-cell model that beats simple baselines (needs a baseline search first).** By a fixed date, a model predicting how human cells respond to unseen genetic or drug perturbations beats a mean or linear baseline on a public benchmark run by an independent organisation. From memory, not re-verified: published comparisons through 2025 found that such baselines often matched deep models. Before this question can receive a probability, we need to confirm that a recurring benchmark with a stable resolver exists.
 
 These questions test a narrower claim than the video's vision of virtual patients. Whether AI-ranked hypotheses survive independent experiments is the first step, and it can be scored within two years.
 
