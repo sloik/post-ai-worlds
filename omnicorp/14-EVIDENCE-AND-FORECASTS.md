@@ -12,6 +12,8 @@ This public edition does not reconstruct or re-register earlier forecast records
 
 The [Claude Conjectures review](../evidence/2026-12-18-claude-conjectures.md) suggests a test for a small team. Hold reviewer hours fixed and compare two batches of similar work with different numbers of agents. Record accepted outputs per reviewer hour, total cost per accepted output, later reversals and the age of unfinished reviews. Count outside review time too. If leads double while accepted work stays flat and the queue ages, spend the next hour on checking or prioritisation before adding agents. The laboratory report gives us no estimate of the gain for a solo operator.
 
+[AlphaFold Kinome](../evidence/2026-12-20-alphafold-kinome.md) is a useful model for an Omnicorp tool. A specialist model ships as a skill that general agents call, and each answer comes with a trust tier that says when to abstain. Two limits matter for a commercial organisation. The predictions are licensed for non-commercial research only, and the one published agent analysis rediscovered a known mechanism. Before an agent workflow uses a specialist model, check the licence and count how many of the agent's hypotheses outside reviewers confirm, not how many it generates.
+
 ## Record the narrow observation
 
 For an evidence entry, retain a primary source, publication date, observation date and the precise claim it supports. Say whether the result is reported by its producer, examined externally or reproduced under independent conditions. Related articles repeating one result share an evidence lineage; they are not independent replications.

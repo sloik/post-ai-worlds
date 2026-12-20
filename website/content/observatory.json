@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-19",
-  "summary": "Robots that learn from the physical world need people to supply the experience. In China an estimated million part-time workers already film tasks for robot training, and reported pay is falling. We track this as a signal. All 26 forecasts are unchanged.",
+  "reviewed_on": "2026-12-20",
+  "summary": "DeepMind's AlphaFold Kinome cuts the list of kinases a biologist must test from 33 to 12, and yeast experiments confirmed 11 new links. The confirming lab co-wrote the paper, so it is not yet independent discovery. All 26 forecasts are unchanged.",
   "events": [
     {
       "id": "chatgpt",
@@ -3086,6 +3086,13 @@
       "date": "2026-12-19",
       "title": "Who supplies robots with physical experience?",
       "reason": "No question covers robots learning from the physical world. We did not open one on paid data-collection work, because JD.com's announced plan could settle it. We track it as a signal. A machine-checked proof about a constructed task does not meet Q01 without expert endorsement. All 26 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Does a shorter shortlist mean discovery?",
+      "reason": "AlphaFold Kinome ranks the likely kinase for each switch site, and a co-author's lab confirmed 11 new yeast sites. Q01 needs unaffiliated confirmation and an AI-originated idea, so it stays at 74%. We propose, without registering, questions on independent human-cell confirmation and on release of code and weights. All 26 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
       "forecast_changes": 0
     }
