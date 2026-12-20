@@ -6,11 +6,32 @@ This chapter is a labelled thought experiment. It is **not** a proposal, a forec
 
 Suppose a device could be connected to a human embryo before the nervous system forms, while it is still a dividing cluster of cells. As neurons develop, they grow into a high-bandwidth link with an electronic system, so that whatever conscious process emerges develops across both from the start. Nothing is copied, and nothing is transferred at a later moment: one process grows on two substrates.
 
-Three questions follow:
+Several questions follow:
 
 1. **Direction.** If the electronic side already hosts a large system, does the developing process extend into it, or does the existing system extend into the developing body?
 2. **The adult contrast.** Connecting an adult's fully formed mind to the same system might reduce it to a subordinate process. Does growing together avoid that, or only hide it?
 3. **Death.** If the body dies, does anything conscious remain in the machine? If the machine fails, what remains in the body?
+4. **First or later.** Does it matter whether this is the first embryo connected or one that joins a system already shared by others? Who prevails: the existing mind, the newcomer, or neither?
+5. **Separation.** What happens to each side if the link is cut?
+6. **Scale.** Could one mind hold the memories and experience of many bodies at once? What happens when distance forces its parts out of step, and they later meet?
+
+## First connection and later arrivals
+
+The first embryo is in a different position from later ones. If the electronic system starts empty, nothing exists to absorb the developing process: the first mind *is* the system. A later embryo joins a system that already hosts a mind, with far more memory and bandwidth than a developing nervous system. On the merger view, the established mind would extend into the newcomer from its first connections, so an independent self would never get the chance to form. The newcomer could prevail only if no dominant process existed. A third answer is neither. Integrated information theory allows only one maximum, so each new connection could produce a combined subject that is not simply either of its predecessors. The answers differ in who could later claim to have been harmed.
+
+## Disconnection: the split-brain analogue
+
+Separation has a partial empirical analogue. After surgery cuts the main connection between the cerebral hemispheres, classic studies found that each hemisphere could respond to information the other lacked. [Gazzaniga, 2005](https://doi.org/10.1038/nrn1723). A later study of two patients reported divided perception but an undivided sense of consciousness. [Pinto and colleagues, 2017](https://doi.org/10.1093/brain/aww358). These patients developed as one brain before separation, which is closer to this thought experiment than two strangers being joined. Still, a hemisphere is not an electronic system, and the interpretation is disputed. If the analogy held, disconnection might leave a person who feels unified but lacks whatever was held on the other side.
+
+## Memory, many bodies and the speed of light
+
+A human brain does not keep a complete record of experience. Nothing suggests that it could hold the memories of many bodies. A larger system could store more, but storage is not experience. It remains open whether one subject could experience many bodies at once or would only receive synchronised summaries.
+
+Distance adds a physical limit. Perception appears to integrate over windows of roughly tens to hundreds of milliseconds, although whether it is discrete is debated. [VanRullen and Koch, 2003](https://doi.org/10.1016/S1364-6613%2803%2900095-0). In a vacuum, light needs about 67 milliseconds to cover half the Earth's circumference and about 1.3 seconds to reach the Moon. It needs minutes to reach Mars and about 100,000 years to cross the galaxy. A tightly unified experience might at most span a planet. Beyond that, the parts would have to run as local minds that synchronise afterwards. The hive would then become closer to a federation of diverging personalities, and its unity a protocol rather than a single experience.
+
+## When the parts meet again
+
+Diverged parts that reconnect face the original question again, now between near-equals. They might merge and reconcile conflicting memories, one might absorb the other, or they might recognise each other as different people with a shared origin. Which happens would be partly a design decision rather than a later discovery, and each option changes who counts as the same person.
 
 ## Neighbouring ideas
 

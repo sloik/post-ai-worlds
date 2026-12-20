@@ -610,7 +610,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/22-GROWN-ACROSS-SUBSTRATES.md": {
-      "sha256": "8a9e072b7bb6e44193929db538eb4fe54ac83f2439b03420f4d8309dd406ce70",
+      "sha256": "f1dd783792d51e7624cfe0ab0223b61351a99988b57c8303544e1d708a30822b",
       "headings": [
         {
           "level": 1,
@@ -624,18 +624,38 @@
         },
         {
           "level": 2,
-          "text": "Neighbouring ideas",
-          "line": 15
+          "text": "First connection and later arrivals",
+          "line": 18
         },
         {
           "level": 2,
-          "text": "Three frameworks, different answers",
+          "text": "Disconnection: the split-brain analogue",
+          "line": 22
+        },
+        {
+          "level": 2,
+          "text": "Memory, many bodies and the speed of light",
           "line": 26
         },
         {
           "level": 2,
-          "text": "Why ask it now",
+          "text": "When the parts meet again",
+          "line": 32
+        },
+        {
+          "level": 2,
+          "text": "Neighbouring ideas",
           "line": 36
+        },
+        {
+          "level": 2,
+          "text": "Three frameworks, different answers",
+          "line": 47
+        },
+        {
+          "level": 2,
+          "text": "Why ask it now",
+          "line": 57
         }
       ],
       "assurance": "editorial_inventory_only"

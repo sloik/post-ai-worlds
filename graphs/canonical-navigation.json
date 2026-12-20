@@ -603,6 +603,13 @@
       "sha256": "b1f1e612999f25d3b7eb4977c30787a082c7701ba7c2ca047906037e19fb2a29"
     },
     {
+      "id": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "label": "Grown across substrates: whose consciousness, and where?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "kind": "document",
+      "sha256": "f1dd783792d51e7624cfe0ab0223b61351a99988b57c8303544e1d708a30822b"
+    },
+    {
       "id": "post-ai/GLOSSARY.md",
       "label": "Glossary",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/GLOSSARY.md",
@@ -3231,6 +3238,16 @@
       "anchors": []
     },
     {
+      "source": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "source_lines": [
+        21
+      ],
+      "anchors": []
+    },
+    {
       "source": "post-ai/17-PHYSICAL-AI.md",
       "target": "evidence/2026-11-27-prometheus-physical-ai.md",
       "relation": "markdown_link",
@@ -3242,11 +3259,41 @@
     },
     {
       "source": "post-ai/18-THE-DEEP-HORIZON.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/18-THE-DEEP-HORIZON.md",
+      "source_lines": [
+        21
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/18-THE-DEEP-HORIZON.md",
       "target": "worlds/proposed-branch-contracts.md",
       "relation": "markdown_link",
       "source_file": "post-ai/18-THE-DEEP-HORIZON.md",
       "source_lines": [
         23
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/07-VIEW-FROM-INSIDE.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        61
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/16-CAN-AI-BE-ACCOUNTABLE.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        61
       ],
       "anchors": []
     },
@@ -3498,6 +3545,17 @@
       "source_lines": [
         11,
         36
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/README.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/README.md",
+      "source_lines": [
+        11,
+        37
       ],
       "anchors": []
     },
