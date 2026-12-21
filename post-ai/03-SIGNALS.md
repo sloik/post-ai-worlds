@@ -12,6 +12,10 @@ The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md
 
 [AlphaFold Kinome](../evidence/2026-12-20-alphafold-kinome.md) shows the other half of this question. On a held-out benchmark, prediction cut the median rank of the correct kinase from 33 to 12, and a trust score flags predictions to ignore. The wet lab is still the checker. A useful signal is the number of AI-nominated links confirmed by groups with no stake in the model, compared with the number of predictions released. Counting releases or downloads measures supply, not discovery.
 
+## Does cheap checking change the record?
+
+[Our review of AI science audits](../evidence/2026-12-21-ai-science-audits.md) finds that screening a whole field for reused images or random-number data now costs a few hundred dollars. The useful signal is what happens after a flag, not how many flags appear. Track the share of flagged papers that receive a recorded correction, retraction or expression of concern, how long that takes, and how many flags are withdrawn as false positives. If flags pile up without notices, cheap checking has moved the bottleneck to journals rather than removing it.
+
 ## Who gets paid to teach robots?
 
 Robots that learn from physical experience need people to supply it. [Our review of the JEPA episode](../evidence/2026-12-19-jepa-world-models.md) finds that this is already paid work at scale. JD.com plans to involve 600,000 people, and Chinese business media cite about a million part-time collectors. It may also be a brief boom: reported prices for footage fell by half or more within three months. Two futures are worth distinguishing. If physical experience stays scarce, collection becomes an occupation with stable pay, training and data rights. If simulation and robots' own practice replace it, pay keeps falling and the work disappears. Track the price per usable hour, the share of footage accepted, the number of people actually paid by named companies, and whether contracts give collectors any rights over recordings of their homes.

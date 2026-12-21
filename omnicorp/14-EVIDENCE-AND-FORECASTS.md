@@ -14,6 +14,10 @@ The [Claude Conjectures review](../evidence/2026-12-18-claude-conjectures.md) su
 
 [AlphaFold Kinome](../evidence/2026-12-20-alphafold-kinome.md) is a useful model for an Omnicorp tool. A specialist model ships as a skill that general agents call, and each answer comes with a trust tier that says when to abstain. Two limits matter for a commercial organisation. The announcement offers the predictions "at no cost for non-commercial research" (we did not check the database's licence terms), and the one published agent analysis rediscovered a known mechanism. Before an agent workflow uses a specialist model, check the licence and count how many of the agent's hypotheses outside reviewers confirm, not how many it generates. [Q27](../evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md) applies that test to the model itself: 20% that an unaffiliated lab confirms five new links in human cells by the end of 2028.
 
+## Audit the sources an agent relies on
+
+[AI screens of published science](../evidence/2026-12-21-ai-science-audits.md) show that checking a literature for duplicated figures and implausible numbers is now cheap. An organisation whose agents cite papers should run such checks on the sources behind consequential decisions and treat a flag as a reason to look, not as a verdict. Record which flags a person confirmed, which were explained, and whether a decision changed as a result. Without that record, neither the screen's precision nor its value is known.
+
 ## Record the narrow observation
 
 For an evidence entry, retain a primary source, publication date, observation date and the precise claim it supports. Say whether the result is reported by its producer, examined externally or reproduced under independent conditions. Related articles repeating one result share an evidence lineage; they are not independent replications.

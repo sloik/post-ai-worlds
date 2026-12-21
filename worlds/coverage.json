@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "1a9a2973d330823329b8906936a41c2f5c282a32cd7e07ba333ece8df7bfe560",
+      "sha256": "6a59e7a9e9cc2a12149cb3d34ebdd16b44210140726050537e3c53f71ae67818",
       "headings": [
         {
           "level": 1,
@@ -100,23 +100,28 @@
         },
         {
           "level": 2,
-          "text": "Who gets paid to teach robots?",
+          "text": "Does cheap checking change the record?",
           "line": 15
         },
         {
           "level": 2,
-          "text": "Candidate instruments",
+          "text": "Who gets paid to teach robots?",
           "line": 19
         },
         {
           "level": 2,
+          "text": "Candidate instruments",
+          "line": 23
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 61
+          "line": 65
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 65
+          "line": 69
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -1158,7 +1163,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "00d0a820d758152e05f6a2c669882e13d5e5c5dfc0d4bcf813f99f711730013b",
+      "sha256": "20b18b40306fe2794e0d22a19d83efaccb5defc4ea23791b83b44e89d37be6e8",
       "headings": [
         {
           "level": 1,
@@ -1177,18 +1182,23 @@
         },
         {
           "level": 2,
-          "text": "Record the narrow observation",
+          "text": "Audit the sources an agent relies on",
           "line": 17
         },
         {
           "level": 2,
+          "text": "Record the narrow observation",
+          "line": 21
+        },
+        {
+          "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 27
+          "line": 31
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 33
+          "line": 37
         }
       ],
       "assurance": "editorial_inventory_only"
