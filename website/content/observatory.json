@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-20",
-  "summary": "Can AI-ranked biology survive someone else's lab? DeepMind's AlphaFold Kinome moves the right kinase from 33rd to 12th in a median benchmark ranking, but only co-authors have tested it, in yeast. We give an independent human-cell confirmation of five new links by 2028 a 20% chance.",
+  "reviewed_on": "2026-12-21",
+  "summary": "AI screens now flag reused images and random-number data across whole fields of published science for a few hundred dollars, including in a Nobel laureate's paper. Flags are leads, not findings, and how often they lead to corrections is unknown. All 27 forecasts are unchanged.",
   "events": [
     {
       "id": "chatgpt",
@@ -3181,6 +3181,13 @@
       "title": "Does a shorter shortlist mean discovery?",
       "reason": "AlphaFold Kinome ranks the likely kinase for each switch site, and in a co-author's yeast experiment it had ranked Ark1 first for half of the 16 affected sites, 11 of them new. Q01 needs unaffiliated confirmation and an AI-originated idea, so it stays at 74%. Q27 opens at 20% for an independent human-cell confirmation of five new nominated links by the end of 2028. Q01–Q26 remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 1,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Do cheap audits change the record?",
+      "reason": "AI screens flagged reused images in Alzheimer's papers and random-number data in about 500 papers, including one from David Baker's lab. Flags are leads, some are disputed, and the Baker paper has not been retracted. Error detection is not AI-originated discovery, so Q01 stays at 74%. We propose, without registering, a question on how many flagged papers receive a recorded notice by end 2027. All 27 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
       "forecast_changes": 0
     }
   ],
