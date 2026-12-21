@@ -205,10 +205,10 @@
     },
     {
       "id": "evidence/2026-12-21-ai-science-audits.md",
-      "label": "Cheaper checking, slow correction",
+      "label": "Cheaper checking, unknown correction",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-21-ai-science-audits.md",
       "kind": "document",
-      "sha256": "05d420c00353ea5bb8f0a77171c8cfd479b9da96da571362ba79979f8786e554"
+      "sha256": "a05820b868716f6eb6599a372a105813f886cd5d2447bf49114414106773d20a"
     },
     {
       "id": "evidence/FORECAST-REVIEWS.md",
@@ -222,7 +222,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "48c52106f5ccc30f8dfc3c8b1c9da23c982460296f594d360420171eae6e4a12"
+      "sha256": "577745856660a8dc12b8054de6d19f4e351af4a43833296d14f82a715a6d155e"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -1487,12 +1487,22 @@
     },
     {
       "source": "evidence/2026-12-21-ai-science-audits.md",
+      "target": "evidence/2026-12-12-ai-math-and-lab-pacing.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-21-ai-science-audits.md",
+      "source_lines": [
+        19
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-21-ai-science-audits.md",
       "target": "evidence/2026-12-18-claude-conjectures.md",
       "relation": "markdown_link",
       "source_file": "evidence/2026-12-21-ai-science-audits.md",
       "source_lines": [
         5,
-        32
+        34
       ],
       "anchors": []
     },
