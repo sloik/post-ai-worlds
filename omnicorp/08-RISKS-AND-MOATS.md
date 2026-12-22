@@ -26,6 +26,8 @@ OECD's infrastructure analysis identifies concentration and entry barriers in in
 
 A firm can remain powerful because customers lack alternatives. Retention therefore cannot by itself establish consent or social benefit. Likewise, the organisation's ownership of its own tools can protect its agency without protecting anyone else's.
 
+Dependence has an extreme case. In a [thought experiment about moving a mind into hardware](../post-ai/24-THE-GRADUAL-HANDOVER.md), the customer could not leave without ceasing to exist. Milder versions are already real: users of a discontinued retinal implant were left without support. [IEEE Spectrum, 2022](https://spectrum.ieee.org/bionic-eye-obsolete). Where a product becomes part of someone's body or basic functioning, plan maintenance, supplier exit and handover before the first sale.
+
 The proposal is to distinguish competitive advantage from justified authority and useful contribution. Answerability, interoperability and meaningful remedies are commitments worth evaluating even when extraction might be commercially sustainable.
 
 `OMNI-101` and `OMNI-102` separate useful independent capability from dependent users. `OMNI-103` and `OMNI-104` separate accountable public capacity from concentrated control. The [worlds](../worlds/README.md) prevent one favourable condition from silently supplying the conclusion of another branch.

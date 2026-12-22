@@ -215,7 +215,7 @@
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "152fc90615888b113cc2fa86effc62ddccd9c8e9bae9847bfafdcb366436ccc4"
+      "sha256": "ebf3140b8c452aef0523a7ad5bce53dce51db0b42dc6bf5cd31ec72939e5f64d"
     },
     {
       "id": "evidence/README.md",
@@ -383,7 +383,7 @@
       "label": "Risks, dependence and defensibility",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/08-RISKS-AND-MOATS.md",
       "kind": "document",
-      "sha256": "64e08031ccd6c88ef44730420e7c1600d78b7bb5258ef0c0a3b347fa357e6bd6"
+      "sha256": "1b030c4d71ab82249a2728435540f63dbe59c6d1ba05213de9a24a8c3f5a0ee6"
     },
     {
       "id": "omnicorp/09-CASE-EVERY.md",
@@ -397,7 +397,7 @@
       "label": "Efficiency and legitimacy are separate assessments",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md",
       "kind": "document",
-      "sha256": "c9acd841e47971dc17e7063c5b72951e1472b1bdcd9ab7e76c3fb445d641f3e4"
+      "sha256": "8fd318ae01c22789122e7b4da5916313e039372b5cb6fde596dc0e524e6dd42e"
     },
     {
       "id": "omnicorp/11-THE-INCOMPRESSIBLE-HUMAN.md",
@@ -495,7 +495,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "6a59e7a9e9cc2a12149cb3d34ebdd16b44210140726050537e3c53f71ae67818"
+      "sha256": "cb3b0b397c266a88066d70c729789952b4362af68ecaf79ea7455e00a64d7ec8"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -628,7 +628,7 @@
       "label": "Grown across substrates: whose consciousness, and where?",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
       "kind": "document",
-      "sha256": "081ad4d6e9d86e0dc69d48ff57066bc9d382a618505c6053cdad60f7b7c12561"
+      "sha256": "f7b319800f5ceacbdffff43aa6b686f35680fe9007a5e42b657a14cac5de63ad"
     },
     {
       "id": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
@@ -636,6 +636,20 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
       "kind": "document",
       "sha256": "b0f9dce744812a38897b7f348088f413b7c50c3d4f2a2695e24de8863c6d9463"
+    },
+    {
+      "id": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "label": "The gradual handover: could a mind move into empty hardware?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "kind": "document",
+      "sha256": "469461212d29b5d58f1ecf7f4894f716d65d0c62b01b94b0070535ba2e5a3056"
+    },
+    {
+      "id": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "label": "Backups and new bodies: continuing, or being restored?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "kind": "document",
+      "sha256": "d04be4b9dea7ab948b73e4bd605ca406611281ef73070af99d44ea54e043cf2c"
     },
     {
       "id": "post-ai/GLOSSARY.md",
@@ -649,7 +663,7 @@
       "label": "The societal vision",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/README.md",
       "kind": "document",
-      "sha256": "476e0f5d9873d7adf023c42beb7525bd1ad24d428c443fb70d8b939539faf101"
+      "sha256": "3d7a254e2ceffc0a9137098cb9db12dd4a715fa54f2c6b5efd123a02345380d9"
     },
     {
       "id": "website/README.md",
@@ -1778,6 +1792,26 @@
       "anchors": []
     },
     {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        70
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        70
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/README.md",
       "target": "CONTRIBUTING.md",
       "relation": "markdown_link",
@@ -2559,11 +2593,21 @@
     },
     {
       "source": "omnicorp/08-RISKS-AND-MOATS.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/08-RISKS-AND-MOATS.md",
+      "source_lines": [
+        29
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/08-RISKS-AND-MOATS.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/08-RISKS-AND-MOATS.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -2599,12 +2643,22 @@
     },
     {
       "source": "omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md",
+      "source_lines": [
+        31
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md",
       "target": "worlds/README.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md",
       "source_lines": [
         29,
-        35
+        37
       ],
       "anchors": []
     },
@@ -3254,7 +3308,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        51
+        55
       ],
       "anchors": []
     },
@@ -3264,7 +3318,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        55
+        59
       ],
       "anchors": []
     },
@@ -3274,7 +3328,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        59
+        63
       ],
       "anchors": []
     },
@@ -3284,7 +3338,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        61
+        65
       ],
       "anchors": []
     },
@@ -3294,7 +3348,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        49
+        53
       ],
       "anchors": []
     },
@@ -3304,7 +3358,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        47
+        51
       ],
       "anchors": []
     },
@@ -3314,7 +3368,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        63
+        67
       ],
       "anchors": []
     },
@@ -3324,7 +3378,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        77
+        81
       ],
       "anchors": []
     },
@@ -3375,6 +3429,26 @@
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
         17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        25
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        25
       ],
       "anchors": []
     },
@@ -3489,6 +3563,16 @@
       "anchors": []
     },
     {
+      "source": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "source_lines": [
+        12
+      ],
+      "anchors": []
+    },
+    {
       "source": "post-ai/23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md",
       "target": "post-ai/18-THE-DEEP-HORIZON.md",
       "relation": "markdown_link",
@@ -3519,13 +3603,43 @@
       "anchors": []
     },
     {
+      "source": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "target": "post-ai/22-GROWN-ACROSS-SUBSTRATES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "source_lines": [
+        3
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "target": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "source_lines": [
+        105
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "source_lines": [
+        3
+      ],
+      "anchors": []
+    },
+    {
       "source": "post-ai/README.md",
       "target": "README.md",
       "relation": "markdown_link",
       "source_file": "post-ai/README.md",
       "source_lines": [
         3,
-        44
+        46
       ],
       "anchors": []
     },
@@ -3793,11 +3907,33 @@
     },
     {
       "source": "post-ai/README.md",
+      "target": "post-ai/24-THE-GRADUAL-HANDOVER.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/README.md",
+      "source_lines": [
+        11,
+        39
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/README.md",
+      "target": "post-ai/25-BACKUPS-AND-NEW-BODIES.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/README.md",
+      "source_lines": [
+        11,
+        40
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/README.md",
       "target": "post-ai/GLOSSARY.md",
       "relation": "markdown_link",
       "source_file": "post-ai/README.md",
       "source_lines": [
-        44
+        46
       ],
       "anchors": []
     },

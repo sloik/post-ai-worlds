@@ -28,6 +28,8 @@ A faster model release can precede reliable workflows and commercial adoption by
 
 If cheaper production and falling labour income arrive together, efficiency gains can coexist with dependence on a few employers, buyers or infrastructure providers. Test whether affected people can switch providers, challenge a decision and obtain repair, and whether an independent operator can keep the service running. Public purchasing and broad productive ownership give different routes to access and control. [Demand in the Post-AI Era](../post-ai/02-DEMAND-SIDE.md) · [Shared worlds](../worlds/README.md)
 
+Test a handover from people to machines before making it permanent. Run the system in shadow first, then switch the human process off in a way that can be undone. Plant known faults, with staff informed in advance that this will happen, and check whether remaining staff are quietly compensating for gaps. The [gradual handover thought experiment](../post-ai/24-THE-GRADUAL-HANDOVER.md) uses the same controls. The parallel is an analogy, not evidence about organisations.
+
 ## A proposed steering loop
 
 Observe outcomes and dependencies; assess them against explicit purposes and rights; make a bounded change; examine its consequences; retain or revise the resulting lesson. Include affected perspectives and failure reports rather than relying entirely on the organisation's own satisfaction measures.

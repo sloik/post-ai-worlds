@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-21",
-  "summary": "AI screens now flag reused images and random-number data across whole fields of published science for a few hundred dollars, including in a Nobel laureate's paper. Flags are leads, not findings, and how often they lead to corrections is unknown. All 27 forecasts are unchanged.",
+  "reviewed_on": "2026-12-22",
+  "summary": "A new thought experiment asks whether a mind could move gradually from a brain into empty hardware. We list what to observe and set no odds, because no accepted test shows that experience has moved. All 27 forecasts are unchanged.",
   "events": [
     {
       "id": "chatgpt",
@@ -3187,6 +3187,13 @@
       "date": "2026-12-21",
       "title": "Do cheap audits change the record?",
       "reason": "AI screens flagged reused images in Alzheimer's papers and random-number data in about 500 papers, including one from David Baker's lab. Flags are leads, some are disputed, and the Baker paper has not been retracted. Error detection is not AI-originated discovery, so Q01 stays at 74%. We propose, without registering, a question on how many flagged papers receive a recorded notice by end 2027. All 27 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Could we tell if a mind had moved?",
+      "reason": "Two new chapters explore a gradual handover from brain to hardware, and backups with new bodies. Tests can show that functions moved, not that experience did, so we list observations instead of odds. We propose, without registering, a question on whether a device can carry a reversibly silenced brain function in an awake animal. It first needs a literature search, a deadline and frozen criteria. Printing or growing a body, and returning from hardware to a brain, were not reviewed. All 27 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
       "forecast_changes": 0
     }

@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "6a59e7a9e9cc2a12149cb3d34ebdd16b44210140726050537e3c53f71ae67818",
+      "sha256": "cb3b0b397c266a88066d70c729789952b4362af68ecaf79ea7455e00a64d7ec8",
       "headings": [
         {
           "level": 1,
@@ -110,18 +110,23 @@
         },
         {
           "level": 2,
-          "text": "Candidate instruments",
+          "text": "Could we tell if a mind had moved?",
           "line": 23
         },
         {
           "level": 2,
+          "text": "Candidate instruments",
+          "line": 27
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 65
+          "line": 69
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 69
+          "line": 73
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -615,7 +620,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/22-GROWN-ACROSS-SUBSTRATES.md": {
-      "sha256": "081ad4d6e9d86e0dc69d48ff57066bc9d382a618505c6053cdad60f7b7c12561",
+      "sha256": "f7b319800f5ceacbdffff43aa6b686f35680fe9007a5e42b657a14cac5de63ad",
       "headings": [
         {
           "level": 1,
@@ -701,6 +706,113 @@
       ],
       "assurance": "editorial_inventory_only"
     },
+    "post-ai/24-THE-GRADUAL-HANDOVER.md": {
+      "sha256": "469461212d29b5d58f1ecf7f4894f716d65d0c62b01b94b0070535ba2e5a3056",
+      "headings": [
+        {
+          "level": 1,
+          "text": "The gradual handover: could a mind move into empty hardware?",
+          "line": 1
+        },
+        {
+          "level": 2,
+          "text": "The idea",
+          "line": 5
+        },
+        {
+          "level": 2,
+          "text": "Who has been here before",
+          "line": 16
+        },
+        {
+          "level": 2,
+          "text": "A staged version with stop rules",
+          "line": 26
+        },
+        {
+          "level": 2,
+          "text": "What passing every test would leave open",
+          "line": 43
+        },
+        {
+          "level": 2,
+          "text": "Where the theories part ways",
+          "line": 56
+        },
+        {
+          "level": 2,
+          "text": "Does the device need a body?",
+          "line": 74
+        },
+        {
+          "level": 2,
+          "text": "How fast could it go?",
+          "line": 89
+        },
+        {
+          "level": 2,
+          "text": "Would it work in reverse?",
+          "line": 103
+        },
+        {
+          "level": 2,
+          "text": "Institutions that assume one mind in one living body",
+          "line": 107
+        },
+        {
+          "level": 2,
+          "text": "What to observe",
+          "line": 113
+        }
+      ],
+      "assurance": "editorial_inventory_only"
+    },
+    "post-ai/25-BACKUPS-AND-NEW-BODIES.md": {
+      "sha256": "d04be4b9dea7ab948b73e4bd605ca406611281ef73070af99d44ea54e043cf2c",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Backups and new bodies: continuing, or being restored?",
+          "line": 1
+        },
+        {
+          "level": 2,
+          "text": "Two different promises",
+          "line": 7
+        },
+        {
+          "level": 2,
+          "text": "Who decides for a stored person?",
+          "line": 22
+        },
+        {
+          "level": 2,
+          "text": "What replicas of the dead already show",
+          "line": 35
+        },
+        {
+          "level": 2,
+          "text": "The same body, or a different one",
+          "line": 44
+        },
+        {
+          "level": 2,
+          "text": "If bodies could be replaced",
+          "line": 55
+        },
+        {
+          "level": 2,
+          "text": "The version that survives",
+          "line": 61
+        },
+        {
+          "level": 2,
+          "text": "What to observe",
+          "line": 69
+        }
+      ],
+      "assurance": "editorial_inventory_only"
+    },
     "post-ai/GLOSSARY.md": {
       "sha256": "a67132e2f1e4c4af9f67b409363377fe7b31799cfe75b66538cee0d544f60b67",
       "headings": [
@@ -713,7 +825,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/README.md": {
-      "sha256": "476e0f5d9873d7adf023c42beb7525bd1ad24d428c443fb70d8b939539faf101",
+      "sha256": "3d7a254e2ceffc0a9137098cb9db12dd4a715fa54f2c6b5efd123a02345380d9",
       "headings": [
         {
           "level": 1,
@@ -728,7 +840,7 @@
         {
           "level": 2,
           "text": "Namespaces and assurance",
-          "line": 40
+          "line": 42
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -987,7 +1099,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/08-RISKS-AND-MOATS.md": {
-      "sha256": "64e08031ccd6c88ef44730420e7c1600d78b7bb5258ef0c0a3b347fa357e6bd6",
+      "sha256": "1b030c4d71ab82249a2728435540f63dbe59c6d1ba05213de9a24a8c3f5a0ee6",
       "headings": [
         {
           "level": 1,
@@ -1039,7 +1151,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/10-EFFICIENCY-AND-LEGITIMACY.md": {
-      "sha256": "c9acd841e47971dc17e7063c5b72951e1472b1bdcd9ab7e76c3fb445d641f3e4",
+      "sha256": "8fd318ae01c22789122e7b4da5916313e039372b5cb6fde596dc0e524e6dd42e",
       "headings": [
         {
           "level": 1,
@@ -1069,7 +1181,7 @@
         {
           "level": 2,
           "text": "A proposed steering loop",
-          "line": 31
+          "line": 33
         }
       ],
       "assurance": "editorial_inventory_only"
