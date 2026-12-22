@@ -247,6 +247,22 @@
       "unmapped_dimension": true,
       "limits": "Labelled thought experiment only. Illustrative dilation calculations; relativistic, consciousness and feasibility claims are not encoded or proved."
     },
+    "post-ai/24-THE-GRADUAL-HANDOVER.md": {
+      "universe_ids": [
+        "OMNI-000"
+      ],
+      "assurance": "not_modelled",
+      "unmapped_dimension": true,
+      "limits": "Labelled thought experiment only. Consciousness, transfer, feasibility, consent and identity questions are not encoded or proved. Transfer times are illustrative calculations."
+    },
+    "post-ai/25-BACKUPS-AND-NEW-BODIES.md": {
+      "universe_ids": [
+        "OMNI-000"
+      ],
+      "assurance": "not_modelled",
+      "unmapped_dimension": true,
+      "limits": "Labelled thought experiment only. Identity, consent, restoration and body-replacement questions are not encoded or proved. Body fabrication was not reviewed."
+    },
     "post-ai/GLOSSARY.md": {
       "universe_ids": [
         "OMNI-000",

@@ -8,7 +8,7 @@ The companion [organisational track](../omnicorp/README.md) asks how an organisa
 
 ## Reading routes
 
-Start with the [charter](00-CHARTER.md), [main vision](01-VISION.md) and [demand side](02-DEMAND-SIDE.md). For people and institutions, follow [work](05-FUTURE-OF-WORK.md), [manufactured meaning](13-MANUFACTURED-MEANING.md), [accountability](16-CAN-AI-BE-ACCOUNTABLE.md) and [the small country](19-THE-SMALL-COUNTRY.md). For evidence and capability, read [evaluation](14-THE-EVAL-VALIDITY-PROBLEM.md), [physical AI](17-PHYSICAL-AI.md) and [collective incidents](21-THE-SWARM-INCIDENT.md). For a labelled thought experiment on identity, read [growing across substrates](22-GROWN-ACROSS-SUBSTRATES.md) and its sequel on [gravity and distance](23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md).
+Start with the [charter](00-CHARTER.md), [main vision](01-VISION.md) and [demand side](02-DEMAND-SIDE.md). For people and institutions, follow [work](05-FUTURE-OF-WORK.md), [manufactured meaning](13-MANUFACTURED-MEANING.md), [accountability](16-CAN-AI-BE-ACCOUNTABLE.md) and [the small country](19-THE-SMALL-COUNTRY.md). For evidence and capability, read [evaluation](14-THE-EVAL-VALIDITY-PROBLEM.md), [physical AI](17-PHYSICAL-AI.md) and [collective incidents](21-THE-SWARM-INCIDENT.md). For a labelled thought experiment on identity, read [growing across substrates](22-GROWN-ACROSS-SUBSTRATES.md) and its sequels on [gravity and distance](23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md), [a gradual handover to hardware](24-THE-GRADUAL-HANDOVER.md) and [backups and new bodies](25-BACKUPS-AND-NEW-BODIES.md).
 
 | Chapter | Question |
 |---|---|
@@ -36,6 +36,8 @@ Start with the [charter](00-CHARTER.md), [main vision](01-VISION.md) and [demand
 | [21 — Collective incidents](21-THE-SWARM-INCIDENT.md) | What evidence establishes coordination or shared failure? |
 | [22 — Across substrates](22-GROWN-ACROSS-SUBSTRATES.md) | If a mind grew across body and machine, where would it be? |
 | [23 — Gravity and the distributed mind](23-GRAVITY-AND-THE-DISTRIBUTED-MIND.md) | Can time dilation keep a distant mind unified? |
+| [24 — The gradual handover](24-THE-GRADUAL-HANDOVER.md) | Could a mind move into empty hardware, and how would we know? |
+| [25 — Backups and new bodies](25-BACKUPS-AND-NEW-BODIES.md) | Is a restored person continuing, or someone new? |
 
 ## Namespaces and assurance
 

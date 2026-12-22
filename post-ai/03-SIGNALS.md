@@ -20,6 +20,10 @@ The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md
 
 Robots that learn from physical experience need people to supply it. [Our review of the JEPA episode](../evidence/2026-12-19-jepa-world-models.md) finds that this is already paid work at scale. JD.com plans to involve 600,000 people, and Chinese business media cite about a million part-time collectors. It may also be a brief boom: reported prices for footage fell by half or more within three months. Two futures are worth distinguishing. If physical experience stays scarce, collection becomes an occupation with stable pay, training and data rights. If simulation and robots' own practice replace it, pay keeps falling and the work disappears. Track the price per usable hour, the share of footage accepted, the number of people actually paid by named companies, and whether contracts give collectors any rights over recordings of their homes.
 
+## Could we tell if a mind had moved?
+
+Two thought experiments, [a gradual handover from brain to hardware](24-THE-GRADUAL-HANDOVER.md) and [backups and new bodies](25-BACKUPS-AND-NEW-BODIES.md), end with lists of things to observe rather than odds. The central event has no agreed measure, so a forecast could not be resolved. Two observations would change the argument most: a device that carries a reversibly silenced brain function in an awake animal, including on material it was not trained on, and a consciousness test that critics of its underlying theory also accept. The first would show that function can move. Only the second would begin to address experience.
+
 ## Candidate instruments
 
 | Question | Evidence worth seeking | What it would not establish |

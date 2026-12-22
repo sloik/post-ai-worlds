@@ -9,7 +9,7 @@ Suppose a device could be connected to a human embryo before the nervous system 
 Several questions follow:
 
 1. **Direction.** If the electronic side already hosts a large system, does the developing process extend into it, or does the existing system extend into the developing body?
-2. **The adult contrast.** Connecting an adult's fully formed mind to the same system might reduce it to a subordinate process. Does growing together avoid that, or only hide it?
+2. **The adult contrast.** Connecting an adult's fully formed mind to the same system might reduce it to a subordinate process. Does growing together avoid that, or only hide it? [Chapter 24](24-THE-GRADUAL-HANDOVER.md) takes up a different adult case, in which the machine starts empty.
 3. **Death.** If the body dies, does anything conscious remain in the machine? If the machine fails, what remains in the body?
 4. **First or later.** Does it matter whether this is the first embryo connected or one that joins a system already shared by others? Who prevails: the existing mind, the newcomer, or neither?
 5. **Separation.** What happens to each side if the link is cut?
