@@ -39,4 +39,10 @@ These lessons are not evidence that unattended security patching is safe in prod
 
 Models, generated programs and conventional software can cooperate. Exact arithmetic, state storage, permission checks and physical control need reliable implementations, regardless of where reasoning occurs. Do not require every function to reside inside a model's weights, or assume a conventional component is obsolete because a model can describe it.
 
+## Can the agent tell what went wrong?
+
+When choosing a tool, give the agent a broken example. Can it locate the fault, change just the affected part and check the result? Can it recognise an unsupported operation and stop? [Bloodshot and FTLC](../evidence/2026-12-31-agent-interfaces.md) suggest concrete tests. Give the editor an unintended overlap and the compiler a dependency it cannot load. Success means correcting the first and escalating the second without wasting retries.
+
+Compare against the existing workflow on the same jobs. Divide total cost, including failed attempts and human review, by independently accepted outputs. Record elapsed time and escaped defects separately. Keep release authority fixed during the comparison so that skipping a review cannot masquerade as a better tool.
+
 This factory is a candidate operating method in `OMNI-001` and `OMNI-301`. Its quality must be measured on delivered outcomes, regressions and total effort—not the amount of code generated. See the [efficiency chapter](10-EFFICIENCY-AND-LEGITIMACY.md) and [shared worlds](../worlds/README.md).

@@ -4,6 +4,10 @@ Public chapters cite public sources directly. A source establishes only what it 
 
 Distinguish observations, candidate indicators, forecasts, conditional arguments and values. Unknown or unmeasured baselines are not negative results. A plausible mechanism is not an estimated effect size. Laboratory and self-reported findings do not establish deployment performance or society-wide outcomes.
 
+[Who can run a company?](2026-12-31-ai-managed-companies.md) examines Delaware’s draft and the evidence needed to distinguish legal authority, financial independence and control.
+
+[Who reads the error message?](2026-12-31-agent-interfaces.md) examines Blood, Bloodshot and FTLC as tools designed for agents and weighs the cost of using them.
+
 [Cheaper checking, unknown correction](2026-12-21-ai-science-audits.md) checks a video on AI screens that flag reused images and random-number data in published papers, and corrects its account of Claude Conjectures. Q01 stays at 74%.
 
 [A shorter shortlist, the same wet lab](2026-12-20-alphafold-kinome.md) checks DeepMind's AlphaFold Kinome release against its preprint. Q01 stays at 74%.

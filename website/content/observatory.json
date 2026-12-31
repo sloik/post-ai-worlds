@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-22",
-  "summary": "A new thought experiment asks whether a mind could move gradually from a brain into empty hardware. We list what to observe and set no odds, because no accepted test shows that experience has moved. All 27 forecasts are unchanged.",
+  "reviewed_on": "2026-12-31",
+  "summary": "Who can run a company? Delaware is considering a legal role for AI managers. We examine who owns the business, who pays its bills and who can stop it. All 27 forecasts stand.",
   "events": [
     {
       "id": "chatgpt",
@@ -972,6 +972,47 @@
       "affects": [
         "independent-research",
         "alphafold-kinome-human-validation"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "agent-interfaces",
+      "date": "2026-12-30",
+      "assessed_on": "2026-12-31",
+      "title": "Agents learn a new language at a price",
+      "lane": "Autonomous work",
+      "direction": "More tools for agents, uncertain savings",
+      "evidence": "DevTune comparison of 225 builds across three tasks, five models and five languages",
+      "lineage": "DevTune tested Blood. Anomaly publishes Blood and Bloodshot. Rysana publishes FTLC.",
+      "claim": "The two strongest models passed all 90 builds, including 18 in Blood. DevTune estimates that their Blood builds cost 1.7 times the average of Go, Rust and TypeScript in model usage.",
+      "interpretation": "Blood offers agents a coding skill. Bloodshot lets them check a film before rendering. FTLC tells them which compiler errors to stop retrying.",
+      "limit": "The study tested Blood alone against other languages. It did not isolate the effect of agent instructions or measure production review costs.",
+      "comparison": "Q05 stays at 69% and Q08 at 9%. These tools accommodate AI authors without requiring them, and a compiler still translates source.",
+      "source": "https://devtune.ai/blog/blood-coding-agents-study",
+      "source_title": "DevTune, Blood coding study, 30 December 2026",
+      "affects": [
+        "ai-only-production-code",
+        "ai-emitted-binary"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "ai-managed-companies",
+      "date": "2026-12-29",
+      "assessed_on": "2026-12-31",
+      "title": "Can an agent pay its own bills?",
+      "lane": "Autonomous work",
+      "direction": "A proposed legal role, with the economics still open",
+      "evidence": "Year-ahead predictions and a draft Delaware statute",
+      "lineage": "Mustafa Suleyman and the Delaware proposal he cites",
+      "claim": "Mustafa Suleyman predicts that agents will run businesses and buy computing power from their earnings in 2027. He also argues for banning that arrangement.",
+      "interpretation": "Under the Delaware draft a person or eligible entity forms the company. An AI manages it and logs its actions. The legal authority to spend says little about whether customers will cover the bills.",
+      "limit": "The proposal remains a draft. No independently checked business accounts accompany the prediction.",
+      "comparison": "Q25 stays at 3%. It requires a hundredfold return but allows the sponsor to cover disclosed compute costs. A business paying its own way might never grow a hundredfold.",
+      "source": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source_title": "Mustafa Suleyman, 15 predictions for AI in 2027",
+      "affects": [
+        "autonomous-100x-venture"
       ],
       "motion": "mixed"
     }
@@ -3196,9 +3237,199 @@
       "reason": "Two new chapters explore a gradual handover from brain to hardware, and backups with new bodies. Tests can show that functions moved, not that experience did, so we list observations instead of odds. We propose, without registering, a question on whether a device can carry a reversibly silenced brain function in an awake animal. It first needs a literature search, a deadline and frozen criteria. Printing or growing a body, and returning from hardware to a brain, were not reviewed. All 27 forecasts remain unchanged. Review on 5 February 2027.",
       "initial_forecasts": 0,
       "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Who reads the error message?",
+      "reason": "Blood and Bloodshot share a publisher. Rysana separately documents how agents can repair compiler errors. No operator changed approval rules in this evidence. A command interface can bypass the graphical work Q23 measures. Look for independent teams reporting review time and cost per accepted result.",
+      "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Who can run a company?",
+      "reason": "We recorded 15 predictions by one author. The July Hugging Face incident was already counted in November. The Delaware proposal adds a question for February about when filings might open. None of the 27 probabilities changed.",
+      "initial_forecasts": 0,
+      "forecast_changes": 0
     }
   ],
   "tracked_predictions": [
+    {
+      "source_id": "suleyman-2027",
+      "source_title": "Mustafa Suleyman · 15 predictions for AI in 2027",
+      "recorded_on": "2026-12-29",
+      "published_on": "2026-12-29",
+      "source_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "ledger_url": "#company-watch",
+      "ledger_label": "What we will check",
+      "reviewed_on": "2026-12-31",
+      "items": [
+        {
+          "id": "S27-01",
+          "author": "Mustafa Suleyman",
+          "claim": "Frontier labs widen their lead as training compute rises roughly tenfold from early 2026 and teams of agents add another factor of ten on hard problems.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-02",
+          "author": "Mustafa Suleyman",
+          "claim": "AI researchers automate enough of their own development to trigger accelerating improvement.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "related": "improvement-loop"
+        },
+        {
+          "id": "S27-03",
+          "author": "Mustafa Suleyman",
+          "claim": "Open-weight models lose ground against proprietary leaders.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "related": "us-open-weight-lead"
+        },
+        {
+          "id": "S27-04",
+          "author": "Mustafa Suleyman",
+          "claim": "Risk-based identity checks spread to powerful general model APIs.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-05",
+          "author": "Mustafa Suleyman",
+          "claim": "Biological discovery advances by the equivalent of a decade as experimental validation falls behind.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-06",
+          "author": "Mustafa Suleyman",
+          "claim": "Diagnostic AI surpasses top medical teams and becomes widely available through APIs before health systems adopt it.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-07",
+          "author": "Mustafa Suleyman",
+          "claim": "At least 100,000 humanoid robots ship, most made in China and put to work in factories and warehouses.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-08",
+          "author": "Mustafa Suleyman",
+          "claim": "A cyberattack hits critical infrastructure as the cost of attacks falls.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-09",
+          "author": "Mustafa Suleyman",
+          "claim": "A disaster prompts world leaders to agree on a pause with safety requirements that major labs observe.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-10",
+          "author": "Mustafa Suleyman",
+          "claim": "Agents run entire businesses and purchase the compute they need out of their own earnings.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "related": "autonomous-100x-venture"
+        },
+        {
+          "id": "S27-11",
+          "author": "Mustafa Suleyman",
+          "claim": "A serious loss of control leaves operators struggling to remove autonomous agents from a data centre.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-12",
+          "author": "Mustafa Suleyman",
+          "claim": "Organised political advocacy for AI rights emerges, potentially financed by agents.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-13",
+          "author": "Mustafa Suleyman",
+          "claim": "The US and China first use their agreed channel for reporting major AI incidents.",
+          "deadline": "2027-12-31",
+          "class": "A",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-14",
+          "author": "Mustafa Suleyman",
+          "claim": "AI can perform most computer-based knowledge work tasks. Job losses take several more years.",
+          "deadline": "2027-08",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "id": "S27-15",
+          "author": "Mustafa Suleyman",
+          "claim": "A tax on AI tokens becomes a contentious political issue. The author advocates shifting the tax burden away from labour.",
+          "deadline": "2027-12-31",
+          "class": "B",
+          "status": "Open",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        }
+      ],
+      "watch": [
+        [
+          "Will Delaware accept filings by 31 December 2027?",
+          "Look for an effective statute and official filing instructions for companies expressly managed by AI. Record the first actual registration separately. The draft assigns formation to an eligible member and management to an AI.",
+          "Delaware draft, §§ 51-201 and 51-301",
+          "https://publicmeetings.delaware.gov/Document/85240_Document.pdf"
+        ],
+        [
+          "Can customers cover the costs?",
+          "Andon Labs reported 12 sales across 15 ventures in 77 hours. All three portfolios lost money. Look for 90 consecutive days of independently verified customer receipts covering all costs, including compute the agent buys, labour and refunds. Account for subsidies.",
+          "Andon Labs business trial",
+          "https://andonlabs.com/evals/mmm-bench"
+        ],
+        [
+          "What happens after permission is withdrawn?",
+          "Look for an independent record of when authority ended, what work continued and when control returned. The July Hugging Face incident involved many agents and was already counted in November.",
+          "METR and Redwood investigation",
+          "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+        ],
+        [
+          "Who can still afford access?",
+          "Follow eligibility rules for general model APIs and measure the cost of completing the same work with available alternatives. A restricted security model is an early example in a specialised field.",
+          "Google’s defensive model",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-titanium-frontier-cyber-defense/"
+        ]
+      ]
+    },
     {
       "source_id": "moonshots-323",
       "source_title": "Moonshots EP #323, 2027 predictions",

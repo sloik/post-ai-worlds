@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "cb3b0b397c266a88066d70c729789952b4362af68ecaf79ea7455e00a64d7ec8",
+      "sha256": "27cf99b8c35f74314a773705d4f580f68083da6723cc78ff8ffba34e59eb3587",
       "headings": [
         {
           "level": 1,
@@ -90,43 +90,53 @@
         },
         {
           "level": 2,
-          "text": "Scoring loud forecasts about institutions",
+          "text": "Who gets the next dollar?",
           "line": 5
         },
         {
           "level": 2,
+          "text": "When the agent is the user",
+          "line": 11
+        },
+        {
+          "level": 2,
+          "text": "Scoring loud forecasts about institutions",
+          "line": 17
+        },
+        {
+          "level": 2,
           "text": "When ideas outpace verification",
-          "line": 9
+          "line": 21
         },
         {
           "level": 2,
           "text": "Does cheap checking change the record?",
-          "line": 15
-        },
-        {
-          "level": 2,
-          "text": "Who gets paid to teach robots?",
-          "line": 19
-        },
-        {
-          "level": 2,
-          "text": "Could we tell if a mind had moved?",
-          "line": 23
-        },
-        {
-          "level": 2,
-          "text": "Candidate instruments",
           "line": 27
         },
         {
           "level": 2,
+          "text": "Who gets paid to teach robots?",
+          "line": 31
+        },
+        {
+          "level": 2,
+          "text": "Could we tell if a mind had moved?",
+          "line": 35
+        },
+        {
+          "level": 2,
+          "text": "Candidate instruments",
+          "line": 39
+        },
+        {
+          "level": 2,
           "text": "Preserve three dates",
-          "line": 69
+          "line": 81
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 73
+          "line": 85
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -965,7 +975,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/04-SOFTWARE-FACTORY.md": {
-      "sha256": "1d4c283cba3ff90cfba4ca8d219bb3f27e7808f0c1c6285497ab69c1fde3ab81",
+      "sha256": "123504b64499117c19f70430d5cb36530913fa8d7aef8f3d9e232beea77aa5b5",
       "headings": [
         {
           "level": 1,
@@ -996,6 +1006,11 @@
           "level": 2,
           "text": "Prefer the representation that works",
           "line": 38
+        },
+        {
+          "level": 2,
+          "text": "Can the agent tell what went wrong?",
+          "line": 42
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -1275,7 +1290,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "20b18b40306fe2794e0d22a19d83efaccb5defc4ea23791b83b44e89d37be6e8",
+      "sha256": "6da7666279147a3ae7ab2128e60f711d7666b9d300d45c7823ed3fda57128aed",
       "headings": [
         {
           "level": 1,
@@ -1290,27 +1305,27 @@
         {
           "level": 2,
           "text": "What should one operator scale?",
-          "line": 11
+          "line": 13
         },
         {
           "level": 2,
           "text": "Audit the sources an agent relies on",
-          "line": 17
+          "line": 19
         },
         {
           "level": 2,
           "text": "Record the narrow observation",
-          "line": 21
+          "line": 23
         },
         {
           "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 31
+          "line": 33
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 37
+          "line": 39
         }
       ],
       "assurance": "editorial_inventory_only"
