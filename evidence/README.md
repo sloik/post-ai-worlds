@@ -4,6 +4,8 @@ Public chapters cite public sources directly. A source establishes only what it 
 
 Distinguish observations, candidate indicators, forecasts, conditional arguments and values. Unknown or unmeasured baselines are not negative results. A plausible mechanism is not an estimated effect size. Laboratory and self-reported findings do not establish deployment performance or society-wide outcomes.
 
+**Q28–Q35** · [Who decides a dispute?](2026-12-31-courts.md) compares enforcement, settlement and judgment. [Four milestones at two deadlines](forecasts/2026-12-31-judicial-autonomy.md) cover commercial awards, small claims, criminal guilt and AI-run businesses.
+
 [Who can run a company?](2026-12-31-ai-managed-companies.md) examines Delaware’s draft and the evidence needed to distinguish legal authority, financial independence and control.
 
 [Who reads the error message?](2026-12-31-agent-interfaces.md) examines Blood, Bloodshot and FTLC as tools designed for agents and weighs the cost of using them.

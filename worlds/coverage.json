@@ -1290,7 +1290,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/14-EVIDENCE-AND-FORECASTS.md": {
-      "sha256": "6da7666279147a3ae7ab2128e60f711d7666b9d300d45c7823ed3fda57128aed",
+      "sha256": "4a2831e477b12c9cd0f7226deab87d46cf02e3eafc04b1f51851e80929c3ef4e",
       "headings": [
         {
           "level": 1,
@@ -1299,33 +1299,38 @@
         },
         {
           "level": 2,
-          "text": "Can an AI run the business alone?",
+          "text": "Who handles a disputed invoice?",
           "line": 7
         },
         {
           "level": 2,
+          "text": "Can an AI run the business alone?",
+          "line": 11
+        },
+        {
+          "level": 2,
           "text": "What should one operator scale?",
-          "line": 13
+          "line": 17
         },
         {
           "level": 2,
           "text": "Audit the sources an agent relies on",
-          "line": 19
-        },
-        {
-          "level": 2,
-          "text": "Record the narrow observation",
           "line": 23
         },
         {
           "level": 2,
+          "text": "Record the narrow observation",
+          "line": 27
+        },
+        {
+          "level": 2,
           "text": "Define a forecast before assigning odds",
-          "line": 33
+          "line": 37
         },
         {
           "level": 2,
           "text": "Update visibly",
-          "line": 39
+          "line": 43
         }
       ],
       "assurance": "editorial_inventory_only"

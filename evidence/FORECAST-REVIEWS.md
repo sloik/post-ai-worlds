@@ -2,6 +2,8 @@
 
 Next review: **2027-02-05**, or earlier on material evidence. Owner: Łukasz with Argo. No automation is active.
 
+- **31 December 2026 · Q28–Q35 and M27-11.** Check [court and arbitration records](forecasts/2026-12-31-judicial-autonomy.md) for a contested case taking effect without human approval. Track national casework separately. [Saudi enforcement](2026-12-31-courts.md) is baseline evidence.
+
 - **AI bottlenecks reviewed 2026-12-04.** At the February review, look for matched-budget research gains, committed versus energized capacity and independent evidence of payback-driven commissioning or deferral. Treat missing denominators as unknown. The indicators remain unscored and all nineteen issued probabilities carry forward. [Mechanism tests](2026-12-04-ai-walls.md)
 
 - Review the registered questions against their frozen prospective criteria, source lineage and opposing cases.

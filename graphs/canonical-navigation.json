@@ -187,7 +187,7 @@
       "label": "Moonshots predictions for 2027: tracking ledger",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-18-moonshots-2027-predictions.md",
       "kind": "document",
-      "sha256": "8da08ee03367117f93aff4b7217093b0a437f59079fff0bf20c7811d8924f831"
+      "sha256": "1e2feab388e8fe18e5a2a0baad072d497eb33e962a8bb35472eb2a747aaa13a7"
     },
     {
       "id": "evidence/2026-12-19-jepa-world-models.md",
@@ -225,18 +225,25 @@
       "sha256": "8ee49c283955aad1882d77597d36b283b469e45e48875371c802f41257298be1"
     },
     {
+      "id": "evidence/2026-12-31-courts.md",
+      "label": "Who decides whether a debt is owed?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-31-courts.md",
+      "kind": "document",
+      "sha256": "8f851cf96c1d6288eff0a2e78ac607832c87f02f4b05a69244099c8e006c8d77"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "ffc95141e25564b65cc7a2f3182623472044bde29260eb7547bc0694426ce1c3"
+      "sha256": "bde6d7a54dd32c8699fbef7b6188002056d41feb026f060eac9f1d02c0f53a3a"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "d191dc7ebdf9a15906c405dd6121f23a957715d80f12bd59205ed624cf1ff5a0"
+      "sha256": "1560e97d7c1181658b0a6109ee3f089c96f6708dc38b78621151330eed6482cf"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -321,6 +328,13 @@
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
       "kind": "document",
       "sha256": "6151ab1e62778f33dcfcc80a1a2474ea2f514e725dbbacb1f417dd5802f1e490"
+    },
+    {
+      "id": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "label": "Who decides a dispute?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "kind": "document",
+      "sha256": "af94610231f6e8595dac35071a3c3866de10653be19374e3fce00ec566c575aa"
     },
     {
       "id": "evidence/social-measurement-protocol.md",
@@ -439,7 +453,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "6da7666279147a3ae7ab2128e60f711d7666b9d300d45c7823ed3fda57128aed"
+      "sha256": "4a2831e477b12c9cd0f7226deab87d46cf02e3eafc04b1f51851e80929c3ef4e"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -1471,6 +1485,16 @@
     },
     {
       "source": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "target": "evidence/2026-12-31-courts.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "source_lines": [
+        81
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-18-moonshots-2027-predictions.md",
       "target": "evidence/README.md",
       "relation": "markdown_link",
       "source_file": "evidence/2026-12-18-moonshots-2027-predictions.md",
@@ -1585,12 +1609,32 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-31-courts.md",
+      "target": "evidence/2026-12-18-moonshots-2027-predictions.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-31-courts.md",
+      "source_lines": [
+        30
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-31-courts.md",
+      "target": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-31-courts.md",
+      "source_lines": [
+        3
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        28
+        30
       ],
       "anchors": []
     },
@@ -1600,8 +1644,8 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        23,
-        24
+        25,
+        26
       ],
       "anchors": [
         "what-independent-sources-validate"
@@ -1613,7 +1657,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        32
+        34
       ],
       "anchors": []
     },
@@ -1623,7 +1667,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        34
+        36
       ],
       "anchors": []
     },
@@ -1633,7 +1677,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        36
+        38
       ],
       "anchors": [
         "forecast-review"
@@ -1645,7 +1689,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        30
+        32
       ],
       "anchors": []
     },
@@ -1655,7 +1699,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        40
+        42
       ],
       "anchors": [
         "forecast-review"
@@ -1667,7 +1711,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        38
+        40
       ],
       "anchors": [
         "proposed-forecast-on-sustained-casting-scrap-reduction"
@@ -1679,7 +1723,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        46
+        48
       ],
       "anchors": []
     },
@@ -1689,7 +1733,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        5
+        7
       ],
       "anchors": []
     },
@@ -1699,7 +1743,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        52
+        54
       ],
       "anchors": []
     },
@@ -1709,7 +1753,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        58
+        60
       ],
       "anchors": []
     },
@@ -1719,7 +1763,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        60
+        62
       ],
       "anchors": []
     },
@@ -1729,7 +1773,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        62
+        64
       ],
       "anchors": []
     },
@@ -1739,7 +1783,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        66
+        68
       ],
       "anchors": [
         "registered-and-proposed-forecasts"
@@ -1751,23 +1795,13 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        68
+        70
       ],
       "anchors": []
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-12-31-agent-interfaces.md",
-      "relation": "markdown_link",
-      "source_file": "evidence/FORECAST-REVIEWS.md",
-      "source_lines": [
-        72
-      ],
-      "anchors": []
-    },
-    {
-      "source": "evidence/FORECAST-REVIEWS.md",
-      "target": "evidence/2026-12-31-ai-managed-companies.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
@@ -1777,11 +1811,31 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-31-ai-managed-companies.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        76
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-31-courts.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        5
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        18
+        20
       ],
       "anchors": []
     },
@@ -1791,7 +1845,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -1801,7 +1855,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        44
+        46
       ],
       "anchors": []
     },
@@ -1811,7 +1865,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        42
+        44
       ],
       "anchors": []
     },
@@ -1821,7 +1875,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        48
+        50
       ],
       "anchors": []
     },
@@ -1831,7 +1885,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        50
+        52
       ],
       "anchors": []
     },
@@ -1841,7 +1895,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        54
+        56
       ],
       "anchors": []
     },
@@ -1851,7 +1905,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        56
+        58
       ],
       "anchors": []
     },
@@ -1861,7 +1915,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        60
+        62
       ],
       "anchors": []
     },
@@ -1871,7 +1925,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        66
+        68
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        5
       ],
       "anchors": []
     },
@@ -1881,7 +1945,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        70
+        72
       ],
       "anchors": []
     },
@@ -1891,7 +1955,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
       "source_lines": [
-        70
+        72
       ],
       "anchors": []
     },
@@ -1901,7 +1965,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        80
+        82
       ],
       "anchors": []
     },
@@ -1911,7 +1975,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        67
+        69
       ],
       "anchors": []
     },
@@ -1921,7 +1985,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        61
+        63
       ],
       "anchors": []
     },
@@ -1931,7 +1995,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        59
+        61
       ],
       "anchors": []
     },
@@ -1941,7 +2005,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1951,7 +2015,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1961,7 +2025,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1971,7 +2035,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        63
+        65
       ],
       "anchors": []
     },
@@ -1981,7 +2045,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1991,7 +2055,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -2001,7 +2065,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -2011,7 +2075,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -2021,7 +2085,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -2031,7 +2095,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -2041,7 +2105,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -2051,7 +2115,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -2061,7 +2125,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -2071,7 +2135,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -2081,7 +2145,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -2091,7 +2155,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        13
       ],
       "anchors": []
     },
@@ -2101,13 +2165,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        11
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/2026-12-31-ai-managed-companies.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-31-courts.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -2121,7 +2195,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        57
+        59
       ],
       "anchors": []
     },
@@ -2131,7 +2205,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -2141,7 +2215,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        49
       ],
       "anchors": []
     },
@@ -2151,7 +2225,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        49
+        51
       ],
       "anchors": []
     },
@@ -2161,7 +2235,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -2171,7 +2245,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -2181,7 +2255,17 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        17
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        7
       ],
       "anchors": []
     },
@@ -2191,7 +2275,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        57
+        59
       ],
       "anchors": []
     },
@@ -2201,7 +2285,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        80
+        82
       ],
       "anchors": []
     },
@@ -2211,7 +2295,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        80
+        82
       ],
       "anchors": []
     },
@@ -2435,6 +2519,16 @@
       "source_file": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
       "source_lines": [
         9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "target": "evidence/2026-12-31-courts.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "source_lines": [
+        5
       ],
       "anchors": []
     },
@@ -2922,7 +3016,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        31
+        35
       ],
       "anchors": []
     },
@@ -2932,7 +3026,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        29
+        33
       ],
       "anchors": [
         "forecast-review"
@@ -2944,7 +3038,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        45
+        49
       ],
       "anchors": [
         "omnicorp-and-post-ai"
@@ -2956,7 +3050,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        15
+        19
       ],
       "anchors": []
     },
@@ -2966,7 +3060,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        17
+        21
       ],
       "anchors": []
     },
@@ -2976,7 +3070,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        21
+        25
       ],
       "anchors": []
     },
@@ -2986,13 +3080,13 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        11
+        15
       ],
       "anchors": []
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
-      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "target": "evidence/2026-12-31-courts.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
@@ -3002,11 +3096,31 @@
     },
     {
       "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        13
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "target": "evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md",
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        17
+        21
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/forecasts/2026-12-31-judicial-autonomy.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        9
       ],
       "anchors": []
     },
@@ -3016,7 +3130,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        43
+        47
       ],
       "anchors": []
     },
