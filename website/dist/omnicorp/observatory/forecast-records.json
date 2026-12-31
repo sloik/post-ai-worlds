@@ -1867,5 +1867,437 @@
       }
     ],
     "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-20-alphafold-kinome-human-validation.md"
+  },
+  {
+    "id": "commercial-ai-award-2028",
+    "title": "Will an AI arbitrator issue a binding commercial award by 2028?",
+    "criteria_version": "1.0",
+    "criteria": "A neutral AI decides a real, contested business dispute under an arbitration agreement. The award binds both parties on issuance under the applicable law and rules, without required human review, signature or ratification of the result. A later challenge is allowed. Exclude settlement, expert recommendations and automatic escrow releases. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.4,
+    "status": "Open forecast",
+    "forecast_id": 28,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "Two years may be enough for one specialist forum to go first. Four allow time for a challenge to clarify enforceability. Confidentiality can still hide early uses.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.4
+    ],
+    "why_right": [
+      "Documents-only arbitration lets businesses choose a procedure in advance. The AAA already offers merits analysis and a draft award."
+    ],
+    "why_wrong": [
+      "Parties need confidence that a court will enforce the award. Both providers retain human responsibility for the outcome."
+    ],
+    "up_trigger": {
+      "description": "A forum publishes operative rules permitting AI alone to issue binding awards.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A court sets aside an award specifically because the arbitrator was software.",
+      "lr": null
+    },
+    "resolver": "Published rules plus a redacted award or court record establishing binding effect and the decision process. Observatory maintainer checks through 31 March 2029 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "American Arbitration Association, commercial disputes",
+        "url": "https://www.adr.org/press-releases/ai-arbitrator-now-available-for-commercial-cases/"
+      },
+      {
+        "title": "DecisionLayer, agent participation rules",
+        "url": "https://www.decisionlayer.ai/newsroom/news/2026/october/mcp-endpoint-and-agentic-arbitration-rules"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.4,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "commercial-ai-award-2030",
+    "title": "Will an AI arbitrator issue a binding commercial award by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "A neutral AI decides a real, contested business dispute under an arbitration agreement. The award binds both parties on issuance under the applicable law and rules, without required human review, signature or ratification of the result. A later challenge is allowed. Exclude settlement, expert recommendations and automatic escrow releases. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.7,
+    "status": "Open forecast",
+    "forecast_id": 29,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "Two years may be enough for one specialist forum to go first. Four allow time for a challenge to clarify enforceability. Confidentiality can still hide early uses.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.7
+    ],
+    "why_right": [
+      "Documents-only arbitration lets businesses choose a procedure in advance. The AAA already offers merits analysis and a draft award."
+    ],
+    "why_wrong": [
+      "Parties need confidence that a court will enforce the award. Both providers retain human responsibility for the outcome."
+    ],
+    "up_trigger": {
+      "description": "A forum publishes operative rules permitting AI alone to issue binding awards.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A court sets aside an award specifically because the arbitrator was software.",
+      "lr": null
+    },
+    "resolver": "Published rules plus a redacted award or court record establishing binding effect and the decision process. Observatory maintainer checks through 31 March 2031 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "American Arbitration Association, commercial disputes",
+        "url": "https://www.adr.org/press-releases/ai-arbitrator-now-available-for-commercial-cases/"
+      },
+      {
+        "title": "DecisionLayer, agent participation rules",
+        "url": "https://www.decisionlayer.ai/newsroom/news/2026/october/mcp-endpoint-and-agentic-arbitration-rules"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.7,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "civil-ai-judgment-2028",
+    "title": "Will AI decide a contested small claim in court by 2028?",
+    "criteria_version": "1.0",
+    "criteria": "A public court acting under national law uses AI to determine contested liability in a real civil money claim within a statutory small-claims track or published court low-value limit. The ruling takes legal effect without mandatory individual human approval. A human appeal or rehearing is available. Exclude default, consent, enforcement of existing obligations and private arbitration. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.2,
+    "status": "Open forecast",
+    "forecast_id": 30,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "A first jurisdiction needs both authority and a completed case. I give this less than even odds even over four years because removing approval adds risk to systems that already save staff time.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.2
+    ],
+    "why_right": [
+      "Small claims often have standard evidence and limited remedies. Dubai describes software producing rental decisions for approval."
+    ],
+    "why_wrong": [
+      "A court must justify delegating coercive power. Saudi enforcement starts with an existing obligation and Dubai retains judicial approval."
+    ],
+    "up_trigger": {
+      "description": "A judiciary authorises a live small-claims pilot with optional human appeal and no sign-off.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A leading pilot permanently requires judicial approval after a legal challenge.",
+      "lr": null
+    },
+    "resolver": "Official legal authority, appeal rules and a published judgment or court report confirming an actual qualifying case. Observatory maintainer checks through 31 March 2029 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "Dubai Land Department, rental judgments",
+        "url": "https://dubailand.gov.ae/en/news-media/dubai-develops-the-worlds-first-digital-rental-judicial-system/"
+      },
+      {
+        "title": "Saudi Ministry of Justice, virtual enforcement guide, pp. 2–12",
+        "url": "https://www.moj.gov.sa/PublishingImages/Videos/VirtualEnforcementCourtGuide.pdf"
+      },
+      {
+        "title": "Supreme People’s Court of China, principle 5",
+        "url": "https://www.court.gov.cn/fabu/xiangqing/382461.html"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.2,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "civil-ai-judgment-2030",
+    "title": "Will AI decide a contested small claim in court by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "A public court acting under national law uses AI to determine contested liability in a real civil money claim within a statutory small-claims track or published court low-value limit. The ruling takes legal effect without mandatory individual human approval. A human appeal or rehearing is available. Exclude default, consent, enforcement of existing obligations and private arbitration. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.45,
+    "status": "Open forecast",
+    "forecast_id": 31,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "A first jurisdiction needs both authority and a completed case. I give this less than even odds even over four years because removing approval adds risk to systems that already save staff time.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.45
+    ],
+    "why_right": [
+      "Small claims often have standard evidence and limited remedies. Dubai describes software producing rental decisions for approval."
+    ],
+    "why_wrong": [
+      "A court must justify delegating coercive power. Saudi enforcement starts with an existing obligation and Dubai retains judicial approval."
+    ],
+    "up_trigger": {
+      "description": "A judiciary authorises a live small-claims pilot with optional human appeal and no sign-off.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A leading pilot permanently requires judicial approval after a legal challenge.",
+      "lr": null
+    },
+    "resolver": "Official legal authority, appeal rules and a published judgment or court report confirming an actual qualifying case. Observatory maintainer checks through 31 March 2031 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "Dubai Land Department, rental judgments",
+        "url": "https://dubailand.gov.ae/en/news-media/dubai-develops-the-worlds-first-digital-rental-judicial-system/"
+      },
+      {
+        "title": "Saudi Ministry of Justice, virtual enforcement guide, pp. 2–12",
+        "url": "https://www.moj.gov.sa/PublishingImages/Videos/VirtualEnforcementCourtGuide.pdf"
+      },
+      {
+        "title": "Supreme People’s Court of China, principle 5",
+        "url": "https://www.court.gov.cn/fabu/xiangqing/382461.html"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.45,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "criminal-ai-verdict-2028",
+    "title": "Will AI find a defendant guilty in a contested criminal trial by 2028?",
+    "criteria_version": "1.0",
+    "criteria": "A public criminal court finds a defendant guilty of a criminal offence after a plea of innocence or a contested trial. AI weighs disputed evidence and its finding takes legal effect without a mandatory human verdict or approval. Exclude defaults, guilty pleas, fixed penalties, administrative offences, risk scores and sentencing. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.03,
+    "status": "Open forecast",
+    "forecast_id": 32,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "Two years leaves little time for a contested case to follow a change in criminal procedure. Four allows a narrow exception somewhere, though the cost of wrongful conviction keeps my estimate low.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.03
+    ],
+    "why_right": [
+      "High-volume minor offences give governments an incentive to test automated findings on limited evidence."
+    ],
+    "why_wrong": [
+      "Even a court using AI to suggest sentences can leave the question of guilt entirely to people. China explicitly reserves adjudication for judges."
+    ],
+    "up_trigger": {
+      "description": "A jurisdiction authorises an AI trial on a contested minor criminal charge.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A constitutional ruling blocks a previously announced criminal trial programme.",
+      "lr": null
+    },
+    "resolver": "Official criminal procedure authority and a published judgment or court audit documenting who determined guilt. Observatory maintainer checks through 31 March 2029 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "Sabah and Sarawak judiciary, sentencing",
+        "url": "https://ekss-portal.kehakiman.gov.my/portals/web/home/article_view/0/5/1"
+      },
+      {
+        "title": "Supreme People’s Court of China, principle 5",
+        "url": "https://www.court.gov.cn/fabu/xiangqing/382461.html"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.03,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "criminal-ai-verdict-2030",
+    "title": "Will AI find a defendant guilty in a contested criminal trial by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "A public criminal court finds a defendant guilty of a criminal offence after a plea of innocence or a contested trial. AI weighs disputed evidence and its finding takes legal effect without a mandatory human verdict or approval. Exclude defaults, guilty pleas, fixed penalties, administrative offences, risk scores and sentencing. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.1,
+    "status": "Open forecast",
+    "forecast_id": 33,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "Two years leaves little time for a contested case to follow a change in criminal procedure. Four allows a narrow exception somewhere, though the cost of wrongful conviction keeps my estimate low.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.1
+    ],
+    "why_right": [
+      "High-volume minor offences give governments an incentive to test automated findings on limited evidence."
+    ],
+    "why_wrong": [
+      "Even a court using AI to suggest sentences can leave the question of guilt entirely to people. China explicitly reserves adjudication for judges."
+    ],
+    "up_trigger": {
+      "description": "A jurisdiction authorises an AI trial on a contested minor criminal charge.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "A constitutional ruling blocks a previously announced criminal trial programme.",
+      "lr": null
+    },
+    "resolver": "Official criminal procedure authority and a published judgment or court audit documenting who determined guilt. Observatory maintainer checks through 31 March 2031 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "Sabah and Sarawak judiciary, sentencing",
+        "url": "https://ekss-portal.kehakiman.gov.my/portals/web/home/article_view/0/5/1"
+      },
+      {
+        "title": "Supreme People’s Court of China, principle 5",
+        "url": "https://www.court.gov.cn/fabu/xiangqing/382461.html"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.1,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "agent-business-dispute-2028",
+    "title": "Will two AI-run businesses resolve a dispute through AI arbitration by 2028?",
+    "criteria_version": "1.0",
+    "criteria": "The binding commercial award test in Q28/Q29 is met. Two independently controlled businesses each delegate ordinary product, pricing, customer and spending decisions to AI. Their agents made a genuine commercial transaction and conducted both sides of the dispute through award without discretionary human intervention. Standing mandates and legally required clerical acts are allowed. Exclude affiliates, demos and scripted test disputes. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2028-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.25,
+    "status": "Open forecast",
+    "forecast_id": 34,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "This is the most optimistic conditional assumption. Given a qualifying commercial award by the deadline, these odds imply about 63% by 2028 and 86% by 2030 for at least one such pair. That requires rapid adoption and public auditability.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.25
+    ],
+    "why_right": [
+      "DecisionLayer already offers filing, evidence submission and responses through software. The same interface could serve both sides."
+    ],
+    "why_wrong": [
+      "Both businesses must delegate decisions and expose enough records to verify control. A single human directing litigation breaks the chain."
+    ],
+    "up_trigger": {
+      "description": "Two independent AI-run businesses document a real contested filing with a neutral AI forum.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "An audit shows that purportedly autonomous parties routinely need humans to decide disputes.",
+      "lr": null
+    },
+    "resolver": "The award and rules plus independent audit or court evidence of both businesses’ operational control, transaction and case logs. Observatory maintainer checks through 31 March 2029 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "DecisionLayer, agent participation rules",
+        "url": "https://www.decisionlayer.ai/newsroom/news/2026/october/mcp-endpoint-and-agentic-arbitration-rules"
+      },
+      {
+        "title": "American Arbitration Association, commercial disputes",
+        "url": "https://www.adr.org/press-releases/ai-arbitrator-now-available-for-commercial-cases/"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.25,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
+  },
+  {
+    "id": "agent-business-dispute-2030",
+    "title": "Will two AI-run businesses resolve a dispute through AI arbitration by 2030?",
+    "criteria_version": "1.0",
+    "criteria": "The binding commercial award test in Q28/Q29 is met. Two independently controlled businesses each delegate ordinary product, pricing, customer and spending decisions to AI. Their agents made a genuine commercial transaction and conducted both sides of the dispute through award without discretionary human intervention. Standing mandates and legally required clerical acts are allowed. Exclude affiliates, demos and scripted test disputes. Both the decision and its first qualifying public documentation must fall inside the window, anywhere in the world.",
+    "window_start": "2027-01-01",
+    "deadline": "2030-12-31",
+    "issued_on": "2026-12-31",
+    "prob": 0.6,
+    "status": "Open forecast",
+    "forecast_id": 35,
+    "forecaster": "Argo",
+    "prior": null,
+    "prior_basis": "This is the most optimistic conditional assumption. Given a qualifying commercial award by the deadline, these odds imply about 63% by 2028 and 86% by 2030 for at least one such pair. That requires rapid adoption and public auditability.",
+    "prior_role": "Direct estimate",
+    "method": "One subjective estimate by Argo. Both horizons share a starting date and evidence. Review on 5 February 2027.",
+    "views": [
+      0.6
+    ],
+    "why_right": [
+      "DecisionLayer already offers filing, evidence submission and responses through software. The same interface could serve both sides."
+    ],
+    "why_wrong": [
+      "Both businesses must delegate decisions and expose enough records to verify control. A single human directing litigation breaks the chain."
+    ],
+    "up_trigger": {
+      "description": "Two independent AI-run businesses document a real contested filing with a neutral AI forum.",
+      "lr": null
+    },
+    "down_trigger": {
+      "description": "An audit shows that purportedly autonomous parties routinely need humans to decide disputes.",
+      "lr": null
+    },
+    "resolver": "The award and rules plus independent audit or court evidence of both businesses’ operational control, transaction and case logs. Observatory maintainer checks through 31 March 2031 for records public by the deadline. Resolve NO if none qualify.",
+    "sources": [
+      {
+        "title": "DecisionLayer, agent participation rules",
+        "url": "https://www.decisionlayer.ai/newsroom/news/2026/october/mcp-endpoint-and-agentic-arbitration-rules"
+      },
+      {
+        "title": "American Arbitration Association, commercial disputes",
+        "url": "https://www.adr.org/press-releases/ai-arbitrator-now-available-for-commercial-cases/"
+      }
+    ],
+    "probability_history": [
+      {
+        "date": "2026-12-31",
+        "prob": 0.6,
+        "reason": "Initial estimate under prospective criteria."
+      }
+    ],
+    "record_url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/forecasts/2026-12-31-judicial-autonomy.md"
   }
 ]

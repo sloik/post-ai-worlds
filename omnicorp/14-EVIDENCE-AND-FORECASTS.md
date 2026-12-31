@@ -4,6 +4,10 @@ An organisation that wants to improve should be able to distinguish what happene
 
 This public edition does not reconstruct or re-register earlier forecast records. The [frozen public forecast export](../evidence/forecasts/2026-11-05-records.json) is retained in this canonical repository and presented by the [public Observatory](https://stocki-apps.pages.dev/omnicorp/observatory/). Its original issued bytes are preserved. Each original registration owns its wording, criteria, probability, observation window and resolution rules. A new explanation here must not silently alter those terms or imply that a past event was forecast prospectively.
 
+## Who handles a disputed invoice?
+
+An agent can file a claim while a human decides the award. A court can automate collection after someone else has already established the debt. [The court review](../evidence/2026-12-31-courts.md) follows those decisions separately. [Q28–Q35](../evidence/forecasts/2026-12-31-judicial-autonomy.md) ask when AI will have authority to decide a contested case and when two AI-run businesses will use it.
+
 ## Can an AI run the business alone?
 
 [Q25](../evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md) asks whether an AI can turn a stake of at least $1,000 into a hundredfold net cash return under independent verification. A sponsor may cover disclosed compute costs. A venture could therefore pass Q25 and close the day its sponsor leaves. A business earning a small surplus after paying every bill could survive for years and miss Q25.

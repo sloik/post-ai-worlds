@@ -75,3 +75,7 @@ Our note, not the hosts': Wissner-Gross graded his Millennium Prize call as met.
 Q25 tests the core Omnicorp claim directly: can an AI run a real business without a human directing it? The [Andon Labs result](https://andonlabs.com/evals/mmm-bench) gives a public baseline and an obvious resolver. Q26 measures practical model portability, which the [evidence index](README.md#signals-worth-developing) lists as a signal worth developing. It also has a public leaderboard. Other entries either lack a public resolver (M27-07, M27-08, M27-17, M27-23) or fall outside Omnicorp's lanes (M27-12, M27-19). Three relate to existing questions that measure different and stricter events: M27-18 to Q01, M27-03 and M27-30 to Q21, and M27-23 to Q24. Those questions' probabilities are not our odds on the hosts' claims. All 24 existing forecasts are retained without change.
 
 **Next review: 5 February 2027**, together with the other Observatory reviews. A final scoring of this ledger follows in January 2028.
+
+## M27-11 review on 31 December 2026
+
+**Open.** [Saudi Arabia’s Virtual Enforcement Court](2026-12-31-courts.md) automates eligible debt enforcement under judicial supervision. Its 2022 launch predates the prediction. The ministry describes AI drafting separately. We still need evidence of agents taking over national casework with staff limited to verification and appeals.
