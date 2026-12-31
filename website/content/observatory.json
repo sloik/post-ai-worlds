@@ -1,6 +1,6 @@
 {
-  "reviewed_on": "2026-12-22",
-  "summary": "A new thought experiment asks whether a mind could move gradually from a brain into empty hardware. We list what to observe and set no odds, because no accepted test shows that experience has moved. All 27 forecasts are unchanged.",
+  "reviewed_on": "2026-12-31",
+  "summary": "Who reads the error message? A film studio and a compiler now teach AI agents how to inspect and correct their work. Evidence that this saves money is thinner. All 27 forecasts remain unchanged.",
   "events": [
     {
       "id": "chatgpt",
@@ -972,6 +972,27 @@
       "affects": [
         "independent-research",
         "alphafold-kinome-human-validation"
+      ],
+      "motion": "mixed"
+    },
+    {
+      "id": "agent-interfaces",
+      "date": "2026-12-30",
+      "assessed_on": "2026-12-31",
+      "title": "Agents learn a new language at a price",
+      "lane": "Autonomous work",
+      "direction": "More tools for agents, uncertain savings",
+      "evidence": "DevTune comparison of 225 builds across three tasks, five models and five languages",
+      "lineage": "DevTune tested Blood. Anomaly publishes Blood and Bloodshot. Rysana publishes FTLC.",
+      "claim": "The two strongest models passed all 90 builds, including 18 in Blood. DevTune estimates that their Blood builds cost 1.7 times the average of Go, Rust and TypeScript in model usage.",
+      "interpretation": "Blood offers agents a coding skill. Bloodshot lets them check a film before rendering. FTLC tells them which compiler errors to stop retrying.",
+      "limit": "The study tested Blood alone against other languages. It did not isolate the effect of agent instructions or measure production review costs.",
+      "comparison": "Q05 stays at 69% and Q08 at 9%. These tools accommodate AI authors without requiring them, and a compiler still translates source.",
+      "source": "https://devtune.ai/blog/blood-coding-agents-study",
+      "source_title": "DevTune, Blood coding study, 30 December 2026",
+      "affects": [
+        "ai-only-production-code",
+        "ai-emitted-binary"
       ],
       "motion": "mixed"
     }
@@ -3194,6 +3215,13 @@
       "date": "2026-12-22",
       "title": "Could we tell if a mind had moved?",
       "reason": "Two new chapters explore a gradual handover from brain to hardware, and backups with new bodies. Tests can show that functions moved, not that experience did, so we list observations instead of odds. We propose, without registering, a question on whether a device can carry a reversibly silenced brain function in an awake animal. It first needs a literature search, a deadline and frozen criteria. Printing or growing a body, and returning from hardware to a brain, were not reviewed. All 27 forecasts remain unchanged. Review on 5 February 2027.",
+      "initial_forecasts": 0,
+      "forecast_changes": 0
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Who reads the error message?",
+      "reason": "Blood and Bloodshot share a publisher. Rysana separately documents how agents can repair compiler errors. No operator changed approval rules in this evidence. A command interface can bypass the graphical work Q23 measures. Look for independent teams reporting review time and cost per accepted result.",
       "initial_forecasts": 0,
       "forecast_changes": 0
     }

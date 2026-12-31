@@ -81,7 +81,7 @@
       "assurance": "editorial_inventory_only"
     },
     "post-ai/03-SIGNALS.md": {
-      "sha256": "cb3b0b397c266a88066d70c729789952b4362af68ecaf79ea7455e00a64d7ec8",
+      "sha256": "bce55b5672d741dc51a21fba9e437f56f4bcfa5770bf3a16cbb39db8d80f2f0c",
       "headings": [
         {
           "level": 1,
@@ -90,43 +90,48 @@
         },
         {
           "level": 2,
-          "text": "Scoring loud forecasts about institutions",
+          "text": "When the agent is the user",
           "line": 5
         },
         {
           "level": 2,
-          "text": "When ideas outpace verification",
-          "line": 9
+          "text": "Scoring loud forecasts about institutions",
+          "line": 11
         },
         {
           "level": 2,
-          "text": "Does cheap checking change the record?",
+          "text": "When ideas outpace verification",
           "line": 15
         },
         {
           "level": 2,
+          "text": "Does cheap checking change the record?",
+          "line": 21
+        },
+        {
+          "level": 2,
           "text": "Who gets paid to teach robots?",
-          "line": 19
+          "line": 25
         },
         {
           "level": 2,
           "text": "Could we tell if a mind had moved?",
-          "line": 23
+          "line": 29
         },
         {
           "level": 2,
           "text": "Candidate instruments",
-          "line": 27
+          "line": 33
         },
         {
           "level": 2,
           "text": "Preserve three dates",
-          "line": 69
+          "line": 75
         },
         {
           "level": 2,
           "text": "Separate monitoring from forecasting",
-          "line": 73
+          "line": 79
         }
       ],
       "assurance": "editorial_inventory_only"
@@ -965,7 +970,7 @@
       "assurance": "editorial_inventory_only"
     },
     "omnicorp/04-SOFTWARE-FACTORY.md": {
-      "sha256": "1d4c283cba3ff90cfba4ca8d219bb3f27e7808f0c1c6285497ab69c1fde3ab81",
+      "sha256": "123504b64499117c19f70430d5cb36530913fa8d7aef8f3d9e232beea77aa5b5",
       "headings": [
         {
           "level": 1,
@@ -996,6 +1001,11 @@
           "level": 2,
           "text": "Prefer the representation that works",
           "line": 38
+        },
+        {
+          "level": 2,
+          "text": "Can the agent tell what went wrong?",
+          "line": 42
         }
       ],
       "assurance": "editorial_inventory_only"

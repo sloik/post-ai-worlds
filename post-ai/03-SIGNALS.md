@@ -2,6 +2,12 @@
 
 A signal is useful when it distinguishes explanations. Another impressive demonstration may confirm that a task can be performed while saying little about affordability, deployment, social benefit or control. A research dashboard should record that distinction rather than accumulate encouraging headlines.
 
+## When the agent is the user
+
+A film editor can give a person a preview and an agent a list of overlapping objects with controls to move them. The same film gets made, but a study counting agents clicking through menus might miss the second workflow entirely. [Blood, Bloodshot and FTLC](../evidence/2026-12-31-agent-interfaces.md) show publishers designing explicitly for this second user.
+
+Track supply and use separately. For a fixed panel of products, record how many document a way for agents to inspect and correct their work. Then ask how many outside teams use it repeatedly on accepted jobs. Keep discontinued products in the record. A growing gap would be evidence that publishers expect more demand than users have demonstrated.
+
 ## Scoring loud forecasts about institutions
 
 The [Moonshots 2027 ledger](../evidence/2026-12-18-moonshots-2027-predictions.md) records several claims about how institutions respond, all from the same five speakers: digital twins replacing staff, a G20 government with an AI civil service, a run on the banks, and the unbundling of the nation state. Most have no threshold or named source, so a year from now a believer and a skeptic could each read the outcome as confirmation. Before treating any of them as a signal, fix the instrument: unemployment attributed by employers rather than inferred from totals, a named government process with staffing before and after, deposit flows and emergency guarantees, or legal recognition of non-state services. Score them together as one set of claims sharing a source and a worldview, not as five independent confirmations.
