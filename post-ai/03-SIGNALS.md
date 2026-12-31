@@ -2,6 +2,12 @@
 
 A signal is useful when it distinguishes explanations. Another impressive demonstration may confirm that a task can be performed while saying little about affordability, deployment, social benefit or control. A research dashboard should record that distinction rather than accumulate encouraging headlines.
 
+## Who gets the next dollar?
+
+Two firms can use the same model, sell the same service and report identical revenue. In one, a person decides whether to renew the computing budget. In the other, software has authority to reinvest receipts. Remove the subsidy and ask which firm survives. Revoke authority and ask which one stops. Then trace who receives the surplus. Those answers distinguish three futures that look identical in a productivity chart.
+
+[Delaware’s proposal and the 2027 predictions](../evidence/2026-12-31-ai-managed-companies.md) suggest a fourth question. If a provider limits access, which firms can still operate at a profit with the alternatives available to them?
+
 ## When the agent is the user
 
 A film editor can give a person a preview and an agent a list of overlapping objects with controls to move them. The same film gets made, but a study counting agents clicking through menus might miss the second workflow entirely. [Blood, Bloodshot and FTLC](../evidence/2026-12-31-agent-interfaces.md) show publishers designing explicitly for this second user.

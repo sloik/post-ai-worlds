@@ -218,18 +218,25 @@
       "sha256": "4eaf4e5200e2a0848d62c6bad94cbc40e256aac8521d843e6ace5d57da4c8780"
     },
     {
+      "id": "evidence/2026-12-31-ai-managed-companies.md",
+      "label": "Who can run a company?",
+      "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/2026-12-31-ai-managed-companies.md",
+      "kind": "document",
+      "sha256": "8ee49c283955aad1882d77597d36b283b469e45e48875371c802f41257298be1"
+    },
+    {
       "id": "evidence/FORECAST-REVIEWS.md",
       "label": "Manual forecast review queue",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/FORECAST-REVIEWS.md",
       "kind": "document",
-      "sha256": "b5452ff81ee0c70f32887660753005528ef4838b5dbad21a469a4e52d9f7025c"
+      "sha256": "ffc95141e25564b65cc7a2f3182623472044bde29260eb7547bc0694426ce1c3"
     },
     {
       "id": "evidence/README.md",
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/evidence/README.md",
       "kind": "document",
-      "sha256": "497d121325fa5779e2934bd6cda9b3c091b3c4aec1045c60295b1126c5c099b5"
+      "sha256": "d191dc7ebdf9a15906c405dd6121f23a957715d80f12bd59205ed624cf1ff5a0"
     },
     {
       "id": "evidence/companions-and-civic-dependence.md",
@@ -432,7 +439,7 @@
       "label": "Evidence and forecasts",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "kind": "document",
-      "sha256": "20b18b40306fe2794e0d22a19d83efaccb5defc4ea23791b83b44e89d37be6e8"
+      "sha256": "6da7666279147a3ae7ab2128e60f711d7666b9d300d45c7823ed3fda57128aed"
     },
     {
       "id": "omnicorp/15-CULTURE-INTIMACY-AND-POWER.md",
@@ -502,7 +509,7 @@
       "label": "Signals: deciding what would change our minds",
       "url": "https://github.com/sloik/post-ai-worlds/blob/main/post-ai/03-SIGNALS.md",
       "kind": "document",
-      "sha256": "bce55b5672d741dc51a21fba9e437f56f4bcfa5770bf3a16cbb39db8d80f2f0c"
+      "sha256": "27cf99b8c35f74314a773705d4f580f68083da6723cc78ff8ffba34e59eb3587"
     },
     {
       "id": "post-ai/04-PUBLIC-SCENARIOS-AND-RESOURCE-ECONOMICS.md",
@@ -1558,6 +1565,26 @@
       "anchors": []
     },
     {
+      "source": "evidence/2026-12-31-ai-managed-companies.md",
+      "target": "evidence/2026-11-24-tao-lin-labour-transition.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-31-ai-managed-companies.md",
+      "source_lines": [
+        21
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/2026-12-31-ai-managed-companies.md",
+      "target": "evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/2026-12-31-ai-managed-companies.md",
+      "source_lines": [
+        13
+      ],
+      "anchors": []
+    },
+    {
       "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/2026-11-24-openai-pretraining-loss.md",
       "relation": "markdown_link",
@@ -1740,6 +1767,16 @@
     },
     {
       "source": "evidence/FORECAST-REVIEWS.md",
+      "target": "evidence/2026-12-31-ai-managed-companies.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/FORECAST-REVIEWS.md",
+      "source_lines": [
+        74
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/FORECAST-REVIEWS.md",
       "target": "evidence/forecasts/2026-11-13-rsi-forecasts.md",
       "relation": "markdown_link",
       "source_file": "evidence/FORECAST-REVIEWS.md",
@@ -1864,7 +1901,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        78
+        80
       ],
       "anchors": []
     },
@@ -1874,7 +1911,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        65
+        67
       ],
       "anchors": []
     },
@@ -1884,7 +1921,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        59
+        61
       ],
       "anchors": []
     },
@@ -1894,7 +1931,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        57
+        59
       ],
       "anchors": []
     },
@@ -1904,7 +1941,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        25
+        27
       ],
       "anchors": []
     },
@@ -1914,7 +1951,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": []
     },
@@ -1924,7 +1961,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -1934,7 +1971,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        61
+        63
       ],
       "anchors": []
     },
@@ -1944,7 +1981,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        33
+        35
       ],
       "anchors": []
     },
@@ -1954,7 +1991,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        31
+        33
       ],
       "anchors": []
     },
@@ -1964,7 +2001,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        35
+        37
       ],
       "anchors": []
     },
@@ -1974,7 +2011,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        39
+        41
       ],
       "anchors": []
     },
@@ -1984,7 +2021,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -1994,7 +2031,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": []
     },
@@ -2004,7 +2041,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        23
+        25
       ],
       "anchors": []
     },
@@ -2014,7 +2051,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        19
+        21
       ],
       "anchors": []
     },
@@ -2024,7 +2061,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -2034,7 +2071,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -2044,7 +2081,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        11
+        13
       ],
       "anchors": []
     },
@@ -2054,13 +2091,23 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        9
+        11
       ],
       "anchors": []
     },
     {
       "source": "evidence/README.md",
       "target": "evidence/2026-12-31-agent-interfaces.md",
+      "relation": "markdown_link",
+      "source_file": "evidence/README.md",
+      "source_lines": [
+        9
+      ],
+      "anchors": []
+    },
+    {
+      "source": "evidence/README.md",
+      "target": "evidence/2026-12-31-ai-managed-companies.md",
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
@@ -2074,7 +2121,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        55
+        57
       ],
       "anchors": []
     },
@@ -2084,7 +2131,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        37
+        39
       ],
       "anchors": []
     },
@@ -2094,7 +2141,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        45
+        47
       ],
       "anchors": []
     },
@@ -2104,7 +2151,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        47
+        49
       ],
       "anchors": []
     },
@@ -2114,7 +2161,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        21
+        23
       ],
       "anchors": []
     },
@@ -2124,7 +2171,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        17
+        19
       ],
       "anchors": []
     },
@@ -2134,7 +2181,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -2144,7 +2191,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        55
+        57
       ],
       "anchors": []
     },
@@ -2154,7 +2201,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        78
+        80
       ],
       "anchors": []
     },
@@ -2164,7 +2211,7 @@
       "relation": "markdown_link",
       "source_file": "evidence/README.md",
       "source_lines": [
-        78
+        80
       ],
       "anchors": []
     },
@@ -2875,7 +2922,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        29
+        31
       ],
       "anchors": []
     },
@@ -2885,7 +2932,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        27
+        29
       ],
       "anchors": [
         "forecast-review"
@@ -2897,7 +2944,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        43
+        45
       ],
       "anchors": [
         "omnicorp-and-post-ai"
@@ -2909,7 +2956,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        13
+        15
       ],
       "anchors": []
     },
@@ -2919,7 +2966,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -2929,7 +2976,17 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        19
+        21
+      ],
+      "anchors": []
+    },
+    {
+      "source": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "target": "evidence/2026-12-31-ai-managed-companies.md",
+      "relation": "markdown_link",
+      "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
+      "source_lines": [
+        11
       ],
       "anchors": []
     },
@@ -2949,7 +3006,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        15
+        17
       ],
       "anchors": []
     },
@@ -2959,7 +3016,7 @@
       "relation": "markdown_link",
       "source_file": "omnicorp/14-EVIDENCE-AND-FORECASTS.md",
       "source_lines": [
-        41
+        43
       ],
       "anchors": []
     },
@@ -3375,7 +3432,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        61
+        67
       ],
       "anchors": []
     },
@@ -3385,7 +3442,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        65
+        71
       ],
       "anchors": []
     },
@@ -3395,7 +3452,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        69
+        75
       ],
       "anchors": []
     },
@@ -3405,7 +3462,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        71
+        77
       ],
       "anchors": []
     },
@@ -3415,7 +3472,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        59
+        65
       ],
       "anchors": []
     },
@@ -3425,7 +3482,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        57
+        63
       ],
       "anchors": []
     },
@@ -3435,7 +3492,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        73
+        79
       ],
       "anchors": []
     },
@@ -3445,7 +3502,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        87
+        93
       ],
       "anchors": []
     },
@@ -3455,7 +3512,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        17
+        23
       ],
       "anchors": []
     },
@@ -3465,7 +3522,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        13
+        19
       ],
       "anchors": []
     },
@@ -3475,7 +3532,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        27
+        33
       ],
       "anchors": []
     },
@@ -3485,7 +3542,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        19
+        25
       ],
       "anchors": []
     },
@@ -3495,7 +3552,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        23
+        29
       ],
       "anchors": []
     },
@@ -3505,7 +3562,17 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        7
+        13
+      ],
+      "anchors": []
+    },
+    {
+      "source": "post-ai/03-SIGNALS.md",
+      "target": "evidence/2026-12-31-ai-managed-companies.md",
+      "relation": "markdown_link",
+      "source_file": "post-ai/03-SIGNALS.md",
+      "source_lines": [
+        9
       ],
       "anchors": []
     },
@@ -3515,7 +3582,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        31
+        37
       ],
       "anchors": []
     },
@@ -3525,7 +3592,7 @@
       "relation": "markdown_link",
       "source_file": "post-ai/03-SIGNALS.md",
       "source_lines": [
-        31
+        37
       ],
       "anchors": []
     },

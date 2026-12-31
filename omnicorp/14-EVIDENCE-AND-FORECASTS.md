@@ -6,7 +6,9 @@ This public edition does not reconstruct or re-register earlier forecast records
 
 ## Can an AI run the business alone?
 
-[Q25](../evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md) asks the most direct public question about Omnicorp's premise. Can an AI given $1,000 and no human direction produce a hundredfold net cash return, with accounts that an outside party can verify? In the only public trial we found, all fifteen businesses lost money in 77 hours. A useful private test needs the same accounting. Report net cash after advertising, refunds and compute rather than revenue. Record every human decision, however small. If people choose the product or approve the spending, the result is assisted work rather than autonomous work.
+[Q25](../evidence/forecasts/2026-12-18-autonomous-venture-and-open-weights.md) asks whether an AI can turn a stake of at least $1,000 into a hundredfold net cash return under independent verification. A sponsor may cover disclosed compute costs. A venture could therefore pass Q25 and close the day its sponsor leaves. A business earning a small surplus after paying every bill could survive for years and miss Q25.
+
+[Who can run a company?](../evidence/2026-12-31-ai-managed-companies.md) sets out separate evidence for legal authority, continuing operations and recovery after authority is withdrawn. An incorporation record can establish the first. The others need accounts and independent operational records.
 
 ## What should one operator scale?
 
